@@ -1,0 +1,110 @@
+{
+  "isbn13": "9786555309843",
+  "titulo": "Primeiros momentos: Hora do cocô",
+  "autor": "Equipe Girassol",
+  "ilustrador": "Ilinay Özdem",
+  "tradutor": "Lívia Pupo Sibinel",
+  "editora": "Girassol",
+  "ano": 2026,
+  "origem": "traducao",
+  "situacoes": [
+    "desfralde"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "1+",
+      "base": 0
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/primeiros-momentos--hora-do-coco---com-muitas-abas--1199055/p",
+      "trecho": "Livro interativo cartonado para crianças a partir de 1 ano, voltado à introdução da rotina do desfralde de forma leve e participativa.",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/primeiros-momentos--hora-do-coco---com-muitas-abas--1199055/p",
+      "trecho": "Em Primeiros Momentos: Hora do Cocô, a criança acompanha personagens que estão vivenciando esse momento do dia. Ao puxar as abas resistentes, descobre onde cada animal faz suas necessidades.",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/primeiros-momentos--hora-do-coco---com-muitas-abas--1199055/p",
+      "trecho": "Número da edição 1ª EDIÇÃO - 2026 Código Interno 1199055 Código de barras 9786555309843 Autor EQUIPE GIRASSOL Editora GIRASSOL",
+      "acessado_em": "2026-11-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/primeiros-momentos--hora-do-coco---com-muitas-abas--1199055/p",
+      "trecho": "Tradutor SIBINEL, LÍVIA PUPO Ilustrador ÖZDEM, ILINAY",
+      "acessado_em": "2026-11-29"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que a criança acompanha personagens nesse momento do dia e, puxando as abas, descobre onde cada animal faz suas necessidades, mas não diz se aparece penico, vaso ou fralda, quem narra, se o texto é rimado nem como termina. Diz que é indicado para leitura compartilhada, mas não diz se há páginas de orientação para o adulto. A ficha não informa o número de páginas, e credita tradutora sem dar o título nem o ano da edição original.",
+  "nao_aborda": "Pela sinopse, é um cartonado de abas sobre onde cada animal faz cocô, para bebês; ela não fala de noite sem fralda, de escape nem de medo da privada.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/primeiros-momentos--hora-do-coco---com-muitas-abas--1199055/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-11-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-11-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/primeiros-momentos--hora-do-coco---com-muitas-abas--1199055/p",
+        "isbn13": "9786555309843",
+        "titulo_bateu": true,
+        "trecho": "PRIMEIROS MOMENTOS: HORA DO COCÔ - COM MUITAS ABAS! - EQUIPE GIRASSOL | Livraria Martins Fontes",
+        "em": "2026-11-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-11-29",
+  "autor_organizacao": true,
+  "capa": {
+    "arquivo": "9786555309843.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1781868-292-292/1199055.jpg?v=639093529773670000",
+    "obtida_em": "2026-11-29",
+    "sha1": "b8111bdde29ad16f5a46cb7cb1fc588086e48835",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN. A autoria é creditada à \"Equipe Girassol\", da própria editora, e a página repete esse crédito. A idade (1+) vem da sinopse (\"para crianças a partir de 1 ano\"). A loja grafa o título com o acréscimo \"Com muitas abas!\". A sinopse tem frases sobre o efeito do livro na criança (autonomia, coordenação motora) que ficaram fora da citação. O site da Girassol não abriu (certificado inválido) e a Amazon bloqueou a consulta, então a Martins Fontes é a única fonte lida. Em 29/11 ela marcava pronta entrega."
+}
