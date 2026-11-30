@@ -208,8 +208,10 @@ incompleto vale mais que um catálogo completo e inventado.
    garimpo à mão 1x por semana, e a automática volta quando um garimpo achar 2
    ou mais livros novos). **Em 28/11 `desfralde` voltou ao rodízio
    automático**: os garimpos de 21/11 e 28/11 acharam 2 ou mais candidatos
-   novos cada um, que é a condição de volta de 20/11. Ela é a única situação no
-   rodízio; as outras seguem no garimpo à mão. Ver
+   novos cada um, que é a condição de volta de 20/11. **Em 30/11 saiu de novo**:
+   automáticas de 29/11 e 30/11 vazias (só os já vistos), mesma regra de 20/11.
+   Garimpo à mão 1x por semana (próximo: 05/12). Com isso **nenhuma situação
+   está no rodízio automático** — perguntado ao Bruno no relatório de 30/11. Ver
    `runtime/decisoes-2026-10-12.md`, `-10-16.md`, `-10-23.md`, `-11-20.md` e `-11-23.md`.
    **Desde 25/11, `medo-do-escuro` e `morte-do-bichinho` têm garimpo a cada 2
    semanas** (próximo: 09/12), depois de 2 garimpos semanais seguidos sem nada
