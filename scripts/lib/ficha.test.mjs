@@ -1,6 +1,6 @@
 // Casos tirados de páginas reais (colhidas em 18/09/2026). Se um deles quebrar,
 // alguma loja mudou o layout e a extração virou chute.
-import { semEndereco, idadeDaEditora, idadeDaAmazon, faixaDoTexto, estoqueDaPagina, valorBr, precoDaLoja, paginasDaFicha, ilustradorDaFicha, rotuloIdadeAusente, isbnDaPagina } from './ficha.mjs';
+import { semEndereco, idadeDaEditora, idadeDaAmazon, faixaDoTexto, estoqueDaPagina, valorBr, precoDaLoja, paginasDaFicha, ilustradorDaFicha, rotuloIdadeAusente, isbnDaPagina, SELETOR_BOTOES } from './ficha.mjs';
 import assert from 'node:assert/strict';
 
 let ok = 0, falhou = 0;
@@ -310,6 +310,17 @@ t('"Esgotado!" na vitrine "Leia também" não esgota o livro da página', () =>
   assert.notEqual(estoqueDaPagina({ host: 'pandabooks.com.br', titulo: 'Vou ganhar um irmãozinho', texto: PANDA }).ok, false));
 t('"Esgotado" antes da vitrine continua esgotando', () =>
   assert.equal(estoqueDaPagina({ host: 'pandabooks.com.br', titulo: 'x', texto: 'Produto esgotado ' + PANDA }).ok, false));
+
+const PAGINA_MF = 'ATÉ AS PRINCESAS FAZEM COCÔ! Favoritar Autor: CREESE, SARAH Editora: CIRANDA CULTURAL De: R$ 69,90 Por: R$ 45,44 Parcelamento Valor Valor Total Juros 1x R$ 45,44 R$ 45,44 sem juros Opções de parcelamento COMPRAR Compartilhar: Calcule o frete: Para envios internacionais, simule o frete no carrinho de compras. Não sei meu CEP EDITORA CIRANDA CULTURAL ISBN 9788538061922 PÁGINAS 8 IDIOMA PORTUGUÊS';
+
+t('Martins Fontes: o seletor de botões pega o <a class="buy-button">', () =>
+  assert.match(SELETOR_BOTOES, /a\.buy-button/));
+
+t('Martins Fontes: COMPRAR visível vale como à venda', () =>
+  assert.equal(estoqueDaPagina({ host: 'martinsfontespaulista.com.br', texto: PAGINA_MF, botoes: 'COMPRAR' }).ok, true));
+
+t('Martins Fontes: "Produto Esgotado" na tela ganha do botão', () =>
+  assert.equal(estoqueDaPagina({ host: 'martinsfontespaulista.com.br', texto: PAGINA_MF.replace('COMPRAR', 'Produto Esgotado Avise-me'), botoes: 'COMPRAR' }).ok, false));
 
 console.log(`${ok} passaram, ${falhou} falharam`);
 process.exit(falhou ? 1 : 0);

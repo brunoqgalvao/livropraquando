@@ -13,7 +13,7 @@ import { P, lerTodos, gravar, canonicalLivro, hoje } from './lib.mjs';
 import { renderizar } from './navegador.mjs';
 import { devePular, mesclaEstoque, mesclaDiario, idadeRecusada, idadeProtegida, slotDaIdade } from './lib/rodada.mjs';
 import { vereditoEstoque } from './lib/estoque.mjs';
-import { idadeDaEditora, idadeDaAmazon, estoqueDaPagina, isbnDaPagina, precoDaLoja, paginasDaFicha, ilustradorDaFicha } from './lib/ficha.mjs';
+import { SELETOR_BOTOES, idadeDaEditora, idadeDaAmazon, estoqueDaPagina, isbnDaPagina, precoDaLoja, paginasDaFicha, ilustradorDaFicha } from './lib/ficha.mjs';
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -81,9 +81,9 @@ const EXTRATOR = `(() => {
   // Rótulo de <input> mora no value, não no innerText: o botão Comprar da
   // Ciranda não chega em \`texto\` nenhum. Só os que a loja desenha na tela —
   // o esgotado guarda o mesmo input escondido em 0x0.
-  const botoes = [...document.querySelectorAll('input[type=submit], input[type=button], input[type=image]')]
+  const botoes = [...document.querySelectorAll('${SELETOR_BOTOES}')]
     .filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; })
-    .map(e => (e.value || e.alt || '').trim()).filter(Boolean).join(' | ');
+    .map(e => (e.value || e.alt || e.innerText || '').trim()).filter(Boolean).join(' | ');
   return {
     url: location.href,
     titulo: document.title,

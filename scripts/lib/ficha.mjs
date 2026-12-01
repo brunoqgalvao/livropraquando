@@ -87,6 +87,13 @@ const TEM = [/em estoque/i, /adicionar ao carrinho/i, /comprar agora/i, /compre 
 // do botão sem olhar se ele aparece diria "à venda" para as duas.
 const BOTAO_TEM = [/adicionar ao carrinho/i, /\bcomprar\b/i, /\bcompre\b/i];
 
+// Na Martins Fontes (VTEX) o COMPRAR é um <a class="buy-button">, não <input>,
+// e com o livro à venda o "Produto Esgotado" fica no DOM em 0x0. Lendo só
+// <input>, "Até as princesas fazem cocô!" deu `null` lá três dias seguidos,
+// sobrou o "Produto Indisponível" da Ciranda e o check o esgotou em 01/12 com
+// a Martins Fontes em pronta entrega. Mesmo filtro de tamanho dos inputs.
+export const SELETOR_BOTOES = 'input[type=submit], input[type=button], input[type=image], a.buy-button';
+
 // O buy box da Amazon traz o endereço de entrega da sessão do navegador
 // ("Enviar para <nome> - <cidade> <CEP>"), e a nota ilegível vai pra página
 // pública. Em 06/10 o nome, a cidade e o CEP do Bruno chegaram à evidência.

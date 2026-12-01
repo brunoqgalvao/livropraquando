@@ -211,7 +211,11 @@ incompleto vale mais que um catálogo completo e inventado.
    novos cada um, que é a condição de volta de 20/11. **Em 30/11 saiu de novo**:
    automáticas de 29/11 e 30/11 vazias (só os já vistos), mesma regra de 20/11.
    Garimpo à mão 1x por semana (próximo: 05/12). Com isso **nenhuma situação
-   está no rodízio automático** — perguntado ao Bruno no relatório de 30/11. Ver
+   está no rodízio automático** — perguntado ao Bruno no relatório de 30/11. A
+   resposta (`runtime/decisoes-2026-11-30.md`) foi abrir **creche**, da lista de
+   23/09, com as fontes atuais; fonte nova por HTTP só se creche vier vazia na
+   2ª rodada. **1ª rodada de creche em 01/12: vazia** (rascunho do JSON em
+   `runtime/rascunho-situacao-creche.json`, fora de `data/` até ter livro). Ver
    `runtime/decisoes-2026-10-12.md`, `-10-16.md`, `-10-23.md`, `-11-20.md` e `-11-23.md`.
    **Desde 25/11, `medo-do-escuro` e `morte-do-bichinho` têm garimpo a cada 2
    semanas** (próximo: 09/12), depois de 2 garimpos semanais seguidos sem nada
@@ -352,6 +356,13 @@ incompleto vale mais que um catálogo completo e inventado.
     solto, outro pra garantir que buy box de página à venda continua lendo "à
     venda". Se aparecer uma quarta casa, é o mesmo trabalho: abrir na mão,
     achar onde a loja escreveu, e só então mexer no seletor.
+
+    **A quarta casa apareceu em 01/12**, e não foi na Amazon: na Martins
+    Fontes o COMPRAR é um `<a class="buy-button">`, não `<input>`, e o
+    extrator só lia input. Três `null` lá + "Produto Indisponível" da Ciranda
+    esgotaram "Até as princesas fazem cocô!" com a Martins Fontes em pronta
+    entrega. Virou `SELETOR_BOTOES` em `lib/ficha.mjs`, com teste. Revertido
+    antes do push.
 
 18. **Teste que você acabou de escrever tem que aparecer na contagem.** Em 20/09
     colei cinco testes no fim do `ficha.test.mjs` e do `estoque.test.mjs`, e os
