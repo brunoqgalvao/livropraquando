@@ -99,3 +99,13 @@ export function autorSchema(autor, editora, organizacao = false) {
   const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
   return { '@type': organizacao === true || norm(autor) === norm(editora) ? 'Organization' : 'Person', name: autor };
 }
+
+// Aviso de editora paga. "publica mediante pagamento do autor" é afirmação
+// como outra qualquer: só sai assim quando a classificação é certa. Com
+// `editora_paga: "duvida"` a página diz que não conseguimos confirmar.
+export function avisoEditoraPaga(l) {
+  if (!l?.editora_paga) return undefined;
+  const fim = 'Está aqui porque a situação tem poucos títulos, e não entra em "se for comprar um só".';
+  if (l.editora_paga === 'duvida') return `Não conseguimos confirmar se a ${l.editora} seleciona os títulos como editora comercial ou publica mediante pagamento do autor; por cautela, o livro é tratado como de editora paga. ${fim}`;
+  return `${l.editora} publica mediante pagamento do autor: o livro não passou pela seleção de uma editora comercial. ${fim}`;
+}

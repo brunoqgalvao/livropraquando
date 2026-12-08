@@ -1,0 +1,103 @@
+{
+  "isbn13": "9786551440205",
+  "titulo": "Panda Panda",
+  "autor": "Valentina Castello Branco",
+  "ilustrador": "Ana Manfrinato",
+  "editora": "Baião",
+  "paginas": 40,
+  "situacoes": [
+    "primeiro-dia-de-aula"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/panda-panda-1205623/p",
+      "trecho": "Era uma vez um panda chamado Panda. Panda Panda contava os dias para começar a escola, o lugar em que a gente aprende quase tudo e onde faz amigos para a vida toda! Mas no primeiro dia de aula, ninguém ouviu o panda Panda. Ninguém nem viu o panda Panda. Ele era o menor da turma, e naquele momento se sentiu… pequeno.",
+      "acessado_em": "2026-12-07"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/panda-panda-1205623/p",
+      "trecho": "Panda Panda não gostou de se sentir assim. A vontade de crescer foi tão grande que ele decidiu enfrentar aquele que parecia ser o seu pior inimigo: o tempo.",
+      "acessado_em": "2026-12-07"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/panda-panda-1205623/p",
+      "trecho": "EDITORA BAIAO EDITORA ISBN 9786551440205 PÁGINAS 40",
+      "acessado_em": "2026-12-07"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que, no primeiro dia de aula, Panda Panda era o menor da turma e ninguém o viu nem ouviu, e que ele decide enfrentar o tempo, mas não diz como a história termina nem o que acontece na escola depois desse dia. Também não diz quem narra, se o texto é rimado nem se há páginas para o adulto. A ficha não indica idade nem ano da edição.",
+  "nao_aborda": "Pela sinopse, o centro da história é ser pequeno e querer crescer, a partir do primeiro dia de aula; ela não fala de separação dos pais, de choro na porta da escola nem de professora.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/panda-panda-1205623/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/963354-panda-panda/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-07"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-07"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/panda-panda-1205623/p",
+        "isbn13": "9786551440205",
+        "titulo_bateu": true,
+        "trecho": "PANDA PANDA - BRANCO, VALENTINA CASTELLO | Livraria Martins Fontes",
+        "em": "2026-12-07"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-07",
+  "capa": {
+    "arquivo": "9786551440205.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1792713-292-292/1205623.jpg?v=639173239537830000",
+    "obtida_em": "2026-12-07",
+    "sha1": "04af2169fdf14d6b2dfb62f530eb09dd562b64e2",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN. A sinopse começa com uma frase sobre o que o livro mostra (\"crescer é bom — mas ser pequeno também é\") que ficou fora da citação. Em 07/12 a Martins Fontes marcava pronta entrega e a Livraria da Vila tinha estoque."
+}

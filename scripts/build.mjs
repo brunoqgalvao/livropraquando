@@ -1,10 +1,12 @@
 import { rotuloIdadeAusente } from './lib/ficha.mjs';
 import { P, ROOT, lerTodos, gravar, dataBr } from './lib.mjs';
 import { dimensao, mostrarInteira } from './lib/imagem.mjs';
-import { faixaSchema, descricaoLivro, descricaoCurta, trilha, autorSchema } from './lib/schema.mjs';
+import { faixaSchema, descricaoLivro, descricaoCurta, trilha, autorSchema, avisoEditoraPaga } from './lib/schema.mjs';
 import { join } from 'node:path';
 import { rmSync, existsSync, cpSync, readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+
+const nLivros = n => `${n} ${n === 1 ? 'livro' : 'livros'}`;
 
 const SITE = process.env.SITE_URL || 'https://livropraquando.com';
 const NOME = process.env.SITE_NOME || 'Livro pra quando';
@@ -312,7 +314,7 @@ escreve('index.html', pagina({
 </section>
 <h2 id="situacoes">Escolha a situação</h2>
 <ul class="grade">
-${comLivro.map(s => `  <li class="cartao">${arte(s.slug, '', { sizes: '(min-width:700px) 330px, 100vw' }) || semArte}<div class="c"><a href="/s/${esc(s.slug)}">${esc(s.titulo)}</a><p><span class="n">${(porSit.get(s.slug) || []).length} livros</span> · ${esc(s.pergunta)}</p></div></li>`).join('\n')}
+${comLivro.map(s => `  <li class="cartao">${arte(s.slug, '', { sizes: '(min-width:700px) 330px, 100vw' }) || semArte}<div class="c"><a href="/s/${esc(s.slug)}">${esc(s.titulo)}</a><p><span class="n">${nLivros((porSit.get(s.slug) || []).length)}</span> · ${esc(s.pergunta)}</p></div></li>`).join('\n')}
 </ul>
 <h2>Como cada página é feita</h2>
 <ol class="passos">
@@ -366,14 +368,14 @@ ${cols.map(c => `        <td class="c" role="cell" data-label="${esc(COLS[c].cur
     <p class="olho"><a href="/#situacoes">Situações</a></p>
     <h1>${esc(s.titulo)}</h1>
     <p class="sub">${esc(descricao)}</p>
-    <ul class="fatos"><li class="badge">${arr.length} livros</li><li class="badge${contagens(arr).n_idade ? ' idade' : ' nd'}">idade da editora em ${contagens(arr).n_idade} de ${arr.length}</li></ul>
+    <ul class="fatos"><li class="badge">${nLivros(arr.length)}</li><li class="badge${contagens(arr).n_idade ? ' idade' : ' nd'}">idade da editora em ${contagens(arr).n_idade} de ${arr.length}</li></ul>
   </div>
   ${temArte(s.slug) ? `<figure class="arte">${arte(s.slug, `Ilustração: ${s.titulo.toLowerCase()}`, { eager: true, sizes: '(min-width:860px) 420px, 100vw' })}</figure>` : ''}
 </section>
 <div class="estreito">
 ${picks}
 </div>
-<h2 class="matriz-tit" id="matriz-tit">Os ${arr.length} livros, lado a lado</h2>
+<h2 class="matriz-tit" id="matriz-tit">${arr.length === 1 ? 'O livro' : `Os ${arr.length} livros, lado a lado`}</h2>
 <p class="arrasta">Arraste a tabela pro lado pra ver todas as colunas →</p>
 <div class="rolo"><table role="table" aria-labelledby="matriz-tit">
   <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Livro</th>${cols.map(c => `<th class="c" role="columnheader" scope="col">${COLS[c].cab}</th>`).join('')}</tr></thead>
@@ -472,7 +474,7 @@ ${evs.map((e, i) => `<div class="ev" id="ev${i}"><div class="meta"><span class="
 ${resumoIa(l, evs)}
 ${resenhas(l)}
 ${l.nota ? `<p class="nota">${esc(l.nota)}</p>` : ''}
-${l.editora_paga ? `<p class="nota">${esc(l.editora)} publica mediante pagamento do autor: o livro não passou pela seleção de uma editora comercial. Está aqui porque a situação tem poucos títulos, e não entra em "se for comprar um só".</p>` : ''}
+${avisoEditoraPaga(l) ? `<p class="nota">${esc(avisoEditoraPaga(l))}</p>` : ''}
 <h2>O que a evidência não cobre</h2>
 <p class="aviso" data-rotulo="a fonte não diz">${esc(l.nao_coberto)}</p>
 ${l.nao_aborda ? `<h2>O que este livro não aborda</h2>\n<p class="aviso" data-rotulo="fora do livro">${esc(l.nao_aborda)}</p>` : ''}
@@ -497,7 +499,7 @@ gravar(join(P.site, 'llms.txt'), `# ${NOME}
 > Catálogo de livros infantis com edição brasileira, organizado por situação da vida da criança. Cada livro tem ficha conferida (ISBN, editora, idade indicada pela editora) e cada afirmação cita a fonte com link e data de acesso.
 
 ## Situações
-${situacoes.filter(s => (porSit.get(s.slug) || []).length).map(s => `- [${s.titulo}](${SITE}/s/${s.slug}): ${s.pergunta} ${(porSit.get(s.slug) || []).length} livros.`).join('\n')}
+${situacoes.filter(s => (porSit.get(s.slug) || []).length).map(s => `- [${s.titulo}](${SITE}/s/${s.slug}): ${s.pergunta} ${nLivros((porSit.get(s.slug) || []).length)}.`).join('\n')}
 `);
 gravar(join(P.site, `${INDEXNOW}.txt`), INDEXNOW);
 

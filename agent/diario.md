@@ -215,7 +215,19 @@ incompleto vale mais que um catálogo completo e inventado.
    resposta (`runtime/decisoes-2026-11-30.md`) foi abrir **creche**, da lista de
    23/09, com as fontes atuais; fonte nova por HTTP só se creche vier vazia na
    2ª rodada. **1ª rodada de creche em 01/12: vazia** (rascunho do JSON em
-   `runtime/rascunho-situacao-creche.json`, fora de `data/` até ter livro). Ver
+   `runtime/rascunho-situacao-creche.json`, fora de `data/` até ter livro).
+   **07/12: creche no ar** com "Lucas vai para a creche" (Giostri), pela exceção
+   de editora paga (decisão de 01/12, `runtime/decisoes-2026-12-01.md`). A 2ª
+   rodada, com fonte nova, veio vazia na régua normal. A fonte nova é a API VTEX
+   da Livraria da Vila (`/api/catalog_system/pub/products/search?ft=<palavra>`;
+   só palavra única, porque espaço quebra a busca). Não achamos fonte que diga
+   se a Giostri cobra do autor, então o livro tem `editora_paga: "duvida"` e a
+   página diz "não conseguimos confirmar" (`avisoEditoraPaga`, em
+   `lib/schema.mjs`). Achou título de creche na régua normal? Ele substitui o Lucas.
+   **Garimpo de desfralde em 07/12 (Vila): 3 candidatos novos** ("Pedro tem um
+   penico", da Vigília, sem prova: nenhuma ficha mostra o ISBN; "Até os piratas
+   fazem cocô!", sem estoque; "Eu já sou grandinho!", da Todolivro, sem estoque).
+   É o 1º de 2 garimpos seguidos com 2 ou mais candidatos pra regra de volta. Ver
    `runtime/decisoes-2026-10-12.md`, `-10-16.md`, `-10-23.md`, `-11-20.md` e `-11-23.md`.
    **Desde 25/11, `medo-do-escuro` e `morte-do-bichinho` têm garimpo a cada 2
    semanas** (próximo: 09/12), depois de 2 garimpos semanais seguidos sem nada
@@ -363,6 +375,12 @@ incompleto vale mais que um catálogo completo e inventado.
     esgotaram "Até as princesas fazem cocô!" com a Martins Fontes em pronta
     entrega. Virou `SELETOR_BOTOES` em `lib/ficha.mjs`, com teste. Revertido
     antes do push.
+
+    **Em 07/12 a ficha da Martins Fontes mudou de layout**: sumiram "Número da
+    edição" e "Código de barras", e entrou um bloco "EDITORA X ISBN … PÁGINAS n".
+    Cinco citações quebraram e foram trocadas pelo texto novo. Onde o ano só vinha
+    da linha antiga, a nota do livro diz de quando era. Ao citar ficha da MF, cite
+    o bloco novo.
 
 18. **Teste que você acabou de escrever tem que aparecer na contagem.** Em 20/09
     colei cinco testes no fim do `ficha.test.mjs` e do `estoque.test.mjs`, e os

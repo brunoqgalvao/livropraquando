@@ -51,8 +51,8 @@
       "tipo": "ficha_tecnica",
       "veiculo": "ficha na Livraria Martins Fontes",
       "url": "https://www.martinsfontespaulista.com.br/irmao--irmaozinho--irmaozao-989191/p",
-      "trecho": "Número da edição 1ª EDIÇÃO - 2021",
-      "acessado_em": "2026-11-26"
+      "trecho": "EDITORA ALEBEBÊ ISBN 9786586881578 PÁGINAS 32",
+      "acessado_em": "2026-12-07"
     }
   ],
   "nao_coberto": "A sinopse tem cinco frases, em primeira pessoa, na voz de quem já estava em casa: o irmão chegou, \"roubou\" espaço, brinquedos e atenção, e quem narra diz que não sabe dividir. Ela não diz o nome nem a idade de quem narra, nem se é uma criança ou um bicho (a capa mostra um filhote de onça), se o irmão é recém-nascido, se o livro passa pela gravidez nem como termina. Nenhuma fonte lida diz se há texto para o adulto nem se o texto é rimado.",
@@ -98,5 +98,5 @@
     "largura": 292,
     "altura": 292
   },
-  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN-13, e a página do livro no site da Aletria traz o mesmo. As duas dizem 32 páginas e 1ª edição de 2021. A idade (a partir de 0) é a indicação da própria editora. A Alebebê é o selo da Aletria Editora, de Belo Horizonte, para crianças de zero a três anos. Em 26/11 e em 27/11 a loja da Aletria dizia \"Esse produto encontra-se indisponível\" e o catálogo da Martins Fontes informava 10 exemplares; a Amazon não respondeu à consulta deste ISBN."
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN-13, e a página do livro no site da Aletria traz o mesmo. As duas dizem 32 páginas; o ano (1ª edição, 2021) vem da página da Aletria. A idade (a partir de 0) é a indicação da própria editora. A Alebebê é o selo da Aletria Editora, de Belo Horizonte, para crianças de zero a três anos. Em 26/11 e em 27/11 a loja da Aletria dizia \"Esse produto encontra-se indisponível\" e o catálogo da Martins Fontes informava 10 exemplares; a Amazon não respondeu à consulta deste ISBN."
 }

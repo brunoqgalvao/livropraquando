@@ -51,18 +51,18 @@
       "tipo": "ficha_tecnica",
       "veiculo": "ficha técnica na Livraria Martins Fontes",
       "url": "https://www.martinsfontespaulista.com.br/primeiros-momentos--hora-do-coco---com-muitas-abas--1199055/p",
-      "trecho": "Número da edição 1ª EDIÇÃO - 2026 Código Interno 1199055 Código de barras 9786555309843 Autor EQUIPE GIRASSOL Editora GIRASSOL",
-      "acessado_em": "2026-11-29"
+      "trecho": "EDITORA GIRASSOL ISBN 9786555309843 PÁGINAS 8 IDIOMA PORTUGUÊS",
+      "acessado_em": "2026-12-07"
     },
     {
       "tipo": "ficha_tecnica",
       "veiculo": "ficha técnica na Livraria Martins Fontes",
       "url": "https://www.martinsfontespaulista.com.br/primeiros-momentos--hora-do-coco---com-muitas-abas--1199055/p",
-      "trecho": "Tradutor SIBINEL, LÍVIA PUPO Ilustrador ÖZDEM, ILINAY",
-      "acessado_em": "2026-11-29"
+      "trecho": "Autor: EQUIPE GIRASSOL Ilustrador: ÖZDEM, ILINAY Tradutor: SIBINEL, LÍVIA PUPO Editora: GIRASSOL",
+      "acessado_em": "2026-12-07"
     }
   ],
-  "nao_coberto": "A sinopse diz que a criança acompanha personagens nesse momento do dia e, puxando as abas, descobre onde cada animal faz suas necessidades, mas não diz se aparece penico, vaso ou fralda, quem narra, se o texto é rimado nem como termina. Diz que é indicado para leitura compartilhada, mas não diz se há páginas de orientação para o adulto. A ficha não informa o número de páginas, e credita tradutora sem dar o título nem o ano da edição original.",
+  "nao_coberto": "A sinopse diz que a criança acompanha personagens nesse momento do dia e, puxando as abas, descobre onde cada animal faz suas necessidades, mas não diz se aparece penico, vaso ou fralda, quem narra, se o texto é rimado nem como termina. Diz que é indicado para leitura compartilhada, mas não diz se há páginas de orientação para o adulto. A ficha credita tradutora sem dar o título nem o ano da edição original.",
   "nao_aborda": "Pela sinopse, é um cartonado de abas sobre onde cada animal faz cocô, para bebês; ela não fala de noite sem fralda, de escape nem de medo da privada.",
   "disponibilidade": {
     "estado": "a_venda",
@@ -106,5 +106,6 @@
     "largura": 292,
     "altura": 292
   },
-  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN. A autoria é creditada à \"Equipe Girassol\", da própria editora, e a página repete esse crédito. A idade (1+) vem da sinopse (\"para crianças a partir de 1 ano\"). A loja grafa o título com o acréscimo \"Com muitas abas!\". A sinopse tem frases sobre o efeito do livro na criança (autonomia, coordenação motora) que ficaram fora da citação. O site da Girassol não abriu (certificado inválido) e a Amazon bloqueou a consulta, então a Martins Fontes é a única fonte lida. Em 29/11 ela marcava pronta entrega."
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN. A autoria é creditada à \"Equipe Girassol\", da própria editora, e a página repete esse crédito. A idade (1+) vem da sinopse (\"para crianças a partir de 1 ano\"). A loja grafa o título com o acréscimo \"Com muitas abas!\". A sinopse tem frases sobre o efeito do livro na criança (autonomia, coordenação motora) que ficaram fora da citação. O site da Girassol não abriu (certificado inválido) e a Amazon bloqueou a consulta, então a Martins Fontes é a única fonte lida. O ano (2026) é da linha \"1ª EDIÇÃO - 2026\" que a ficha da Martins Fontes mostrava em 29/11; em 07/12 a ficha mudou de layout e não mostra mais o ano, mas passou a mostrar 8 páginas. Em 29/11 ela marcava pronta entrega.",
+  "paginas": 8
 }

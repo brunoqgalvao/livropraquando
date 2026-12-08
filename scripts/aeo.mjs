@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 const KEY = process.env.OPENROUTER_API_KEY || readFileSync(`${process.env.HOME}/.config/keys.env`, "utf8").match(/OPENROUTER_API_KEY=(\S+)/)?.[1];
-const MODELS = (process.env.AEO_MODELS || "perplexity/sonar,openai/gpt-4o-mini:online,google/gemini-2.5-flash:online,anthropic/claude-haiku-4.5:online").split(",");
+const MODELS = (process.env.AEO_MODELS || "perplexity/sonar,openai/gpt-4o-mini:online,google/gemini-3.5-flash:online,anthropic/claude-haiku-4.5:online").split(",");
 const PROMPTS = [
   ["desfralde", "Qual livro infantil ajuda meu filho de 2 anos a largar a fralda?"],
   ["desfralde", "Livro para desfralde em português, qual comprar?"],

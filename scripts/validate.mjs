@@ -179,9 +179,10 @@ for (const l of livros) {
 // marcada na página, e nunca em "se for comprar um só"
 for (const l of livros) {
   const f = basename(l.arquivo);
-  const paga = l.editora_paga === true || EDITORA_PAGA.test(l.editora || '');
+  if (l.editora_paga !== undefined && l.editora_paga !== true && l.editora_paga !== 'duvida') err(f, `editora_paga só aceita true ou "duvida"`);
+  const paga = l.editora_paga === true || l.editora_paga === 'duvida' || EDITORA_PAGA.test(l.editora || '');
   if (!paga) continue;
-  if (l.editora_paga !== true) err(f, `"${l.editora}" é editora paga pelo autor: fora da curadoria, ou marque editora_paga: true (SPEC, régua editorial)`);
+  if (!l.editora_paga) err(f, `"${l.editora}" é editora paga pelo autor: fora da curadoria, ou marque editora_paga: true (SPEC, régua editorial)`);
   for (const sl of (l.situacoes || [])) {
     const s = slugs.get(sl); if (!s) continue;
     if ((s.faixas || []).some(x => x.isbn13 === l.isbn13)) err(f, `editora paga pelo autor não pode ser "se for comprar um só" em "${sl}"`);

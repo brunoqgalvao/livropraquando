@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { faixaSchema, descricaoLivro, descricaoCurta, trilha, autorSchema } from './schema.mjs';
+import { faixaSchema, descricaoLivro, descricaoCurta, trilha, autorSchema, avisoEditoraPaga } from './schema.mjs';
 
 let ok = 0, falhou = 0;
 const t = (nome, fn) => { try { fn(); ok++; } catch (e) { falhou++; console.log(`FALHOU: ${nome}\n  ${e.message}`); } };
@@ -128,6 +128,14 @@ t('autor marcado como organização vira Organization mesmo sendo outra que a ed
   assert.deepEqual(autorSchema('Igloo Books', 'Happy Books', true), { '@type': 'Organization', name: 'Igloo Books' });
   assert.deepEqual(autorSchema('Igloo Books', 'Happy Books'), { '@type': 'Person', name: 'Igloo Books' });
   assert.deepEqual(autorSchema('Igloo Books', 'Happy Books', 'sim'), { '@type': 'Person', name: 'Igloo Books' });
+});
+
+t('aviso de editora paga não afirma pagamento quando é dúvida', () => {
+  assert.equal(avisoEditoraPaga({ editora: 'X' }), undefined);
+  assert.match(avisoEditoraPaga({ editora: 'Appris', editora_paga: true }), /^Appris publica mediante pagamento/);
+  const d = avisoEditoraPaga({ editora: 'Giostri', editora_paga: 'duvida' });
+  assert.match(d, /^Não conseguimos confirmar se a Giostri/);
+  assert.match(d, /se for comprar um só/);
 });
 
 console.log(`${ok} passaram, ${falhou} falharam`);

@@ -1,0 +1,26 @@
+{
+  "slug": "creche",
+  "titulo": "Livro pra quando a criança vai começar na creche",
+  "pergunta": "Qual livro ler com a criança pequena que vai entrar na creche?",
+  "descricao": "Por enquanto, {n_livros} livro com edição brasileira sobre começar na creche. As editoras comerciais que consultamos (Companhia das Letrinhas, Brinque-Book, Editora do Brasil e os catálogos da Martins Fontes e da Livraria da Vila) não têm título infantil sobre creche; o que aparece é livro para educador. O único encontrado é de uma editora que publica muitos autores independentes, e não conseguimos confirmar se ela seleciona os títulos ou cobra a edição do autor; a página do livro diz isso. A sinopse de \"Lucas vai para a creche\" trata do choro de não querer ir e não diz como a história acaba.",
+  "faixas": [],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-07",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "creche",
+    "berçário",
+    "escolinha",
+    "adaptação escola",
+    "tchau mamãe",
+    "mamãe volta",
+    "saudade da mamãe"
+  ]
+}

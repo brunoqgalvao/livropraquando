@@ -1,0 +1,87 @@
+{
+  "isbn13": "9786559271818",
+  "titulo": "Lucas vai para a creche",
+  "autor": "Cheyenne César",
+  "ilustrador": "André Ximene",
+  "editora": "Giostri",
+  "ano": 2022,
+  "paginas": 24,
+  "situacoes": [
+    "creche"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/lucas-vai-para-a-creche---lucas-va-a-la-creche-987057/p",
+      "trecho": "Lucas gosta muito de ficar com os pais. Mas agora ele terá que ir para a creche! E ele não gosta nada dessa ideia. Para que todo mundo saiba que ele não quer ir, ele chora muito e nada pode consolá-lo. Ninguém sabe mais o que fazer. Será que se ele tivesse amigos para brincar, ele poderia gostar mais da creche?",
+      "acessado_em": "2026-12-07"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/lucas-vai-para-a-creche---lucas-va-a-la-creche-987057/p",
+      "trecho": "EDITORA GIOSTRI ISBN 9786559271818 PÁGINAS 24",
+      "acessado_em": "2026-12-07"
+    }
+  ],
+  "nao_coberto": "A sinopse termina numa pergunta (se, com amigos para brincar, Lucas gostaria mais da creche) e não diz como a história acaba, quem narra, se o texto é rimado nem se há páginas para o adulto. Nem a ficha nem a sinopse indicam idade. O livro é bilíngue, português e francês, e nenhuma das fontes diz em qual das duas línguas foi escrito primeiro.",
+  "nao_aborda": "Pela sinopse, a história é sobre não querer ir para a creche e chorar ao ficar longe dos pais; ela não fala do primeiro dia em si, da rotina da creche, da soneca nem do reencontro no fim do dia.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/lucas-vai-para-a-creche---lucas-va-a-la-creche-987057/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "4Ctn0QEACAAJ",
+        "isbn13": "9786559271818",
+        "titulo_bateu": true,
+        "em": "2026-12-07"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-07"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-07",
+  "capa": {
+    "arquivo": "9786559271818.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1459889-292-292/987057.jpg?v=637873726941270000",
+    "obtida_em": "2026-12-07",
+    "sha1": "64df73baf9220b10bc04e7df457706d508320606",
+    "largura": 292,
+    "altura": 292
+  },
+  "editora_paga": "duvida",
+  "nota": "A Giostri publica muitos autores independentes, e não achamos fonte que diga se ela cobra a edição do autor; por isso o livro é tratado como de editora paga. Ele entrou porque é, até agora, o único livro com edição brasileira encontrado que trata exatamente de começar na creche. Edição bilíngue: a Martins Fontes traz a sinopse em português e em francês, com o título \"Lucas va à la crèche\". O Google Books registra o ISBN com idioma francês. O ano (2022) vem do registro do Google Books. Em 07/12 a Martins Fontes marcava pronta entrega."
+}

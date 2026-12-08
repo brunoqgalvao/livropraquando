@@ -54,13 +54,6 @@
       "url": "https://www.martinsfontespaulista.com.br/um-irmaozinho--935754/p",
       "trecho": "EDITORA EDEBE BRASIL ** ISBN 9788555363085 PÁGINAS 32 IDIOMA PORTUGUÊS PESO 132G ACABAMENTO BROCHURA",
       "acessado_em": "2026-11-24"
-    },
-    {
-      "tipo": "ficha_tecnica",
-      "veiculo": "ficha na Livraria Martins Fontes",
-      "url": "https://www.martinsfontespaulista.com.br/um-irmaozinho--935754/p",
-      "trecho": "Número da edição 1ª EDIÇÃO - 2020",
-      "acessado_em": "2026-11-24"
     }
   ],
   "nao_coberto": "A sinopse tem três frases, na voz da criança mais velha: a barriga da mãe parece um balão, a mãe diz que é um bebê e a criança percebe que vai ter um irmãozinho. Ela não diz o nome nem a idade de quem narra, o que a criança sente depois da notícia, se o livro chega ao nascimento nem como termina. A ficha credita tradução a Paulo Ubiratan Araújo Sobrinho, mas nenhuma fonte lida traz o título original, a língua de origem nem o ano da primeira edição. Nenhuma fonte indica faixa etária nem diz se há texto para o adulto.",
@@ -106,5 +99,5 @@
     "largura": 292,
     "altura": 285
   },
-  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN-13. Ano (1ª edição, 2020), 32 páginas e o crédito de tradução vêm da mesma ficha, a única fonte lida que traz esses campos; a Amazon não tem página deste ISBN. A ficha escreve a autora como \"MAINE, MARGARITA\" e a capa, \"Margarita Mainé\"; a página segue a capa. A ficha diz brochura e a foto da capa parece de livro cartonado, por isso a página não afirma o formato. Sem idade: nenhuma fonte lida indica faixa etária. Em 24/11 o catálogo da Martins Fontes informava 1 exemplar; a página do livro não deixou ler o estoque."
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN-13. 32 páginas e o crédito de tradução vêm da mesma ficha, a única fonte lida que traz esses campos. O ano (1ª edição, 2020) é da linha que a ficha mostrava em 24/11 e deixou de mostrar quando a Martins Fontes mudou o layout, em dezembro; a Amazon não tem página deste ISBN. A ficha escreve a autora como \"MAINE, MARGARITA\" e a capa, \"Margarita Mainé\"; a página segue a capa. A ficha diz brochura e a foto da capa parece de livro cartonado, por isso a página não afirma o formato. Sem idade: nenhuma fonte lida indica faixa etária. Em 24/11 o catálogo da Martins Fontes informava 1 exemplar; a página do livro não deixou ler o estoque."
 }

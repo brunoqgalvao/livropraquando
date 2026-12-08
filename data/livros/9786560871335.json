@@ -42,8 +42,8 @@
       "tipo": "ficha_tecnica",
       "veiculo": "ficha na Livraria Martins Fontes",
       "url": "https://www.martinsfontespaulista.com.br/cresco-e-apareco--nao-quero-um-irmaozinho----vol--1-1168429/p",
-      "trecho": "Número da edição 1ª EDIÇÃO - 2025",
-      "acessado_em": "2026-11-25"
+      "trecho": "EDITORA GATO AMARELO ISBN 9786560871335 PÁGINAS 14 IDIOMA PORTUGUÊS PESO 448G ACABAMENTO CAPA DURA",
+      "acessado_em": "2026-12-07"
     },
     {
       "tipo": "ficha_tecnica",
@@ -107,5 +107,5 @@
     "largura": 500,
     "altura": 500
   },
-  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN-13, e a da Amazon traz o mesmo. As duas dizem 14 páginas e capa dura, e o ano bate: 1ª edição de 2025 na Martins Fontes, 1º de outubro de 2025 na Amazon. A idade (3 a 5) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; não achei página do livro no site da Gato Amarelo. Autoria: a capa traz Liliana Cinetto e Federico Bonifacini, a Amazon credita \"Equipe GDB Editorial\" e a Martins Fontes não traz autor; a página segue a capa e não atribui papel a cada nome. Em 25/11 a Amazon informava 8 exemplares em estoque."
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN-13, e a da Amazon traz o mesmo. As duas dizem 14 páginas e capa dura, e o ano (2025) vem da Amazon, que dá 1º de outubro de 2025; a Martins Fontes mostrava \"1ª edição - 2025\" até mudar o layout da ficha, em dezembro. A idade (3 a 5) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; não achei página do livro no site da Gato Amarelo. Autoria: a capa traz Liliana Cinetto e Federico Bonifacini, a Amazon credita \"Equipe GDB Editorial\" e a Martins Fontes não traz autor; a página segue a capa e não atribui papel a cada nome. Em 25/11 a Amazon informava 8 exemplares em estoque."
 }
