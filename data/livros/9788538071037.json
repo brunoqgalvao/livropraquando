@@ -1,0 +1,112 @@
+{
+  "isbn13": "9788538071037",
+  "titulo": "Não consigo dormir!",
+  "autor": "Owen Hart",
+  "editora": "Ciranda Cultural",
+  "ano": 2017,
+  "paginas": 32,
+  "situacoes": [
+    "medo-do-escuro"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 8",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria da Vila",
+      "url": "https://www.livrariadavila.com.br/468187-nao-consigo-dormir/p",
+      "trecho": "É o meio da noite a bordo do Salmão Saltitante, mas a toupeira não consegue dormir. Primeiro está muito frio... E então ela tem medo do escuro! Será que seu melhor amigo, o camundongo, vai conseguir deixar tudo bem?",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/nao-consigo-dormir--874845/p",
+      "trecho": "EDITORA CIRANDA CULTURAL ISBN 9788538071037 PÁGINAS 32",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8538071033",
+      "trecho": "Idade de leitura ‏ : ‎ 4 - 8 anos",
+      "acessado_em": "2026-12-13"
+    }
+  ],
+  "nao_coberto": "A sinopse termina numa pergunta (se o camundongo vai conseguir deixar tudo bem) e não diz o que ele faz nem se a toupeira dorme. Também não diz quem narra, se o texto é rimado nem se há páginas para o adulto. A capa traz o nome de Caroline Pedler junto do de Owen Hart, sem dizer o papel de cada um, e as fichas lidas não creditam ilustrador nem tradutor.",
+  "nao_aborda": "Pela sinopse, o medo do escuro é um dos motivos que tiram o sono da toupeira, depois do frio; ela não fala de criança, de quarto, de luz acesa nem de pesadelo.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/468187-nao-consigo-dormir/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8538071033"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-13"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-13"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "livrariadavila.com.br",
+        "url": "https://www.livrariadavila.com.br/468187-nao-consigo-dormir/p",
+        "titulo_bateu": false,
+        "motivo": "a página não imprime ISBN-13",
+        "em": "2026-12-13"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/8538071033",
+        "isbn13": "9788538071037",
+        "titulo_bateu": true,
+        "trecho": "Não consigo dormir! | Amazon.com.br",
+        "em": "2026-12-13"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-13",
+  "capa": {
+    "arquivo": "9788538071037.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41W-0WMj1UL._AC_.jpg",
+    "obtida_em": "2026-12-13",
+    "sha1": "b22bd3ff57b44ec376d9d66eaa8272a54638b9c9",
+    "largura": 432,
+    "altura": 500
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Amazon, que imprime o ISBN. A idade (4 a 8) é a \"Idade de leitura\" da ficha da Amazon. Em 13/12 a Livraria da Vila tinha estoque, a Amazon tinha 1 exemplar e a Martins Fontes só vendia sob encomenda, por isso ela não está entre as lojas."
+}

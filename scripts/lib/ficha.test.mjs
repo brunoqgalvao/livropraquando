@@ -322,5 +322,22 @@ t('Martins Fontes: COMPRAR visível vale como à venda', () =>
 t('Martins Fontes: "Produto Esgotado" na tela ganha do botão', () =>
   assert.equal(estoqueDaPagina({ host: 'martinsfontespaulista.com.br', texto: PAGINA_MF.replace('COMPRAR', 'Produto Esgotado Avise-me'), botoes: 'COMPRAR' }).ok, false));
 
+const PAGINA_CIA = 'Home Infantil Relações, Emoções e Sociedade Marco queria dormir Gabriela Keselman Ilustração: Noemí Villamuza | Tradução: Mell Brites À noite, parece que tudo se transforma: o que é pequeno fica grande, o que é concreto vira abstrato e as coisas são engolidas pela escuridão. Livro E-book R$ 62,90 Comprar Você também encontra em: Selecione uma loja Sinopse';
+
+t('Companhia: o seletor de botões pega o <button data-testid="buy-button">', () =>
+  assert.match(SELETOR_BOTOES, /button\[data-testid="buy-button"\]:not\(\[disabled\]\)/));
+
+t('Companhia: Comprar visível vale como à venda', () =>
+  assert.equal(estoqueDaPagina({ host: 'companhiadasletras.com.br', texto: PAGINA_CIA, botoes: 'Comprar' }).ok, true));
+
+t('Companhia: "Livro Indisponível" é fora de estoque', () =>
+  assert.equal(estoqueDaPagina({ host: 'companhiadasletras.com.br', texto: PAGINA_CIA.replace('E-book R$ 62,90 Comprar', 'Indisponível'), botoes: '' }).ok, false));
+
+t('Companhia: "Livro E-book Indisponível" também é', () =>
+  assert.equal(estoqueDaPagina({ host: 'companhiadasletras.com.br', texto: PAGINA_CIA.replace('R$ 62,90 Comprar', 'Indisponível'), botoes: '' }).ok, false));
+
+t('"Livro Indisponível" em outra loja não vira esgotado', () =>
+  assert.equal(estoqueDaPagina({ host: 'exemplo.com.br', texto: PAGINA_CIA.replace('E-book R$ 62,90 Comprar', 'Indisponível'), botoes: '' }).ok, null));
+
 console.log(`${ok} passaram, ${falhou} falharam`);
 process.exit(falhou ? 1 : 0);

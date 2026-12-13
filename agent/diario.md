@@ -227,7 +227,12 @@ incompleto vale mais que um catálogo completo e inventado.
    **Garimpo de desfralde em 07/12 (Vila): 3 candidatos novos** ("Pedro tem um
    penico", da Vigília, sem prova: nenhuma ficha mostra o ISBN; "Até os piratas
    fazem cocô!", sem estoque; "Eu já sou grandinho!", da Todolivro, sem estoque).
-   É o 1º de 2 garimpos seguidos com 2 ou mais candidatos pra regra de volta. Ver
+   É o 1º de 2 garimpos seguidos com 2 ou mais candidatos pra regra de volta.
+   **Garimpo de 13/12: 2 novos em desfralde (os dois entraram)**, o 2º seguido,
+   então `desfralde` **volta ao rodízio automático**. No mesmo dia,
+   `medo-do-escuro` rendeu 2 e `morte-do-bichinho` e creche vieram vazios.
+   Próximos garimpos à mão: primeiro-dia-de-aula em 14/12, medo-do-escuro e
+   morte-do-bichinho em 27/12. Ver
    `runtime/decisoes-2026-10-12.md`, `-10-16.md`, `-10-23.md`, `-11-20.md` e `-11-23.md`.
    **Desde 25/11, `medo-do-escuro` e `morte-do-bichinho` têm garimpo a cada 2
    semanas** (próximo: 09/12), depois de 2 garimpos semanais seguidos sem nada
@@ -375,6 +380,11 @@ incompleto vale mais que um catálogo completo e inventado.
     esgotaram "Até as princesas fazem cocô!" com a Martins Fontes em pronta
     entrega. Virou `SELETOR_BOTOES` em `lib/ficha.mjs`, com teste. Revertido
     antes do push.
+
+    **A quinta casa, em 13/12**: o site novo da Companhia das Letras usa
+    `<button data-testid="buy-button">`, e as 19 fichas dela voltavam `null` em
+    toda rodada desde 01/12, pelo menos. Esgotado lá é "Livro Indisponível". Se
+    uma loja inteira vier `null` no log do render, é seletor, não bloqueio.
 
     **Em 07/12 a ficha da Martins Fontes mudou de layout**: sumiram "Número da
     edição" e "Código de barras", e entrou um bloco "EDITORA X ISBN … PÁGINAS n".

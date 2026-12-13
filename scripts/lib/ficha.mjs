@@ -92,7 +92,13 @@ const BOTAO_TEM = [/adicionar ao carrinho/i, /\bcomprar\b/i, /\bcompre\b/i];
 // <input>, "Até as princesas fazem cocô!" deu `null` lá três dias seguidos,
 // sobrou o "Produto Indisponível" da Ciranda e o check o esgotou em 01/12 com
 // a Martins Fontes em pronta entrega. Mesmo filtro de tamanho dos inputs.
-export const SELETOR_BOTOES = 'input[type=submit], input[type=button], input[type=image], a.buy-button';
+//
+// O site novo da Companhia usa <button data-testid="buy-button">, e só no livro
+// da página (a vitrine é <a>). Sem ele, as 19 fichas da Companhia voltavam
+// `null` toda rodada, de 01/12 a 13/12. Esgotado, o botão some e a tela diz
+// "Livro Indisponível", que o FORA não casa: ver FORA_COMPANHIA.
+export const SELETOR_BOTOES = 'input[type=submit], input[type=button], input[type=image], a.buy-button, button[data-testid="buy-button"]:not([disabled])';
+const FORA_COMPANHIA = /\bLivro\s+(?:(?:E-book|Audiolivro|Audiobook)\s+)*Indispon[íi]vel\b/i;
 
 // O buy box da Amazon traz o endereço de entrega da sessão do navegador
 // ("Enviar para <nome> - <cidade> <CEP>"), e a nota ilegível vai pra página
@@ -152,6 +158,7 @@ export function estoqueDaPagina({ host, texto, titulo, amazon, botoes }) {
   // Negativo ganha do positivo: a Ciranda mostra seletor de quantidade E
   // "Produto Indisponível" na mesma tela.
   for (const re of FORA) { const m = t.match(re); if (m) return { ok: false, nota: m[0] }; }
+  if (/companhiadasletras\./.test(host)) { const m = t.match(FORA_COMPANHIA); if (m) return { ok: false, nota: m[0] }; }
   for (const re of TEM) { const m = t.match(re); if (m) return { ok: true, nota: m[0] }; }
   const b = semMarcas(botoes);
   for (const re of BOTAO_TEM) { if (re.test(b)) return { ok: true, nota: `botão de compra na tela: "${corta(b, 40)}"` }; }

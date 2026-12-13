@@ -1,0 +1,114 @@
+{
+  "isbn13": "9788595540064",
+  "titulo": "Caio usa o troninho",
+  "autor": "Liesbet Slegers",
+  "ilustrador": "Liesbet Slegers",
+  "tradutor": "Diego Salerno Rodrigues",
+  "editora": "Carochinha",
+  "ano": 2017,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "desfralde"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "1 a 3",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse no site da Carochinha",
+      "url": "https://carochinhaeditora.com.br/produto/caio-usa-o-troninho/",
+      "trecho": "Caio ganhou um penico da mamãe. Afinal, as crianças mais velhas fazem xixi no troninho! A primeira vez não dá muito certo… Mas, aos poucos, Caio começa a aprender, até ficar craque no assunto!",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica no site da Carochinha",
+      "url": "https://carochinhaeditora.com.br/produto/caio-usa-o-troninho/",
+      "trecho": "Tradução Diego Salerno Rodrigues Acabamento Brochura Páginas 32 ISBN 9788595540064 Faixa etária 1,5-3 anos Ano 2017",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/caio-usa-o-troninho-821401/p",
+      "trecho": "EDITORA CAROCHINHA ISBN 9788595540064 PÁGINAS 32",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "página do livro na Amazon",
+      "url": "https://www.amazon.com.br/dp/8595540063",
+      "trecho": "Liesbet Slegers (Autor, Ilustrador), Diego Salerno Rodrigues (Tradutor)",
+      "acessado_em": "2026-12-13"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que a primeira vez no penico não dá muito certo e que Caio aprende aos poucos, mas não descreve o que dá errado nem como a mãe reage. Não diz quem narra nem se há páginas para o adulto dentro do livro. Nenhuma das fichas lidas dá o título nem o ano da edição original.",
+  "nao_aborda": "Pela sinopse, a história é a do primeiro penico, durante o aprendizado; ela não fala de fralda pelo nome, da noite, de xixi na cama nem de usar a privada.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/caio-usa-o-troninho-821401/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8595540063"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-13"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-13"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/caio-usa-o-troninho-821401/p",
+        "isbn13": "9788595540064",
+        "titulo_bateu": true,
+        "trecho": "CAIO USA O TRONINHO - SLEGERS, LIESBET | Livraria Martins Fontes",
+        "em": "2026-12-13"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-13",
+  "capa": {
+    "arquivo": "9788595540064.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1519372-292-292/821401.jpg?v=638458570982200000",
+    "obtida_em": "2026-12-13",
+    "sha1": "3c50e2a1c208461769e5be5e0bf09fa1a5cc55b7",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN, e a da editora e a da Amazon trazem o mesmo. A editora escreve a faixa etária como \"1,5-3 anos\"; a tabela só usa anos inteiros, por isso aparece 1 a 3. A ficha da Amazon diz \"1 - 11 anos\", e a página segue a editora. A página da editora também descreve o uso do livro no desfralde, em texto de divulgação que não citamos."
+}

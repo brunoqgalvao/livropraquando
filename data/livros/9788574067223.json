@@ -1,0 +1,112 @@
+{
+  "isbn13": "9788574067223",
+  "titulo": "Marco queria dormir",
+  "autor": "Gabriela Keselman",
+  "ilustrador": "Noemí Villamuza",
+  "tradutor": "Mell Brites",
+  "editora": "Companhia das Letrinhas",
+  "ano": 2016,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "medo-do-escuro"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 5",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse no site do Grupo Companhia das Letras (selo Companhia das Letrinhas)",
+      "url": "https://www.companhiadasletras.com.br/9788574067223-marco-queria-dormir/p",
+      "trecho": "À noite, parece que tudo se transforma: o que é pequeno fica grande, o que é concreto vira abstrato e as coisas são engolidas pela escuridão. Era por isso que Marco não conseguia dormir. Para ajudá-lo, sua mãe tenta de tudo: cria um traje antimosquitos, escreve uma carta à Lua, arranja um bastão de escalada para manter o filho firme na cama...",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica no site do Grupo Companhia das Letras",
+      "url": "https://www.companhiadasletras.com.br/9788574067223-marco-queria-dormir/p",
+      "trecho": "Lançamento 05/07/2016 ISBN 978-85-7406-722-3 Acabamento Livro brochura Páginas 32 Formato 20x26 cm Peso 152 g Idade Indicada A partir de 4 anos até 5 anos Tradução Mell Brites Ilustração Noemí Villamuza Título Original De verdad que no podía",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/marco-queria-dormir-783996/p",
+      "trecho": "EDITORA COMPANHIA DAS LETRINHAS ISBN 9788574067223 PÁGINAS 32",
+      "acessado_em": "2026-12-13"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que o que falta a Marco é \"algo mais simples, que não tem forma nem cor\", mas não conta o que é nem como a noite termina. Também não diz quem narra nem se o texto é rimado. A página da editora tem uma seção \"Para professores\" que não abrimos, então não dizemos se há material para o adulto. Nenhuma fonte lida dá o ano da edição original.",
+  "nao_aborda": "A sinopse fala de não conseguir dormir porque as coisas são \"engolidas pela escuridão\"; ela não usa a palavra medo e não fala de luz acesa, de monstro nem de dormir sozinho.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Companhia das Letras",
+        "url": "https://www.companhiadasletras.com.br/9788574067223-marco-queria-dormir/p"
+      },
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/marco-queria-dormir-783996/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8574067229"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-13"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-13"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "companhiadasletras.com.br",
+        "url": "https://www.companhiadasletras.com.br/9788574067223-marco-queria-dormir/p",
+        "isbn13": "9788574067223",
+        "titulo_bateu": true,
+        "trecho": "Marco queria dormir | Companhia das Letras",
+        "em": "2026-12-13"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-13",
+  "capa": {
+    "arquivo": "9788574067223.jpg",
+    "fonte": "companhiadasletras.com.br",
+    "url": "https://ciadasletras.vtexassets.com/arquivos/ids/220112/capa-escala-9788574067223.jpg?v=639246702738000000",
+    "obtida_em": "2026-12-13",
+    "sha1": "e958de0be64200e175800022d7c711dbb234dba1",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da editora, que imprime o ISBN, o mesmo da ficha da Martins Fontes.",
+  "titulo_original": "De verdad que no podía"
+}
