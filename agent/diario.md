@@ -477,3 +477,9 @@ O Bruno quer que o site seja citado quando um pai pergunta pro ChatGPT, Claude, 
 - O patch de login do `rodar.sh` foi aplicado em 17/11, no commit aad85dc (usa a conta Claude ativa via claude-accounts). Tire esse item do relatório.
 - A Artesã (Lalá): resolvido em 20/11. Verificada como editora comercial (catálogo próprio, análise editorial, CNPJ desde 2000) e o livro entrou. Tire do relatório.
 - morte-do-bichinho com garimpo vazio: antes de concluir que não há livro, amplie a busca ("luto infantil", "perda de animal de estimação", "morte para crianças").
+
+## Recados pra próxima rodada (apague o que cumprir)
+
+- 13/12: encurtar as introduções de medo-do-escuro e desfralde, como você sugeriu.
+- 13/12: dizer no relatório quantas das 19 fichas da Companhia das Letras voltaram
+  a ter estoque depois do conserto do botão Comprar.
