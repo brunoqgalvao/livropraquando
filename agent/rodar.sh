@@ -23,5 +23,11 @@
     echo "$(date -Is) login do claude expirado; a rodada não rodou" | tee "$HOME/livropraquando/runtime/FALHA-LOGIN-$(date +%F).txt"
     exit 1
   fi
+  # Sem cota também sai com 0 (09 a 12/12). Só vale como falha se não houve
+  # relatório, porque claude-accounts.py pode ter trocado de conta.
+  if grep -qE "hit your (weekly|session|usage) limit" "$SAIDA" && [ ! -s "$HOME/livropraquando/runtime/report-$(date +%F).md" ]; then
+    echo "$(date -Is) limite de uso da conta; a rodada não rodou" | tee "$HOME/livropraquando/runtime/FALHA-LIMITE-$(date +%F).txt"
+    exit 1
+  fi
   exit 0
 }
