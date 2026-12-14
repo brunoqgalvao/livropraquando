@@ -34,17 +34,17 @@
   "evidencias": [
     {
       "tipo": "sinopse_editora",
-      "veiculo": "sinopse da editora no Coletivo Leitor (Scipione)",
-      "url": "https://www.coletivoleitor.com.br/livro/bibi-vai-para-a-escola",
+      "veiculo": "sinopse da editora no Coletivo Leitor (Scipione), cópia arquivada em 13/04/2026",
+      "url": "https://web.archive.org/web/20260413120438/https://www.coletivoleitor.com.br/livro/bibi-vai-para-a-escola",
       "trecho": "Bibi não quer ir para a escola porque acha que não vai gostar de nada por lá. Mas, no primeiro dia de aula, ela tem uma agradável surpresa.",
-      "acessado_em": "2026-09-18"
+      "acessado_em": "2026-12-14"
     },
     {
       "tipo": "material_editora",
-      "veiculo": "classificação e materiais na página da editora (Coletivo Leitor)",
-      "url": "https://www.coletivoleitor.com.br/livro/bibi-vai-para-a-escola",
+      "veiculo": "classificação e materiais na página da editora (Coletivo Leitor), cópia arquivada em 13/04/2026",
+      "url": "https://web.archive.org/web/20260413120438/https://www.coletivoleitor.com.br/livro/bibi-vai-para-a-escola",
       "trecho": "Iniciantes (4-5 anos): Alguém lê para mim · Bebês (0-3 anos): Alguém lê para mim · Educação Infantil […] Ler na Íntegra · Degustação · Guia do Professor",
-      "acessado_em": "2026-09-18"
+      "acessado_em": "2026-12-14"
     }
   ],
   "nao_coberto": "A sinopse não diz qual é a \"agradável surpresa\" nem quem narra a história. A faixa \"0 a 5\" é a soma das duas etiquetas de idade que a editora põe na página (0-3 e 4-5 anos). O material para o adulto que a página oferece é um guia do professor; ela não menciona nada voltado a pais.",
@@ -53,13 +53,12 @@
     "estado": "a_venda",
     "compra": [
       {
-        "loja": "Coletivo Leitor (editora)",
-        "url": "https://www.coletivoleitor.com.br/livro/bibi-vai-para-a-escola",
-        "esgotado_se": "nada encontrado"
-      },
-      {
         "loja": "Amazon",
         "url": "https://www.amazon.com.br/dp/8526259415"
+      },
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/bibi-vai-para-a-escola-238790/p"
       }
     ],
     "resolucoes": [
@@ -78,7 +77,7 @@
     ]
   },
   "curadoria": "agente",
-  "verificado_em": "2026-09-18",
+  "verificado_em": "2026-12-14",
   "capa": {
     "arquivo": "9788526259416.jpg",
     "fonte": "coletivoleitor.com.br",
@@ -95,5 +94,6 @@
       "url": "https://books.google.com.br/books?id=ec6uYgEACAAJ",
       "verificado_em": "2026-09-18"
     }
-  ]
+  ],
+  "nota": "Em 14/12/2026 a página do livro no site da editora dava \"nada encontrado\"; a sinopse, a faixa de idade e a lista de materiais citadas aqui vêm da cópia dessa página guardada pelo Internet Archive em 13/04/2026. Por isso não sabemos se a editora ainda oferece o guia do professor."
 }

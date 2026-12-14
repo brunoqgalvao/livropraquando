@@ -220,8 +220,8 @@
       "estoque": {
         "a_venda": true,
         "onde": [
-          "coletivoleitor.com.br: não deu leitura (nenhum sinal de estoque na página)",
-          "amazon.com.br: Em estoque"
+          "amazon.com.br: Em estoque",
+          "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
         "em": "2026-12-14"
       }
