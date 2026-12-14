@@ -1,0 +1,113 @@
+{
+  "isbn13": "9786558083078",
+  "titulo": "Novidades na mochila",
+  "subtitulo": "Duda vai à escola",
+  "autor": "Mariana Marinho",
+  "ilustrador": "Lisie De Lucca",
+  "editora": "Paulinas",
+  "ano": 2024,
+  "paginas": 32,
+  "situacoes": [
+    "primeiro-dia-de-aula"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "sim",
+      "base": 1
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/novidades-na-mochila-1120321/p",
+      "trecho": "O livro conta a história de Duda, uma criança curiosa que, depois de ter explorado os cantinhos de sua casa, vai começar a frequentar a escola – um lugar especial, com pessoas diferentes e brinquedos coloridos, onde vai se divertir muito. Ela leva sua nova mochila e começa a descobrir as maravilhas sobre as quais os pais lhe falaram, mas, ao mesmo tempo, tem alguns sentimentos e sensações que, além de alegria, geram receios.",
+      "acessado_em": "2026-12-14"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/novidades-na-mochila-1120321/p",
+      "trecho": "No final, sugere o uso de fantoches, que podem ser montados a partir de moldes e usados como recurso pedagógico.",
+      "acessado_em": "2026-12-14"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/novidades-na-mochila-1120321/p",
+      "trecho": "EDITORA PAULINAS ISBN 9786558083078 PÁGINAS 32",
+      "acessado_em": "2026-12-14"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6558083078",
+      "trecho": "Editora ‏ : ‎ Paulinas Editora Data da publicação ‏ : ‎ 7 novembro 2024 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6558083078 ISBN-13 ‏ : ‎ 978-6558083078",
+      "acessado_em": "2026-12-14"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que Duda conquista segurança e faz novos vínculos na escola, mas não descreve nenhuma cena, não diz quais são os receios nem se há choro ou despedida dos pais na porta. Não diz quem narra, a idade de Duda nem se o texto é rimado. Nenhuma das fichas lidas indica idade, e o site da Paulinas não abriu para nós. A Paulinas é editora católica, mas a sinopse não fala em fé, então o enquadramento fica em aberto.",
+  "nao_aborda": "Pela sinopse, é a entrada de uma criança na escola pela primeira vez; ela não fala em creche, em troca de escola nem em volta às aulas.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6558083078"
+      },
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/novidades-na-mochila-1120321/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-14"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-14"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/novidades-na-mochila-1120321/p",
+        "isbn13": "9786558083078",
+        "titulo_bateu": true,
+        "trecho": "NOVIDADES NA MOCHILA - MARINHO, MARIANA | Livraria Martins Fontes",
+        "em": "2026-12-14"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-14",
+  "capa": {
+    "arquivo": "9786558083078.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/51-2v1d+kML._SL1200_.jpg",
+    "obtida_em": "2026-12-14",
+    "sha1": "207ae880c9fd5128d548d63db63919d14a5b945c",
+    "largura": 500,
+    "altura": 500
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN, e a da Amazon traz o mesmo. O ano (2024) vem da Amazon. O nome da ilustradora segue a capa, que escreve Lisie De Lucca. A sinopse também conta que a autora partiu da própria experiência em sala de aula e se dirige a pais e professores. Em 14/12 a Amazon tinha 3 exemplares e a Martins Fontes vendia sob encomenda."
+}

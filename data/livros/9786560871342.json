@@ -1,0 +1,108 @@
+{
+  "isbn13": "9786560871342",
+  "titulo": "Cresço e apareço: Escola... e agora?",
+  "autor": "Liliana Cinetto e Federico Bonifacini",
+  "editora": "Gato Amarelo",
+  "ano": 2025,
+  "paginas": 14,
+  "situacoes": [
+    "primeiro-dia-de-aula"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3 a 5",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/cresco-e-apareco--escola----e-agora----vol--1-1168428/p",
+      "trecho": "Bem-vindo ao maravilhoso mundo de Nina e seus amigos! Desta vez, Fran acaba de se mudar para o bairro e entra na escola. Tudo é novo e ele não sabe como se aproximar das pessoas. Venha acompanhá-lo nesta aventura inesquecível.",
+      "acessado_em": "2026-12-14"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/cresco-e-apareco--escola----e-agora----vol--1-1168428/p",
+      "trecho": "EDITORA GATO AMARELO ISBN 9786560871342 PÁGINAS 14",
+      "acessado_em": "2026-12-14"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6560871347",
+      "trecho": "Editora ‏ : ‎ Gato Amarelo Data da publicação ‏ : ‎ 1 outubro 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 14 páginas ISBN-10 ‏ : ‎ 6560871347 ISBN-13 ‏ : ‎ 978-6560871342 Peso do produto ‏ : ‎ 440 g Idade de leitura ‏ : ‎ 3 - 5 anos",
+      "acessado_em": "2026-12-14"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se é a primeira vez de Fran numa escola ou uma troca de escola por causa da mudança, nem como ele se aproxima das outras crianças ou como a história termina. Não diz quem narra nem a idade de Fran. A capa traz os nomes de Liliana Cinetto e Federico Bonifacini sem dizer quem escreve e quem ilustra, e as fichas lidas não dizem se é tradução. Não há indicação de material para o adulto.",
+  "nao_aborda": "Pela sinopse, o assunto é chegar a um bairro e a uma escola onde não se conhece ninguém; ela não fala de separação dos pais, de choro na porta nem de creche.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/cresco-e-apareco--escola----e-agora----vol--1-1168428/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6560871347"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/942398-cresco-e-apareco-escola-e-agora-escola/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-14"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-14"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/cresco-e-apareco--escola----e-agora----vol--1-1168428/p",
+        "isbn13": "9786560871342",
+        "titulo_bateu": true,
+        "trecho": "CRESÇO E APAREÇO: ESCOLA... E AGORA? - VOL. 1 | Livraria Martins Fontes",
+        "em": "2026-12-14"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-14",
+  "capa": {
+    "arquivo": "9786560871342.jpg",
+    "fonte": "livrariadavila.com.br",
+    "url": "https://livrariadavila.vteximg.com.br/arquivos/ids/9675026/9786560871342.jpg?v=639258569351030000",
+    "obtida_em": "2026-12-14",
+    "sha1": "10032e22696227762f0780bff8e1e64a4d2077d3",
+    "largura": 300,
+    "altura": 300
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN. Atenção à foto: em 14/12 a página da Martins Fontes mostrava a capa de outro livro da coleção (\"Cadê a minha chupeta?!\"), embora título, sinopse e ISBN sejam deste; a capa daqui vem da Livraria da Vila. O ano (2025) vem da Amazon, que dá 1º de outubro de 2025. A idade (3 a 5) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. Autoria: a capa traz os dois nomes e a Martins Fontes e a Livraria da Vila não trazem autor; a página segue a capa."
+}

@@ -231,8 +231,12 @@ incompleto vale mais que um catálogo completo e inventado.
    **Garimpo de 13/12: 2 novos em desfralde (os dois entraram)**, o 2º seguido,
    então `desfralde` **volta ao rodízio automático**. No mesmo dia,
    `medo-do-escuro` rendeu 2 e `morte-do-bichinho` e creche vieram vazios.
-   Próximos garimpos à mão: primeiro-dia-de-aula em 14/12, medo-do-escuro e
-   morte-do-bichinho em 27/12. Ver
+   **Garimpo de 14/12 em primeiro-dia-de-aula: 2 novos (os dois entraram)**,
+   então ela também **volta ao rodízio automático**. No mesmo dia a automática
+   de desfralde veio vazia (1ª desde a volta; com a 2ª seguida, sai de novo).
+   Próximos garimpos à mão: medo-do-escuro e morte-do-bichinho em 27/12.
+   **Foto de loja pode ser de outro livro:** em 14/12 a ficha da Martins Fontes
+   de "Escola... e agora?" mostrava a capa de "Cadê a minha chupeta?!". Ver
    `runtime/decisoes-2026-10-12.md`, `-10-16.md`, `-10-23.md`, `-11-20.md` e `-11-23.md`.
    **Desde 25/11, `medo-do-escuro` e `morte-do-bichinho` têm garimpo a cada 2
    semanas** (próximo: 09/12), depois de 2 garimpos semanais seguidos sem nada
@@ -480,6 +484,4 @@ O Bruno quer que o site seja citado quando um pai pergunta pro ChatGPT, Claude, 
 
 ## Recados pra próxima rodada (apague o que cumprir)
 
-- 13/12: encurtar as introduções de medo-do-escuro e desfralde, como você sugeriu.
-- 13/12: dizer no relatório quantas das 19 fichas da Companhia das Letras voltaram
-  a ter estoque depois do conserto do botão Comprar.
+- (nenhum)
