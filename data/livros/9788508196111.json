@@ -1,0 +1,119 @@
+{
+  "isbn13": "9788508196111",
+  "titulo": "Princesa Arabela vira irmã mais velha",
+  "autor": "Mylo Freeman",
+  "tradutor": "Marcos Bagno",
+  "editora": "Ática",
+  "ano": 2021,
+  "paginas": 32,
+  "situacoes": [
+    "vai-nascer-um-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/princesa-arabela-vira-irma-mais-velha-932935/p",
+      "trecho": "A princesa Arabela passa a maior parte do tempo brincando sozinha. Agora ela vai ter um irmãozinho ou uma irmãzinha para brincar junto. Mas qual seria a opção mais legal? Uma irmãzinha? Arabela fica animada com a ideia, até conhecer a irmãzinha do príncipe Mime... Talvez um irmão então? Mas os irmãos menores da princesa Ling são muito chatos... Até que um dia, os pais de Arabela lhe dão uma surpresa.",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/princesa-arabela-vira-irma-mais-velha-932935/p",
+      "trecho": "Autor: FREEMAN, MYLO Tradutor: BAGNO, MARCOS Editora: ATICA *",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/princesa-arabela-vira-irma-mais-velha-932935/p",
+      "trecho": "EDITORA ATICA * ISBN 9788508196111 PÁGINAS 32",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8508196113",
+      "trecho": "Editora ‏ : ‎ Ática Data da publicação ‏ : ‎ 12 janeiro 2021 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8508196113 ISBN-13 ‏ : ‎ 978-8508196111",
+      "acessado_em": "2026-12-15"
+    }
+  ],
+  "nao_coberto": "A sinopse não conta qual é a surpresa dos pais, nem se o bebê nasce no livro ou como Arabela reage. Não diz quem narra, se o texto é rimado nem se há páginas para o adulto. A idade ficou em aberto porque as fontes não batem: a ficha da Amazon diz 6 a 8 anos e a BookTrust, entidade britânica de leitura, indica 3 a 5 para a edição em inglês.",
+  "nao_aborda": "Pela sinopse, a história compara irmãos dos amigos enquanto o bebê não chega; ela não fala de parto nem da rotina com o bebê em casa. A gravidez aparece na capa, com Arabela abraçada à barriga da mãe, mas não na sinopse.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8508196113"
+      },
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/princesa-arabela-vira-irma-mais-velha-932935/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-15"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-15"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/princesa-arabela-vira-irma-mais-velha-932935/p",
+        "isbn13": "9788508196111",
+        "titulo_bateu": true,
+        "trecho": "PRINCESA ARABELA VIRA IRMÃ MAIS VELHA - FREEMAN, MYLO | Livraria Martins Fontes",
+        "em": "2026-12-15"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-15",
+  "capa": {
+    "arquivo": "9788508196111.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71zjFHJa7DL._SL1200_.jpg",
+    "obtida_em": "2026-12-15",
+    "sha1": "0cc71859bbe43145d90acaf9c4f1779ae1668d1a",
+    "largura": 420,
+    "altura": 600
+  },
+  "idade_recusada": [
+    {
+      "valor": "6 a 8",
+      "fonte": "amazon.com.br",
+      "motivo": "a ficha da Amazon diz \"6 - 8 anos\" e a BookTrust indica 3 a 5 anos para a edição em inglês da mesma história, um ilustrado de 32 páginas; as duas não batem, e a Ática não aparece indicando idade nas fichas lidas",
+      "em": "2026-12-15"
+    }
+  ],
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN, e a da Amazon traz o mesmo. É tradução: em inglês a história se chama \"Princess Arabella is a Big Sister\". A nota biográfica da Martins Fontes apresenta Mylo Freeman como autora e ilustradora da própria obra, mas a ficha deste livro não traz crédito de ilustração. Em 15/12 a Martins Fontes tinha à venda e a Amazon, 3 exemplares."
+}

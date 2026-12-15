@@ -1,0 +1,106 @@
+{
+  "isbn13": "9788526018860",
+  "titulo": "Tem uma semente na barriga da mamãe",
+  "autor": "Christiane Gribel",
+  "ilustrador": "Patricia Sper e Flavia Renault",
+  "editora": "Global Editora",
+  "ano": 2013,
+  "paginas": 32,
+  "situacoes": [
+    "vai-nascer-um-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3 a 5",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 0
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tem-uma-semente-na-barriga-da-mamae-711531/p",
+      "trecho": "A história de Christiane Gribel é contada em primeira pessoa por uma garotinha: Outro dia eu notei uma coisinha esquisita na mamãe. Ela estava com a barriga parecida com a do papai. Ao ser indagada pela filha sobre o tamanho da barriga, a mãe explicou que o pai tinha posto uma sementinha ali. A menina, a partir daí, usa a imaginação e cria várias hipóteses sobre do que seria a semente.",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tem-uma-semente-na-barriga-da-mamae-711531/p",
+      "trecho": "EDITORA GLOBAL EDITORA ISBN 9788526018860 PÁGINAS 32",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8526018868",
+      "trecho": "Editora ‏ : ‎ Global Editora Data da publicação ‏ : ‎ 1 janeiro 2013 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8526018868 ISBN-13 ‏ : ‎ 978-8526018860 Peso do produto ‏ : ‎ 130 g Idade de leitura ‏ : ‎ 3 - 5 anos",
+      "acessado_em": "2026-12-15"
+    }
+  ],
+  "nao_coberto": "A sinopse não usa as palavras irmão nem grávida: fala da barriga da mãe, da semente que o pai pôs ali e da pergunta \"De onde vêm os bebês?\". Ela não diz se a menina descobre a resposta, se o bebê nasce no livro nem o que ela sente sobre ter um irmão. Também não diz se o texto é rimado nem se há páginas para o adulto.",
+  "nao_aborda": "Pela sinopse, o assunto é a barriga e a curiosidade da menina; ela não fala de ciúme, de dividir a atenção dos pais nem do bebê em casa.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8526018868"
+      },
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/tem-uma-semente-na-barriga-da-mamae-711531/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-15"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-15"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/tem-uma-semente-na-barriga-da-mamae-711531/p",
+        "isbn13": "9788526018860",
+        "titulo_bateu": true,
+        "trecho": "TEM UMA SEMENTE NA BARRIGA DA MAMÃE - GRIBEL, CHRISTIANE | Livraria Martins Fontes",
+        "em": "2026-12-15"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-15",
+  "capa": {
+    "arquivo": "9788526018860.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71q2Qjr+-AL._SL1200_.jpg",
+    "obtida_em": "2026-12-15",
+    "sha1": "89fdfc662d4f243a01a7738a10c4c4872c77c38e",
+    "largura": 600,
+    "altura": 547
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Martins Fontes, que imprime o ISBN, e a da Amazon traz o mesmo. Quem procura um livro sobre de onde vêm os bebês deve saber que a explicação que a sinopse mostra é a da sementinha. A idade (3 a 5) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. Em 15/12 a Martins Fontes tinha à venda e a Amazon, 1 exemplar."
+}

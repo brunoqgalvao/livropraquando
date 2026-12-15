@@ -1,0 +1,104 @@
+{
+  "isbn13": "9788532250544",
+  "titulo": "Para que serve uma barriga tão grande?",
+  "autor": "Rosa Amanda Strausz",
+  "ilustrador": "Ivan Zigg",
+  "editora": "FTD",
+  "paginas": 32,
+  "situacoes": [
+    "vai-nascer-um-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/para-que-serve-uma-barriga-tao-grande--530024/p",
+      "trecho": "Vai chegar um bebê novo na família. Mas ainda não chegou. Por enquanto, só o que existe mesmo é a enorme expectativa de seu irmão. Como será a vida depois da chegada do bebê? O amor da mãe vai ser dividido em dois? E o colo?",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/para-que-serve-uma-barriga-tao-grande--530024/p",
+      "trecho": "Os sentimentos do bezerrinho são semelhantes aos de qualquer criança: ele sente ciúme e medo de ser rejeitado, devido ao nascimento de um irmãozinho.",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/para-que-serve-uma-barriga-tao-grande--530024/p",
+      "trecho": "EDITORA FTD* ISBN 9788532250544 PÁGINAS 32",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8532250548",
+      "trecho": "Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8532250548 ISBN-13 ‏ : ‎ 978-8532250544 Peso do produto ‏ : ‎ 100 g Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-15"
+    }
+  ],
+  "nao_coberto": "A sinopse começa com o bebê ainda na barriga e lista as perguntas do irmão mais velho, mas não diz se o livro chega ao parto nem como as perguntas são respondidas. Não diz quem narra, se o texto é rimado nem se há páginas para o adulto. As fontes não batem no ano: o Google Books e as livrarias registram 2003 e a Amazon, 19 de setembro de 2018, por isso a página não mostra ano.",
+  "nao_aborda": "Pela sinopse, o assunto é a espera e o que o filho mais velho imagina que vai mudar; ela não descreve a rotina com o bebê já em casa.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8532250548"
+      },
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/para-que-serve-uma-barriga-tao-grande--530024/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "4990PgAACAAJ",
+        "isbn13": "9788532250544",
+        "titulo_bateu": true,
+        "em": "2026-12-15"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-15"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-15",
+  "capa": {
+    "arquivo": "9788532250544.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61yuXnCjdNL._SL1200_.jpg",
+    "obtida_em": "2026-12-15",
+    "sha1": "648bcee032bc535479904319cdc98056dc7c7f19",
+    "largura": 547,
+    "altura": 600
+  },
+  "nota": "Os personagens são animais: a sinopse diz que a autora e o ilustrador associam a mãe a uma vaca, e o filho é um bezerrinho que vive num ambiente doméstico. A idade (6 a 8) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; a Martins Fontes não indica idade. O Google Books registra 31 páginas; a Martins Fontes e a Amazon dizem 32. Em 15/12 a Amazon e a Martins Fontes tinham à venda."
+}

@@ -234,6 +234,11 @@ incompleto vale mais que um catálogo completo e inventado.
    **Garimpo de 14/12 em primeiro-dia-de-aula: 2 novos (os dois entraram)**,
    então ela também **volta ao rodízio automático**. No mesmo dia a automática
    de desfralde veio vazia (1ª desde a volta; com a 2ª seguida, sai de novo).
+   **Em 15/12 `desfralde` saiu do rodízio automático**: automáticas de 14 e
+   15/12 vazias. Garimpo à mão 1x por semana (próximo: 22/12). Fica no rodízio
+   só `primeiro-dia-de-aula` (15/12 vazia, 1ª desde a volta). No mesmo dia o
+   garimpo de `vai-nascer-um-irmao` rendeu 3 livros; a busca que achou dois deles
+   foi `barriga`.
    Próximos garimpos à mão: medo-do-escuro e morte-do-bichinho em 27/12.
    **Foto de loja pode ser de outro livro:** em 14/12 a ficha da Martins Fontes
    de "Escola... e agora?" mostrava a capa de "Cadê a minha chupeta?!". Ver
@@ -389,6 +394,12 @@ incompleto vale mais que um catálogo completo e inventado.
     `<button data-testid="buy-button">`, e as 19 fichas dela voltavam `null` em
     toda rodada desde 01/12, pelo menos. Esgotado lá é "Livro Indisponível". Se
     uma loja inteira vier `null` no log do render, é seletor, não bloqueio.
+
+    **Sexta e sétima, em 15/12**: a Panda Books usa `<button class="botao-comprar">`
+    e a Aletria escreve "Esse produto encontra-se indisponível". As duas davam
+    `null`. Também em 15/12 a capa da Amazon passou a vir em AVIF, com token novo
+    na URL; o `capas.mjs` agora tenta a versão grande em JPEG mesmo se a da página
+    não abrir.
 
     **Em 07/12 a ficha da Martins Fontes mudou de layout**: sumiram "Número da
     edição" e "Código de barras", e entrou um bloco "EDITORA X ISBN … PÁGINAS n".

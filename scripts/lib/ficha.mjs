@@ -67,7 +67,7 @@ export function idadeDaAmazon(amazon) {
   return { valor, trecho: linha, deLeitores: /sugerida pelo cliente/i.test(linha) };
 }
 
-const FORA = [/produto\s+indispon[íi]vel/i, /atualmente\s+indispon[íi]vel/i, /fora de estoque/i,
+const FORA = [/produto\s+indispon[íi]vel/i, /encontra-se\s+indispon[íi]vel/i, /atualmente\s+indispon[íi]vel/i, /fora de estoque/i,
               /sem estoque/i, /esgotad[oa]\b/i, /avise-me quando (?:chegar|estiver)/i,
               /n[ãa]o (?:est[áa]|se encontra) dispon[íi]vel/i,
               // A Amazon avisa assim quando o item não é comprável, e a frase é
@@ -97,7 +97,10 @@ const BOTAO_TEM = [/adicionar ao carrinho/i, /\bcomprar\b/i, /\bcompre\b/i];
 // da página (a vitrine é <a>). Sem ele, as 19 fichas da Companhia voltavam
 // `null` toda rodada, de 01/12 a 13/12. Esgotado, o botão some e a tela diz
 // "Livro Indisponível", que o FORA não casa: ver FORA_COMPANHIA.
-export const SELETOR_BOTOES = 'input[type=submit], input[type=button], input[type=image], a.buy-button, button[data-testid="buy-button"]:not([disabled])';
+//
+// Na Panda Books é <button class="botao-comprar">, também só no livro da página
+// (a vitrine usa btn-primary). Sem ele, os três livros da Panda davam `null`.
+export const SELETOR_BOTOES = 'input[type=submit], input[type=button], input[type=image], a.buy-button, button[data-testid="buy-button"]:not([disabled]), button.botao-comprar:not([disabled])';
 const FORA_COMPANHIA = /\bLivro\s+(?:(?:E-book|Audiolivro|Audiobook)\s+)*Indispon[íi]vel\b/i;
 
 // O buy box da Amazon traz o endereço de entrega da sessão do navegador

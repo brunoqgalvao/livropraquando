@@ -85,3 +85,16 @@ export function distancia(a, b) {
 // de qualquer par de capas de verdade.
 export const MESMA_FIGURA = 6;
 export const mesmaFigura = (a, b) => distancia(a, b) <= MESMA_FIGURA;
+
+// As lojas servem o thumbnail na página e guardam o grande na mesma URL, com
+// outro token de tamanho. 342px numa capa de 136px de largura fica borrada em
+// tela retina, e capa borrada é o mesmo que capa nenhuma pra quem está
+// escolhendo livro. Só troca se a versão pedida voltar realmente maior.
+export function variantesMaiores(src) {
+  const v = [];
+  if (/m\.media-amazon\.com/.test(src)) v.push(src.replace(/\._[^/?]+_\.([a-z]+)(\?.*)?$/i, '._SL1200_.$1'));
+  if (/cdl-static[^/]*\/covers\//.test(src)) for (const t of ['gg', 'g']) v.push(src.replace(/\/covers\/[a-z]+\//, `/covers/${t}/`));
+  if (/wp-content\/uploads/.test(src)) v.push(src.replace(/-\d{2,4}x\d{2,4}(\.[a-z]+)$/i, '$1'));
+  if (/cdn\.awsli\.com\.br\/\d+x\d+\//.test(src)) v.push(src.replace(/\/\d+x\d+\//, '/1600x1600/'));
+  return [...new Set(v)].filter(u => u !== src);
+}

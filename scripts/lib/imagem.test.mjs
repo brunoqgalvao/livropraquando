@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { dimensao, extensao, mostrarInteira, ahash, distancia, mesmaFigura } from './imagem.mjs';
+import { dimensao, extensao, mostrarInteira, ahash, distancia, mesmaFigura, variantesMaiores } from './imagem.mjs';
 
 let ok = 0, falhou = 0;
 const t = (nome, fn) => { try { fn(); ok++; } catch (e) { falhou++; console.log(`FALHOU: ${nome}\n  ${e.message}`); } };
@@ -83,6 +83,16 @@ t('o limite cabe entre a mesma figura reescalada e duas capas diferentes', () =>
   assert.equal(mesmaFigura('ffc3c1e1c3e7c7ff', 'ffc3c3c1dbe7c7ff'), true);
   assert.equal(mesmaFigura('c3c3c3c3c3c3c3e3', 'ffc3c3c1dbe7c7ff'), false);
   assert.equal(mesmaFigura('ffffff7f03080a03', 'fffffffd09000000'), false);
+});
+
+t('capa da Amazon com o token novo, em minúscula e com query, vira a grande', () => {
+  assert.deepEqual(variantesMaiores('https://m.media-amazon.com/images/I/71zjFHJa7DL._AC_AIweblab1392912,T3_FMavif_SF366,522_PQ70_.jpg?aicid=detailPage-mediaBlock'),
+    ['https://m.media-amazon.com/images/I/71zjFHJa7DL._SL1200_.jpg']);
+});
+
+t('capa da Amazon com o token antigo continua virando a grande, e a grande não se repete', () => {
+  assert.deepEqual(variantesMaiores('https://m.media-amazon.com/images/I/41VKGZL17-L._SY342_.jpg'), ['https://m.media-amazon.com/images/I/41VKGZL17-L._SL1200_.jpg']);
+  assert.deepEqual(variantesMaiores('https://m.media-amazon.com/images/I/41VKGZL17-L._SL1200_.jpg'), []);
 });
 
 console.log(`${ok} passaram, ${falhou} falharam`);

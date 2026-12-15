@@ -339,5 +339,18 @@ t('Companhia: "Livro E-book Indisponível" também é', () =>
 t('"Livro Indisponível" em outra loja não vira esgotado', () =>
   assert.equal(estoqueDaPagina({ host: 'exemplo.com.br', texto: PAGINA_CIA.replace('E-book R$ 62,90 Comprar', 'Indisponível'), botoes: '' }).ok, null));
 
+const PAGINA_PANDA = 'Página Inicial/Panda Books/Infantil/O penico do bebê O penico do bebê Autora: Josca Ailine Baroukh R$ 71,90 Quantidade: Comprar CEP: - Calcular frete Sinopse Avaliações Ficha Técnica E-book Saiba mais e-book Certo dia, o bebê percebe que os bichos não usam fralda, e que crianças de sua idade já estão usando o penico. Leia também O bloco R$71,90 Comprar';
+
+t('Panda: o seletor de botões pega o <button class="botao-comprar">', () =>
+  assert.match(SELETOR_BOTOES, /button\.botao-comprar:not\(\[disabled\]\)/));
+
+t('Panda: Comprar visível vale como à venda, e sem botão continua sem leitura', () => {
+  assert.equal(estoqueDaPagina({ host: 'pandabooks.com.br', texto: PAGINA_PANDA, botoes: 'Comprar' }).ok, true);
+  assert.equal(estoqueDaPagina({ host: 'pandabooks.com.br', texto: PAGINA_PANDA, botoes: '' }).ok, null);
+});
+
+t('Aletria: "Esse produto encontra-se indisponível" é fora de estoque', () =>
+  assert.equal(estoqueDaPagina({ host: 'aletria.com.br', texto: 'Assistir Vídeo IRMÃO, IRMÃOZINHO, IRMÃOZÃO Código: GL5ZWZVJK Ops! Esse produto encontra-se indisponível. Deixe seu e-mail que avisaremos quando chegar. Meu irmão chegou causando muita confusão. Roubou tudo o que era meu: espaço, brinquedos e atenção. E agora, o que eu faço?! Indicado para pré-leitores (a partir de 0 anos) ISBN: 9786586881578 32 páginas', botoes: '' }).ok, false));
+
 console.log(`${ok} passaram, ${falhou} falharam`);
 process.exit(falhou ? 1 : 0);

@@ -12,7 +12,7 @@
 import { P, lerTodos, gravar, canonicalLivro, hoje } from './lib.mjs';
 import { renderizar } from './navegador.mjs';
 import { tituloBate } from './resolve.mjs';
-import { dimensao, extensao, ahash, mesmaFigura } from './lib/imagem.mjs';
+import { dimensao, extensao, ahash, mesmaFigura, variantesMaiores } from './lib/imagem.mjs';
 import { redimensionar, cinzas8x8 } from './lib/redimensiona.mjs';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync } from 'node:fs';
@@ -32,19 +32,6 @@ const EXTRATOR = `(() => {
     .map(e => ({ src: e.currentSrc || e.src, alt: e.alt || '', w: e.naturalWidth, h: e.naturalHeight }));
   return { og: meta('og:image'), tw: meta('twitter:image'), doSeletor, imgs };
 })()`;
-
-// As lojas servem o thumbnail na página e guardam o grande na mesma URL, com
-// outro token de tamanho. 342px numa capa de 136px de largura fica borrada em
-// tela retina, e capa borrada é o mesmo que capa nenhuma pra quem está
-// escolhendo livro. Só troca se a versão pedida voltar realmente maior.
-function variantesMaiores(src) {
-  const v = [];
-  if (/m\.media-amazon\.com/.test(src)) v.push(src.replace(/\._[A-Z0-9_,]+_\./, '._SL1200_.'));
-  if (/cdl-static[^/]*\/covers\//.test(src)) for (const t of ['gg', 'g']) v.push(src.replace(/\/covers\/[a-z]+\//, `/covers/${t}/`));
-  if (/wp-content\/uploads/.test(src)) v.push(src.replace(/-\d{2,4}x\d{2,4}(\.[a-z]+)$/i, '$1'));
-  if (/cdn\.awsli\.com\.br\/\d+x\d+\//.test(src)) v.push(src.replace(/\/\d+x\d+\//, '/1600x1600/'));
-  return [...new Set(v)].filter(u => u !== src);
-}
 
 const LIXO = /\/banner|logo|sprite|\/menu\/|placeholder|sem[-_]imagem|no[-_]image|selo|icon|avatar|\.svg($|\?)/i;
 
@@ -141,13 +128,16 @@ for (const l of lerTodos(P.livros)) {
   for (const c of await candidatos(l)) {
     if (c.pontos <= 0) { rejeitados.push({ isbn13: l.isbn13, src: c.src, motivo: `pontuação ${c.pontos}: ${c.razoes.join(', ')}` }); continue; }
     try {
-      let { buf, dim, url } = await baixar(c.src);
-      for (const alt of variantesMaiores(c.src)) {
+      // A da página pode vir em AVIF, que dimensao() não lê, com a grande em JPEG.
+      let melhor = null, erro = null;
+      for (const u of [c.src, ...variantesMaiores(c.src)]) {
         try {
-          const maior = await baixar(alt);
-          if (maior.dim.w * maior.dim.h > dim.w * dim.h) { ({ buf, dim, url } = maior); }
-        } catch { /* variante não existe: fica com a que a página mostrou */ }
+          const x = await baixar(u);
+          if (!melhor || x.dim.w * x.dim.h > melhor.dim.w * melhor.dim.h) melhor = x;
+        } catch (e) { erro ??= e; }
       }
+      if (!melhor) throw erro;
+      let { buf, dim, url } = melhor;
       c.src = url;
       if (dim.w / dim.h > 2.2) throw new Error(`${dim.w}x${dim.h} é faixa, não capa`);
 
