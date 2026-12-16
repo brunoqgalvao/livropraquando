@@ -9,10 +9,12 @@ t('capa quadrada aparece inteira', () => assert.equal(mostrarInteira(600 / 600),
 t('lombada deitada aparece inteira', () => assert.equal(mostrarInteira(300 / 150), true));
 t('quase quadrada por pouco mais larga aparece inteira', () => assert.equal(mostrarInteira(600 / 590), true));
 
-// O outro lado da linha. Mudar isto é mudar a cara do site em 7 capas, então
-// tem que doer um teste.
+// O outro lado da linha. Mudar isto é mudar a cara do site em dezenas de
+// capas, então tem que doer um teste.
 t('capa retrato continua recortando', () => assert.equal(mostrarInteira(389 / 600), false));
-t('quase quadrada mais alta que larga continua recortando', () => assert.equal(mostrarInteira(593 / 600), false));
+t('quase quadrada mais alta que larga aparece inteira', () => assert.equal(mostrarInteira(591 / 600), true));
+t('"A raiva" (476x600) aparece inteira', () => assert.equal(mostrarInteira(476 / 600), true));
+t('retrato 3:4 continua recortando', () => assert.equal(mostrarInteira(450 / 600), false));
 
 // Sem capa medida o build passa 0 ou undefined; recortar é o padrão antigo e
 // não estraga nada, mas `undefined >= 1` já foi um jeito de virar NaN silencioso.

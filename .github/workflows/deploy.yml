@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      testar_retry:
+        description: Faz a 1ª tentativa falhar, para conferir a 2ª
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -18,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -55,8 +60,25 @@ jobs:
         if: vars.SITE_DOMINIO != ''
 
       - uses: actions/configure-pages@v5
+
+      # Em 25/11, 14/12 e 16/12 o upload passou e o deploy achou "0 artifact(s)".
+      # Um disparo novo resolvia. A 2ª tentativa sobe com outro nome, porque
+      # nome repetido na mesma execução dá conflito.
       - uses: actions/upload-pages-artifact@v4
+        continue-on-error: true
         with: { path: site, name: github-pages }
       - id: deploy
         uses: actions/deploy-pages@v4
-        with: { artifact_name: github-pages }
+        continue-on-error: true
+        with:
+          artifact_name: ${{ inputs.testar_retry && 'nao-existe' || 'github-pages' }}
+
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - if: steps.deploy.outcome == 'failure'
+        uses: actions/upload-pages-artifact@v4
+        with: { path: site, name: github-pages-2 }
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with: { artifact_name: github-pages-2 }

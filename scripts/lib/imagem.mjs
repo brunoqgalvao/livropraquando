@@ -38,10 +38,12 @@ export const extensao = (tipo) => ({ png: 'png', webp: 'webp', jpeg: 'jpg' }[tip
 // como "empo de escol" — eu recortei o arquivo na mão pra confirmar antes de
 // mexer. O "Bibo na escola" estava assim desde 18/09.
 //
-// A linha é 1.0: quadrada ou mais larga não cabe. Capa mais alta que larga
-// continua recortando — quanto de recorte a 0.86–0.99 aguenta é outra conversa,
-// e essa é de gosto, não de defeito.
-export const mostrarInteira = (proporcao) => Number.isFinite(proporcao) && proporcao >= 1;
+// A linha era 1.0 e em 16/12 desceu para 0.79 (runtime/decisoes-2026-12-16.md):
+// título cortado é pior que borda vazia. "Alex faz birra" (0.985) saía "LEX faz
+// birr" e "A raiva" (0.793) perdia o começo do "A". Abaixo disso o recorte come
+// menos de 8% de cada lado.
+export const INTEIRA_DESDE = 0.79;
+export const mostrarInteira = (proporcao) => Number.isFinite(proporcao) && proporcao >= INTEIRA_DESDE;
 
 // --- impressão perceptual (aHash 8x8) -----------------------------------
 // Existe porque sha1 não serve pra reconhecer placeholder de loja. Em 24/09 a

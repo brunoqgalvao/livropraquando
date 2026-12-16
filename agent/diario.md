@@ -248,6 +248,8 @@ incompleto vale mais que um catálogo completo e inventado.
    **"Tina agora tem um irmão" saiu do ar em 16/12** (Páginas Editora não
    verificada, pode cobrar do autor; `runtime/decisoes-2026-12-15.md`). Só volta
    com fonte primária de que a editora não cobra. Vale para os outros dela.
+   **Próxima situação: dentista** (17/12, `runtime/decisoes-2026-12-16.md`);
+   candidatos na fila de 16/12.
    Próximos garimpos à mão: medo-do-escuro e morte-do-bichinho em 27/12.
    **Foto de loja pode ser de outro livro:** em 14/12 a ficha da Martins Fontes
    de "Escola... e agora?" mostrava a capa de "Cadê a minha chupeta?!". Ver
@@ -483,6 +485,9 @@ largura e o `Tempo de escola` saiu como "empo de escol". Recortei o arquivo na
 mão pra confirmar antes de mexer. **Já está corrigido** — a regra virou
 `mostrarInteira()` em `lib/imagem.mjs`, com teste próprio (`imagem.test.mjs`, 9),
 e a linha é 1.0: quadrada ou mais larga aparece inteira. Não reabra.
+
+**Em 16/12 a linha desceu de 1.0 para 0.79**: as quase quadradas também aparecem
+inteiras. O parágrafo abaixo é histórico; a pergunta de gosto está encerrada.
 
 Uma correção de contagem no mesmo parágrafo: "outras **6** entre 0.86 e 0.99"
 são **7** (0.865, 0.896, 0.912, 0.935, 0.955, 0.965, 0.988). Essas continuam
