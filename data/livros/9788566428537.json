@@ -1,0 +1,113 @@
+{
+  "isbn13": "9788566428537",
+  "titulo": "A raiva de Antônio",
+  "autor": "Ian De Haes",
+  "tradutor": "Janice Florido",
+  "editora": "Saber e Ler",
+  "ano": 2019,
+  "origem": "traducao",
+  "paginas": 36,
+  "situacoes": [
+    "birra"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3 a 11",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-raiva-de-antonio-886852/p",
+      "trecho": "No começo foi só uma cabra que apareceu para mostrar o quanto Antônio estava bravo. Mas depois vieram o jacaré, o leão... Conforme sua raiva aumentava, o bicho que aparecia era maior! Até que... A raiva de Antônio ficou descomunal!",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-raiva-de-antonio-886852/p",
+      "trecho": "Autor: DE HAES, IAN Tradutor: FLORIDO, JANICE",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-raiva-de-antonio-886852/p",
+      "trecho": "EDITORA SABER E LER EDITORA ISBN 9788566428537 PÁGINAS 36",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8566428536",
+      "trecho": "Editora ‏ : ‎ Saber e Ler Data da publicação ‏ : ‎ 19 agosto 2019 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 36 páginas ISBN-10 ‏ : ‎ 8566428536 ISBN-13 ‏ : ‎ 978-8566428537 Peso do produto ‏ : ‎ 180 g Idade de leitura ‏ : ‎ 3 - 11 anos",
+      "acessado_em": "2026-12-16"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz por que Antônio fica bravo, nem o que acontece quando a raiva chega ao máximo. Não diz a idade dele, quem narra nem se há páginas para o adulto.",
+  "nao_aborda": "Pela sinopse, a raiva aparece na forma de bichos cada vez maiores; ela não fala de pais, de escola nem de uma situação específica.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/a-raiva-de-antonio-886852/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8566428536"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-16"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-16"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/a-raiva-de-antonio-886852/p",
+        "isbn13": "9788566428537",
+        "titulo_bateu": true,
+        "trecho": "A RAIVA DE ANTÔNIO - DE HAES, IAN | Livraria Martins Fontes",
+        "em": "2026-12-16"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-16",
+  "capa": {
+    "arquivo": "9788566428537.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61ZqL1FmjCL._SL1200_.jpg",
+    "obtida_em": "2026-12-16",
+    "sha1": "1de1803f784fccb0615e60f8ff5ba39e5595f107",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "A idade (3 a 11) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; é uma faixa larga. O ano (2019) também vem da Amazon."
+}

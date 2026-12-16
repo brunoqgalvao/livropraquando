@@ -1,0 +1,103 @@
+{
+  "isbn13": "9788566642308",
+  "titulo": "A raiva",
+  "autor": "Blandina Franco e José Carlos Lollo",
+  "editora": "Pequena Zahar",
+  "ano": 2014,
+  "paginas": 40,
+  "situacoes": [
+    "birra"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 5",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse no site do Grupo Companhia das Letras (selo Pequena Zahar)",
+      "url": "https://www.companhiadasletras.com.br/9788566642308-a-raiva/p",
+      "trecho": "Todo mundo já sentiu raiva em algum momento da vida. Ela pode surgir das coisas mais simples, como de um olhar de alguém meio de lado, um sorriso diferente, uma palavra torta... Até que tudo passa a alimentar essa raiva e logo ela se torna uma fúria!",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica no site do Grupo Companhia das Letras",
+      "url": "https://www.companhiadasletras.com.br/9788566642308-a-raiva/p",
+      "trecho": "Lançamento 09/10/2014 ISBN 978-85-66642-30-8 Acabamento Capa dura Páginas 40 Formato 25x20 cm Peso 200 g Idade Indicada A partir de 4 anos até 5 anos",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-raiva-739641/p",
+      "trecho": "EDITORA PEQUENA ZAHAR ISBN 9788566642308 PÁGINAS 40",
+      "acessado_em": "2026-12-16"
+    }
+  ],
+  "nao_coberto": "A sinopse conta como a raiva cresce e não diz o que acontece depois que ela vira fúria. Não diz se há uma criança na história, quem narra nem se há páginas para o adulto. As fichas listam os dois autores sem separar texto e ilustração.",
+  "nao_aborda": "Pela sinopse, a personagem é a própria raiva; ela não mostra uma criança fazendo birra nem um adulto por perto.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Companhia das Letras",
+        "url": "https://www.companhiadasletras.com.br/9788566642308-a-raiva/p"
+      },
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/a-raiva-739641/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8566642309"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "H3gzvgAACAAJ",
+        "isbn13": "9788566642308",
+        "titulo_bateu": true,
+        "em": "2026-12-16"
+      },
+      {
+        "fonte": "open_library",
+        "id": "/works/OL26415921W",
+        "isbn13": "9788566642308",
+        "titulo_bateu": true,
+        "em": "2026-12-16"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-16",
+  "capa": {
+    "arquivo": "9788566642308.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/51zqQmmCghL._SL1200_.jpg",
+    "obtida_em": "2026-12-16",
+    "sha1": "dafb97ddee5c673790570511e468fd7341675600",
+    "largura": 476,
+    "altura": 600
+  },
+  "nota": "A editora registra o Prêmio Jabuti 2015 no começo da sinopse. O acabamento diverge: capa dura no site da editora, brochura na Martins Fontes."
+}

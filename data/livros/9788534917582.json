@@ -1,0 +1,108 @@
+{
+  "isbn13": "9788534917582",
+  "titulo": "Ficar com raiva não é ruim",
+  "subtitulo": "Um livro infantil sobre a raiva",
+  "autor": "Michaelene Mundy",
+  "ilustrador": "R. W. Alley",
+  "editora": "Paulus",
+  "ano": 2001,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "birra"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/ficar-com-raiva-nao-e-ruim-564012/p",
+      "trecho": "Você pode ficar com raiva e ainda assim ser bom. Afinal, todos nós nos irritamos de vez em quando. Isso é normal. Mas o que devemos fazer com a nossa raiva? Temos alguma escolha? Ficar com raiva não é ruim diz que as crianças têm escolhas, do mesmo modo que os adultos amorosos podem escolher sobre o que ensinar-lhes com relação à raiva.",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/ficar-com-raiva-nao-e-ruim-564012/p",
+      "trecho": "UM LIVRO INFANTIL SOBRE A RAIVA Autor: MUNDY, MICHAELENE Ilustrador: ALLEY, R. W. Editora: PAULUS *",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/ficar-com-raiva-nao-e-ruim-564012/p",
+      "trecho": "EDITORA PAULUS * ISBN 9788534917582 PÁGINAS 32",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8534917582",
+      "trecho": "Editora ‏ : ‎ Paulus Editora Data da publicação ‏ : ‎ 1 dezembro 2001 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8534917582 ISBN-13 ‏ : ‎ 978-8534917582",
+      "acessado_em": "2026-12-16"
+    }
+  ],
+  "nao_coberto": "A sinopse não conta uma história nem cita personagens, e não diz quais são as escolhas de que fala. Não há idade indicada nas fichas lidas. A Paulus é uma editora católica, mas a sinopse não diz se o texto tem conteúdo religioso.",
+  "nao_aborda": "Pela sinopse, o livro conversa com a criança sobre a raiva; ela não descreve uma birra nem uma cena do dia a dia.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/ficar-com-raiva-nao-e-ruim-564012/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8534917582"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "NajSPwAACAAJ",
+        "isbn13": "9788534917582",
+        "titulo_bateu": true,
+        "em": "2026-12-16"
+      },
+      {
+        "fonte": "open_library",
+        "id": "/works/OL13402601M",
+        "isbn13": "9788534917582",
+        "titulo_bateu": true,
+        "em": "2026-12-16"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-16",
+  "capa": {
+    "arquivo": "9788534917582.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81EjzzG8rCL._SL1200_.jpg",
+    "obtida_em": "2026-12-16",
+    "sha1": "264ac319f601a893be0050a73b111b22e1aa8f83",
+    "largura": 597,
+    "altura": 600
+  },
+  "nota": "O ano (2001) é o que a Amazon dá para a edição."
+}

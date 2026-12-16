@@ -239,6 +239,15 @@ incompleto vale mais que um catálogo completo e inventado.
    só `primeiro-dia-de-aula` (15/12 vazia, 1ª desde a volta). No mesmo dia o
    garimpo de `vai-nascer-um-irmao` rendeu 3 livros; a busca que achou dois deles
    foi `barriga`.
+   **16/12: birra no ar** com 8 livros, da lista de 23/09 (garimpo na Martins
+   Fontes e na Vila: `birra`, `raiva`). Entra no rodízio automático; a 1ª
+   automática (16/12) só trouxe candidato fraco, anotado na fila.
+   `primeiro-dia-de-aula` teve a 2ª automática vazia seguida (15 e 16/12): com a
+   3ª, sai, como em 23/11. Da lista de 23/09 faltam dentista/médico (há títulos
+   em estoque, ver a fila), mudança de casa e adoção (poucos títulos infantis).
+   **"Tina agora tem um irmão" saiu do ar em 16/12** (Páginas Editora não
+   verificada, pode cobrar do autor; `runtime/decisoes-2026-12-15.md`). Só volta
+   com fonte primária de que a editora não cobra. Vale para os outros dela.
    Próximos garimpos à mão: medo-do-escuro e morte-do-bichinho em 27/12.
    **Foto de loja pode ser de outro livro:** em 14/12 a ficha da Martins Fontes
    de "Escola... e agora?" mostrava a capa de "Cadê a minha chupeta?!". Ver

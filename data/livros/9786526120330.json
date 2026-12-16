@@ -1,0 +1,105 @@
+{
+  "isbn13": "9786526120330",
+  "titulo": "Adeus, raiva. Olá, calma!",
+  "autor": "Ciranda Cultural",
+  "editora": "Ciranda Cultural",
+  "ano": 2025,
+  "paginas": 32,
+  "situacoes": [
+    "birra"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 5",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/adeus--raiva--ola--calma--1149252/p",
+      "trecho": "Virgílio, a coruja, estava tirando uma soneca tranquila quando — BÓIM! — levou uma bolada do nada! Que raiva! Ele ficou tão furioso que nem sabia o que fazer com tanto sentimento. Virgílio não é mau, só ainda não aprendeu a lidar com a raiva. Mas, com a ajuda de novos amigos, vai descobrir que sentir raiva é normal — o importante é aprender a expressar esse sentimento sem machucar ninguém.",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/adeus--raiva--ola--calma--1149252/p",
+      "trecho": "EDITORA CIRANDA CULTURAL ISBN 9786526120330 PÁGINAS 32",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6526120334",
+      "trecho": "Editora ‏ : ‎ Ciranda Cultural Data da publicação ‏ : ‎ 30 julho 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6526120334 ISBN-13 ‏ : ‎ 978-6526120330 Peso do produto ‏ : ‎ 340 g Idade de leitura ‏ : ‎ 4 - 5 anos",
+      "acessado_em": "2026-12-16"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz o que os novos amigos mostram a Virgílio, nem se ele machuca alguém antes disso. Não diz quem narra nem se há páginas para o adulto. As fichas trazem a própria editora no lugar do autor e não dão crédito de ilustração.",
+  "nao_aborda": "Pela sinopse, quem sente raiva é uma coruja que levou uma bolada; não há criança nem pais na história que ela descreve.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/adeus--raiva--ola--calma--1149252/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6526120334"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-16"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-16"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/adeus--raiva--ola--calma--1149252/p",
+        "isbn13": "9786526120330",
+        "titulo_bateu": true,
+        "trecho": "ADEUS, RAIVA. OLÁ, CALMA! - CIRANDA CULTURAL | Livraria Martins Fontes",
+        "em": "2026-12-16"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-16",
+  "autor_organizacao": true,
+  "capa": {
+    "arquivo": "9786526120330.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71c6SK8w+XL._SL1200_.jpg",
+    "obtida_em": "2026-12-16",
+    "sha1": "edb34436eab9a29800f01bc823739b87ef2c3335",
+    "largura": 575,
+    "altura": 600
+  },
+  "nota": "A capa traz o nome da coleção, \"O bosque dos sentimentos\". A idade (4 a 5) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2025) também vem da Amazon."
+}

@@ -1,0 +1,106 @@
+{
+  "isbn13": "9786526121443",
+  "titulo": "Caco zangado",
+  "autor": "Ciranda Cultural",
+  "editora": "Ciranda Cultural",
+  "ano": 2025,
+  "paginas": 24,
+  "situacoes": [
+    "birra"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 5",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "sim",
+      "base": 0
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/caco-zangado-1150701/p",
+      "trecho": "Quando Zeca pega a tinta do Caco, o crocodilo sente algo crescendo dentro dele: a raiva! Venha explorar as emoções com Caco nesta história encantadora, criada para ajudar os pequenos a entenderem o que sentem. Com dicas especiais para inspirar diálogos e momentos de aprendizado com as crianças",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/caco-zangado-1150701/p",
+      "trecho": "EDITORA CIRANDA CULTURAL ISBN 9786526121443 PÁGINAS 24",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6526121446",
+      "trecho": "Editora ‏ : ‎ Ciranda Cultural Data da publicação ‏ : ‎ 3 agosto 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 24 páginas ISBN-10 ‏ : ‎ 6526121446 ISBN-13 ‏ : ‎ 978-6526121443 Peso do produto ‏ : ‎ 160 g Idade de leitura ‏ : ‎ 4 - 5 anos",
+      "acessado_em": "2026-12-16"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz o que Caco faz com a raiva, nem se Zeca devolve a tinta ou como os dois terminam. Fala em dicas para conversar com as crianças, mas não diz quantas são nem quem as escreveu. As fichas trazem a própria editora no lugar do autor e não dão crédito de ilustração.",
+  "nao_aborda": "Pela sinopse, a briga é entre dois amigos por causa de uma tinta; ela não fala de birra com os pais.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/caco-zangado-1150701/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6526121446"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-16"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-16"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/caco-zangado-1150701/p",
+        "isbn13": "9786526121443",
+        "titulo_bateu": true,
+        "trecho": "CACO ZANGADO - CIRANDA CULTURAL | Livraria Martins Fontes",
+        "em": "2026-12-16"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-16",
+  "autor_organizacao": true,
+  "capa": {
+    "arquivo": "9786526121443.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61TliM1L43L._SL1200_.jpg",
+    "obtida_em": "2026-12-16",
+    "sha1": "d91ddb86835856ce3e9002d87ec97027b79d87bf",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "Faz parte da coleção \"Meu Primeiro Livro de Emoções\". A idade (4 a 5) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2025) também vem da Amazon."
+}

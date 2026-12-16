@@ -1,0 +1,113 @@
+{
+  "isbn13": "9786560250499",
+  "titulo": "Vamos para casa, Lucas!",
+  "autor": "Danielle Graf e Katja Seide",
+  "ilustrador": "Günther Jakobs",
+  "tradutor": "Hedi Gnädinger",
+  "editora": "Camaleão",
+  "ano": 2024,
+  "origem": "traducao",
+  "paginas": 24,
+  "situacoes": [
+    "birra"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "nao_coberto"
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vamos-para-casa--lucas--1095654/p",
+      "trecho": "Vou balançar só mais cinco vezes! Lucas não quer ir para casa, mas seus pais, sim. A chuva não atrapalha em nada. Há tanto para ele descobrir: pedrinhas e galhos, caracóis gosmentos e poças d’água lamacentas.",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vamos-para-casa--lucas--1095654/p",
+      "trecho": "Autor: GRAF, DANIELLE | SEIDE, KATJA Ilustrador: JAKOBS, GUNTHER Tradutor: GNÄDINGER, HEDI",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vamos-para-casa--lucas--1095654/p",
+      "trecho": "EDITORA CAMALEAO EDITORA ISBN 9786560250499 PÁGINAS 24",
+      "acessado_em": "2026-12-16"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6560250490",
+      "trecho": "Editora ‏ : ‎ Camaleão Data da publicação ‏ : ‎ 31 maio 2024 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 24 páginas ISBN-10 ‏ : ‎ 6560250490 ISBN-13 ‏ : ‎ 978-6560250499",
+      "acessado_em": "2026-12-16"
+    }
+  ],
+  "nao_coberto": "A sinopse não usa as palavras birra nem raiva: diz só que Lucas não quer ir para casa e os pais querem. Não conta se ele chora ou grita, o que os pais fazem nem como a volta termina. Não diz quem narra nem se há páginas para o adulto. A ficha da Amazon diz \"12 anos e acima\", o que não combina com um ilustrado de 24 páginas; a idade ficou em aberto.",
+  "nao_aborda": "Pela sinopse, o assunto é a demora para ir embora de um passeio; ela não descreve uma crise de raiva.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/vamos-para-casa--lucas--1095654/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6560250490"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "4kIk0QEACAAJ",
+        "isbn13": "9786560250499",
+        "titulo_bateu": true,
+        "em": "2026-12-16"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-16"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-16",
+  "capa": {
+    "arquivo": "9786560250499.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71NQoXkUmyL._SL1200_.jpg",
+    "obtida_em": "2026-12-16",
+    "sha1": "18b189d2b671f8a4f6e94e1cf7f463c82c074a41",
+    "largura": 600,
+    "altura": 600
+  },
+  "idade_recusada": [
+    {
+      "valor": "12+",
+      "fonte": "amazon.com.br",
+      "motivo": "a ficha da Amazon diz \"12 anos e acima\" para um livro ilustrado de 24 páginas; faixa incoerente com o formato (regra de 22/11)",
+      "em": "2026-12-16"
+    }
+  ],
+  "nota": "Entrou nesta situação porque a sinopse trata do momento em que a criança não quer ir embora. O ano (2024) vem da Amazon. Das mesmas autoras e do mesmo ilustrador, \"Alex faz birra\" trata da raiva de forma direta."
+}
