@@ -61,11 +61,10 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
-      # Em 25/11, 14/12 e 16/12 o upload passou e o deploy achou "0 artifact(s)".
-      # Um disparo novo resolvia. A 2ª tentativa sobe com outro nome, porque
-      # nome repetido na mesma execução dá conflito.
+      # Em 25/11, 14/12 e 16/12 o upload passou e o deploy, 1 s depois, não achou
+      # o artifact: a listagem do GitHub atrasa. A 2ª tentativa espera e usa o
+      # MESMO artifact; subir outro (testado em 16/12) cai no mesmo atraso.
       - uses: actions/upload-pages-artifact@v4
-        continue-on-error: true
         with: { path: site, name: github-pages }
       - id: deploy
         uses: actions/deploy-pages@v4
@@ -75,10 +74,7 @@ jobs:
 
       - if: steps.deploy.outcome == 'failure'
         run: sleep 30
-      - if: steps.deploy.outcome == 'failure'
-        uses: actions/upload-pages-artifact@v4
-        with: { path: site, name: github-pages-2 }
       - id: deploy2
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
-        with: { artifact_name: github-pages-2 }
+        with: { artifact_name: github-pages }
