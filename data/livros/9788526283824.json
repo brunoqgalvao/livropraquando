@@ -1,0 +1,110 @@
+{
+  "isbn13": "9788526283824",
+  "titulo": "Quem tem medo de dentista?",
+  "autor": "Fanny Joly e Jean-Noel Rochut",
+  "editora": "Scipione",
+  "paginas": 32,
+  "situacoes": [
+    "dentista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 1
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/quem-tem-medo-de-dentista--666842/p",
+      "trecho": "É difícil ficar tranquilo num cenário de fios retorcidos, brocas, alicates assustadores e dentaduras expostas.",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/quem-tem-medo-de-dentista--666842/p",
+      "trecho": "QUEM TEM MEDO DE DENTISTA? Favoritar Autor: JOLY, FANNY | ROCHUT, JEAN-NOEL",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/quem-tem-medo-de-dentista--666842/p",
+      "trecho": "EDITORA SCIPIONE ** ISBN 9788526283824 PÁGINAS 32",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8526283820",
+      "trecho": "Editora ‏ : ‎ Scipione Data da publicação ‏ : ‎ 16 dezembro 2019 Edição ‏ : ‎ 7ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8526283820 ISBN-13 ‏ : ‎ 978-8526283824 Peso do produto ‏ : ‎ 140 g Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-17"
+    }
+  ],
+  "nao_coberto": "A sinopse tem uma frase só, sobre o cenário do consultório. Não diz quem é o paciente, o que acontece na consulta nem como o livro termina. As fichas dão os dois nomes como autores, sem separar texto de ilustração, e não trazem tradutor.",
+  "nao_aborda": "A sinopse não fala de cárie, de dor de dente nem de escovação.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/quem-tem-medo-de-dentista--666842/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8526283820"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/quem-tem-medo-de-dentista--666842/p",
+        "isbn13": "9788526283824",
+        "titulo_bateu": true,
+        "trecho": "QUEM TEM MEDO DE DENTISTA? - JOLY, FANNY | ROCHUT, JEAN-NOEL | Livraria Martins Fontes",
+        "em": "2026-12-17"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-17",
+  "capa": {
+    "arquivo": "9788526283824.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81pTNSwe-0L._SL1200_.jpg",
+    "obtida_em": "2026-12-17",
+    "sha1": "2956557dadf1031b2f1ae411eda36dd6d5f67eac",
+    "largura": 426,
+    "altura": 600
+  },
+  "nota": "Sem ano na página porque as fontes não concordam: a Martins Fontes registra 6ª edição, de 2011, e a Amazon registra 7ª edição, de 2019, para o mesmo ISBN. A idade (6 a 8) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes."
+}

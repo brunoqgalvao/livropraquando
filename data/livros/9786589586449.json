@@ -1,0 +1,112 @@
+{
+  "isbn13": "9786589586449",
+  "titulo": "Havia um menino com um buraco no dente",
+  "autor": "Lenice Gomes e Tino Freitas",
+  "ilustrador": "Mariana Massarani",
+  "editora": "Abacatte",
+  "ano": 2022,
+  "paginas": 52,
+  "situacoes": [
+    "dentista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 5",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/havia-um-menino-com-um-buraco-no-dente-1036927/p",
+      "trecho": "Um menino com um buraco no dente foi ao dentista. Ao ouvir o zumbido do motorzinho, diferentemente da irritação habitual, ele abriu a boca, fechou os olhos e viajou para o mundo da imaginação.",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/havia-um-menino-com-um-buraco-no-dente-1036927/p",
+      "trecho": "Autor: GOMES, LENICE | FREITAS, TINO Ilustrador: MASSARANI, MARIANA",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/havia-um-menino-com-um-buraco-no-dente-1036927/p",
+      "trecho": "EDITORA ABACATTE EDITORIAL ISBN 9786589586449 PÁGINAS 52",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6589586446",
+      "trecho": "Editora ‏ : ‎ Abacatte Data da publicação ‏ : ‎ 11 outubro 2022 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 52 páginas ISBN-10 ‏ : ‎ 6589586446 ISBN-13 ‏ : ‎ 978-6589586449 Peso do produto ‏ : ‎ 260 g Idade de leitura ‏ : ‎ 4 - 5 anos",
+      "acessado_em": "2026-12-17"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se o menino sente medo ou dor, como é o dentista nem o que acontece quando ele abre os olhos. Não diz quem narra nem se há páginas para o adulto.",
+  "nao_aborda": "Pela sinopse, quase tudo se passa na imaginação do menino, com personagens de contos populares; ela não explica o que o dentista faz.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/havia-um-menino-com-um-buraco-no-dente-1036927/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6589586446"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/havia-um-menino-com-um-buraco-no-dente-1036927/p",
+        "isbn13": "9786589586449",
+        "titulo_bateu": true,
+        "trecho": "HAVIA UM MENINO COM UM BURACO NO DENTE - GOMES, LENICE | FREITAS, TINO | Livraria Martins Fontes",
+        "em": "2026-12-17"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-17",
+  "capa": {
+    "arquivo": "9786589586449.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61nAxI4pCgL._SL1200_.jpg",
+    "obtida_em": "2026-12-17",
+    "sha1": "76b5af989c8c6228cf0b5f6175b0208d67ce543f",
+    "largura": 501,
+    "altura": 600
+  },
+  "nota": "A idade (4 a 5) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2022) aparece igual na Amazon e no cadastro da Martins Fontes."
+}

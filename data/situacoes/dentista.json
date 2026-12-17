@@ -1,0 +1,39 @@
+{
+  "slug": "dentista",
+  "titulo": "Livro pra quando a criança vai ao dentista ou está com dor de dente",
+  "pergunta": "Qual livro ler com a criança antes de ir ao dentista?",
+  "descricao": "{N_livros} livros com edição brasileira sobre ir ao dentista, ter medo da consulta ou ter dor de dente. Em \"O jacaré com dor de dente\" e \"Lobo Mau com dor de dente\", a sinopse fala só da dor e não cita dentista. \"O livro do dentista\" é sobre a profissão, sem história de consulta. Idade indicada em {n_idade} dos {n_livros}.",
+  "faixas": [
+    {
+      "isbn13": "9788534534314",
+      "base": 0,
+      "faixa": "de 4 a 6 anos (pela editora)"
+    },
+    {
+      "isbn13": "9788577230556",
+      "base": 0,
+      "faixa": "de 6 a 8 anos (pela editora)"
+    },
+    {
+      "isbn13": "9788574062365",
+      "base": 0,
+      "faixa": "de 9 a 11 anos, sobre a profissão (pela editora)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-17",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "dentista",
+    "dor de dente",
+    "escovar os dentes",
+    "cárie"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "isbn13": "9788577230556",
+  "titulo": "O crocodilo e o dentista",
+  "autor": "Taro Gomi",
+  "ilustrador": "Taro Gomi",
+  "tradutor": "Stéphanie Havir",
+  "editora": "Berlendis & Vertecchia",
+  "ano": 2013,
+  "origem": "traducao",
+  "paginas": 36,
+  "situacoes": [
+    "dentista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-crocodilo-e-o-dentista-734307/p",
+      "trecho": "Neste livro, um crocodilo simpático com dor de dente tem de parar sua diversão para ir ao dentista, de quem tem medo. Este, por sua vez, terá de cuidar da dor de dente do crocodilo, porém, que dentista não teria medo de um crocodilo? Um precisa dar fim a sua dor, mas aqueles aparelhos medonhos... Outro precisa cumprir sua missão, mas aquela boca enorme e cheia de dentes...",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-crocodilo-e-o-dentista-734307/p",
+      "trecho": "Autor: GOMI, TARO Tradutor: HAVIR, STEPHANIE",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-crocodilo-e-o-dentista-734307/p",
+      "trecho": "EDITORA BERLENDIS & VERTECCHIA ISBN 9788577230556 PÁGINAS 36",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8577230554",
+      "trecho": "Editora ‏ : ‎ Berlendis Data da publicação ‏ : ‎ 5 novembro 2019 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 36 páginas ISBN-10 ‏ : ‎ 8577230554 ISBN-13 ‏ : ‎ 978-8577230556 Peso do produto ‏ : ‎ 80 g Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-17"
+    }
+  ],
+  "nao_coberto": "A sinopse apresenta o medo dos dois lados, mas não diz como é o tratamento, se dói nem como o crocodilo e o dentista se despedem. Não diz quem narra nem se há páginas para o adulto.",
+  "nao_aborda": "Pela sinopse, o paciente é um crocodilo; não há criança nem pais na história que ela descreve.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-crocodilo-e-o-dentista-734307/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8577230554"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/o-crocodilo-e-o-dentista-734307/p",
+        "isbn13": "9788577230556",
+        "titulo_bateu": true,
+        "trecho": "O CROCODILO E O DENTISTA - GOMI, TARO | Livraria Martins Fontes",
+        "em": "2026-12-17"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-17",
+  "capa": {
+    "arquivo": "9788577230556.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91Rnx+B9ucL._SL1200_.jpg",
+    "obtida_em": "2026-12-17",
+    "sha1": "3b308088065a39c4c8e12c7342c186cc6d5ee15e",
+    "largura": 595,
+    "altura": 600
+  },
+  "nota": "O ano (2013) é o da 1ª edição no cadastro da Martins Fontes; a Amazon dá 2019 para o mesmo ISBN. A idade (6 a 8) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. Em 17/12 a Martins Fontes vendia só sob encomenda e a Amazon tinha 5 exemplares."
+}

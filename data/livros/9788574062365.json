@@ -1,0 +1,112 @@
+{
+  "isbn13": "9788574062365",
+  "titulo": "O livro do dentista",
+  "autor": "Daniel Korytnicki",
+  "ilustrador": "Marcelo Cipis",
+  "editora": "Companhia das Letrinhas",
+  "ano": 2004,
+  "paginas": 96,
+  "situacoes": [
+    "dentista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "9 a 11",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "adulto",
+      "base": 0
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-livro-do-dentista-68213/p",
+      "trecho": "Neste bem-humorado livro da Coleção Profissões, o dentista Daniel Korytnicki explica, baseado na própria experiência, como é trabalhar no comando do obturador. Daniel sabe que muita gente morre de medo de dentista, e por isso procura mostrar como os avanços tecnológicos facilitaram os tratamentos",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-livro-do-dentista-68213/p",
+      "trecho": "Autor: KORYTNICKI, DANIEL Ilustrador: CIPIS, MARCELO",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-livro-do-dentista-68213/p",
+      "trecho": "EDITORA COMPANHIA DAS LETRINHAS ISBN 9788574062365 PÁGINAS 96",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8574062367",
+      "trecho": "Editora ‏ : ‎ Companhia das Letrinhas Data da publicação ‏ : ‎ 22 novembro 2004 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 96 páginas ISBN-10 ‏ : ‎ 8574062367 ISBN-13 ‏ : ‎ 978-8574062365 Peso do produto ‏ : ‎ 220 g Idade de leitura ‏ : ‎ 9 - 11 anos",
+      "acessado_em": "2026-12-17"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se o livro descreve uma consulta passo a passo. O livro é de 2004, e a sinopse não diz se o que ele conta sobre tratamentos e pesquisas foi atualizado.",
+  "nao_aborda": "É um livro sobre a profissão e a história dela, contado por um dentista; pela sinopse, não há uma criança indo à consulta.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-livro-do-dentista-68213/p"
+      },
+      {
+        "loja": "Companhia das Letras",
+        "url": "https://www.companhiadasletras.com.br/9788574062365-o-livro-do-dentista/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8574062367"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "P8L9PgAACAAJ",
+        "isbn13": "9788574062365",
+        "titulo_bateu": true,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "open_library",
+        "id": "/works/OL13413652M",
+        "isbn13": "9788574062365",
+        "titulo_bateu": true,
+        "em": "2026-12-17"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-17",
+  "capa": {
+    "arquivo": "9788574062365.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81AjV3AvhOL._SL1200_.jpg",
+    "obtida_em": "2026-12-17",
+    "sha1": "179bae80b7d94b188db94062d41c8965e185c9a2",
+    "largura": 427,
+    "altura": 600
+  },
+  "nota": "A idade (9 a 11) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2004) aparece igual na Amazon e no cadastro da Martins Fontes."
+}

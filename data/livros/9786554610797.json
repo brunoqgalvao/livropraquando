@@ -1,0 +1,99 @@
+{
+  "isbn13": "9786554610797",
+  "titulo": "Lobo Mau com dor de dente",
+  "autor": "Daniel Kondo",
+  "ilustrador": "Daniel Kondo",
+  "editora": "Carambaia",
+  "ano": 2024,
+  "paginas": 48,
+  "situacoes": [
+    "dentista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3 a 5",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "nao_coberto"
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/lobo-mau-com-dor-de-dente-1113055/p",
+      "trecho": "o famoso e astuto Lobo Mau aparece nesta história com uma novidade: está com uma dor de dente insuportável. Famoso por estar sempre tentando enganar os outros, o vilão precisa agora de ajuda. E, desesperado, ele terá de apelar para velhos conhecidos: os Três Porquinhos, os Sete Cabritinhos, a Vovó da Chapeuzinho Vermelho",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/lobo-mau-com-dor-de-dente-1113055/p",
+      "trecho": "EDITORA CARAMBAIA * ISBN 9786554610797 PÁGINAS 48",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6554610790",
+      "trecho": "Editora ‏ : ‎ Carambaia Data da publicação ‏ : ‎ 20 setembro 2024 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 48 páginas ISBN-10 ‏ : ‎ 6554610790 ISBN-13 ‏ : ‎ 978-6554610797 Peso do produto ‏ : ‎ 480 g Idade de leitura ‏ : ‎ 3 - 5 anos",
+      "acessado_em": "2026-12-17"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se algum dos personagens ajuda o Lobo, se ele vai a um dentista nem como a dor acaba. Não diz quem narra nem se há páginas para o adulto.",
+  "nao_aborda": "A sinopse fala em dor de dente e não cita dentista nem consulta; quem sente a dor é o vilão dos contos, não uma criança.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/lobo-mau-com-dor-de-dente-1113055/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6554610790"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "0NFK0gEACAAJ",
+        "isbn13": "9786554610797",
+        "titulo_bateu": true,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "open_library",
+        "id": "/works/OL45873344W",
+        "isbn13": "9786554610797",
+        "titulo_bateu": true,
+        "em": "2026-12-17"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-17",
+  "capa": {
+    "arquivo": "9786554610797.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/51aghDKcKTL._SL1200_.jpg",
+    "obtida_em": "2026-12-17",
+    "sha1": "0058c3e5d06b3c5735917614ee8d11d98d418a8c",
+    "largura": 308,
+    "altura": 600
+  },
+  "nota": "A idade (3 a 5) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. Segundo a sinopse, o leitor gira o livro e vira as páginas de baixo para cima."
+}

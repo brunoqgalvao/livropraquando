@@ -1,0 +1,112 @@
+{
+  "isbn13": "9788532298850",
+  "titulo": "Não quero... escovar os dentes",
+  "autor": "Ana Oom",
+  "ilustrador": "Raquel Pinheiro",
+  "editora": "FTD",
+  "ano": 2014,
+  "paginas": 28,
+  "situacoes": [
+    "dentista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "0 a 5",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/nao-quero----escovar-os-dentes-787807/p",
+      "trecho": "Ao contrário do seu irmão, Diogo não gostava de escovar os dentes. Um dia, quando o dentista tratou de sua cárie, ele passou tanto medo que resolveu cuidar melhor dos dentes.",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/nao-quero----escovar-os-dentes-787807/p",
+      "trecho": "Autor: OOM, ANA Ilustrador: PINHEIRO, RAQUEL",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/nao-quero----escovar-os-dentes-787807/p",
+      "trecho": "EDITORA FTD* ISBN 9788532298850 PÁGINAS 28",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8532298850",
+      "trecho": "Editora ‏ : ‎ FTD Data da publicação ‏ : ‎ 26 abril 2021 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 28 páginas ISBN-10 ‏ : ‎ 8532298850 ISBN-13 ‏ : ‎ 978-8532298850 Peso do produto ‏ : ‎ 80 g Idade de leitura ‏ : ‎ 0 - 5 anos",
+      "acessado_em": "2026-12-17"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz o que o dentista faz nem por que Diogo sente tanto medo. Não diz quem narra nem se há páginas para o adulto.",
+  "nao_aborda": "Pela sinopse, é o medo no dentista que leva Diogo a cuidar dos dentes; ela não mostra uma consulta tranquila.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/nao-quero----escovar-os-dentes-787807/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8532298850"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/nao-quero----escovar-os-dentes-787807/p",
+        "isbn13": "9788532298850",
+        "titulo_bateu": true,
+        "trecho": "NÃO QUERO... ESCOVAR OS DENTES - OOM, ANA | Livraria Martins Fontes",
+        "em": "2026-12-17"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-17",
+  "capa": {
+    "arquivo": "9788532298850.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61LHelq-PFL._SL1200_.jpg",
+    "obtida_em": "2026-12-17",
+    "sha1": "71eb3b285a99d514ae4beb7c2751a18a38cac65e",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "O ano (2014) é o da 1ª edição no cadastro da Martins Fontes; a Amazon dá 2021 para o mesmo ISBN. A idade (0 a 5) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes."
+}

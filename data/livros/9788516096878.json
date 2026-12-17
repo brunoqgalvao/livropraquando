@@ -1,0 +1,104 @@
+{
+  "isbn13": "9788516096878",
+  "titulo": "O jacaré com dor de dente",
+  "autor": "Walcyr Carrasco",
+  "ilustrador": "Fabio Sgroi",
+  "editora": "Moderna",
+  "ano": 2015,
+  "paginas": 32,
+  "situacoes": [
+    "dentista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "nao_coberto"
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-jacare-com-dor-de-dente-757331/p",
+      "trecho": "De muitos dentes se faz um jacaré! Mas o que pode acontecer se o jacaré tem dor de dente? Alguém se aventura a cuidar dele? Saiba o que pode sair do bocão de um jacaré neste livrinho cheio de perigos e de história pra contar!",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-jacare-com-dor-de-dente-757331/p",
+      "trecho": "EDITORA MODERNA - LITERATURA ISBN 9788516096878 PÁGINAS 32",
+      "acessado_em": "2026-12-17"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8516096874",
+      "trecho": "Editora ‏ : ‎ Moderna Literatura Data da publicação ‏ : ‎ 25 maio 2015 Edição ‏ : ‎ 2ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8516096874 ISBN-13 ‏ : ‎ 978-8516096878 Peso do produto ‏ : ‎ 50 g Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-17"
+    }
+  ],
+  "nao_coberto": "A sinopse pergunta se alguém cuida do jacaré e não responde: não diz se há um dentista na história nem como a dor acaba. Não diz quem narra.",
+  "nao_aborda": "A sinopse fala em dor de dente e não cita dentista nem consulta; não há criança na parte que ela descreve.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-jacare-com-dor-de-dente-757331/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8516096874"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-17"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/o-jacare-com-dor-de-dente-757331/p",
+        "isbn13": "9788516096878",
+        "titulo_bateu": true,
+        "trecho": "O JACARÉ COM DOR DE DENTE - CARRASCO, WALCYR | Livraria Martins Fontes",
+        "em": "2026-12-17"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-17",
+  "capa": {
+    "arquivo": "9788516096878.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91f2J-32dUL._SL1200_.jpg",
+    "obtida_em": "2026-12-17",
+    "sha1": "ea27510de0d39efe5e4ea9bf30dc051e49d15cc6",
+    "largura": 502,
+    "altura": 600
+  },
+  "nota": "O crédito de ilustração vem da capa; as fichas das lojas não trazem. A idade (6 a 8) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2015) aparece igual na Amazon e no cadastro da Martins Fontes."
+}

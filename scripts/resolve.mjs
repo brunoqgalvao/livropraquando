@@ -106,7 +106,10 @@ export async function openLibrary({ isbn, titulo }) {
 const EXTRATOR_FICHA = `(() => ({
   url: location.href,
   titulo: document.title,
-  texto: document.body ? document.body.innerText : '',
+  // A CPB escreve o ISBN na aba "Informações Adicionais", que nasce fechada, e
+  // innerText pula aba fechada. Só nessa loja, o texto da aba entra junto.
+  texto: (document.body ? document.body.innerText : '') + (/(^|\\.)cpb\\.com\\.br$/.test(location.hostname)
+    ? ' ' + [...document.querySelectorAll('#desc *')].flatMap(e => [...e.childNodes]).filter(n => n.nodeType === 3).map(n => n.data.trim()).join(' ') : ''),
   amazon: /amazon\\./.test(location.hostname) ? {
     ficha: [...document.querySelectorAll('#detailBullets_feature_div li, #productDetailsTable li, #detailBulletsWrapper_feature_div li')]
       .map(e => e.innerText.replace(/\\s+/g, ' ').trim()).filter(Boolean),

@@ -248,8 +248,14 @@ incompleto vale mais que um catálogo completo e inventado.
    **"Tina agora tem um irmão" saiu do ar em 16/12** (Páginas Editora não
    verificada, pode cobrar do autor; `runtime/decisoes-2026-12-15.md`). Só volta
    com fonte primária de que a editora não cobra. Vale para os outros dela.
-   **Próxima situação: dentista** (17/12, `runtime/decisoes-2026-12-16.md`);
-   candidatos na fila de 16/12.
+   **17/12: dentista no ar** com 8 livros (garimpo: `dentista`, `dente`, `dentes`
+   na Martins Fontes e na Vila, e busca na web, que achou o da CPB). Entra no
+   rodízio automático, ainda sem 1ª automática.
+   **Em 17/12 `primeiro-dia-de-aula` saiu do rodízio automático**: 3ª automática
+   vazia seguida (15, 16 e 17/12). Garimpo à mão 1x por semana (próximo: 24/12).
+   `birra` teve a 2ª automática seguida sem aproveitável (16 e 17/12).
+   A loja da CPB escreve o ISBN numa aba fechada; o `resolve.mjs` lê essa aba,
+   só nesse site.
    Próximos garimpos à mão: medo-do-escuro e morte-do-bichinho em 27/12.
    **Foto de loja pode ser de outro livro:** em 14/12 a ficha da Martins Fontes
    de "Escola... e agora?" mostrava a capa de "Cadê a minha chupeta?!". Ver
