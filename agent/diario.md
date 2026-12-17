@@ -254,6 +254,10 @@ incompleto vale mais que um catálogo completo e inventado.
    **Em 17/12 `primeiro-dia-de-aula` saiu do rodízio automático**: 3ª automática
    vazia seguida (15, 16 e 17/12). Garimpo à mão 1x por semana (próximo: 24/12).
    `birra` teve a 2ª automática seguida sem aproveitável (16 e 17/12).
+   **Próxima situação: adoção** (18/12, `runtime/decisoes-2026-12-17.md`), com
+   cuidado extra no tom: nenhum livro que trate adoção como segredo ou drama.
+   Confira na sinopse e em resenha; se a fonte não deixar claro, fica na fila.
+   Candidatos na fila de 16/12. **Depois: médico** (pistas na fila de 17/12).
    A loja da CPB escreve o ISBN numa aba fechada; o `resolve.mjs` lê essa aba,
    só nesse site.
    Próximos garimpos à mão: medo-do-escuro e morte-do-bichinho em 27/12.
