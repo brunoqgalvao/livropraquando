@@ -1,0 +1,106 @@
+{
+  "isbn13": "9788506082829",
+  "titulo": "Ele é meu irmão!",
+  "autor": "Lenia Major",
+  "ilustrador": "Claire Vogel",
+  "editora": "Melhoramentos",
+  "ano": 2018,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "adocao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 7",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "metafora",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/ele-e-meu-irmao--836278/p",
+      "trecho": "o livro trata de forma simples e leve a adoação! Quem disse que irmãos são sempre parecidos? Em que um panda grandão e um dinossauro pequenininho se parecem? [...] Fisicamente, eles não se parecem em nada, mas papai e mamãe lhes dão os mesmos abraços e eles gostam das mesmas histórias, das mesmas brincadeiras e das mesmas comidas.",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/ele-e-meu-irmao--836278/p",
+      "trecho": "Autor: MAJOR, LENIA Ilustrador: VOGEL, CLAIRE Editora: MELHORAMENTOS",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/850608282X",
+      "trecho": "Editora ‏ : ‎ Melhoramentos Data da publicação ‏ : ‎ 28 fevereiro 2018 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 850608282X ISBN-13 ‏ : ‎ 978-8506082829 Peso do produto ‏ : ‎ 170 g Idade de leitura ‏ : ‎ 6 - 7 anos",
+      "acessado_em": "2026-12-18"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz qual dos dois irmãos foi adotado, quem narra nem como o livro termina. As fichas não trazem tradutor (a autora é francesa) nem o título original. Não achamos resenha.",
+  "nao_aborda": "Os irmãos são um panda e um dinossauro; a sinopse não fala de abrigo, de família de origem nem de como a adoção aconteceu.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/ele-e-meu-irmao--836278/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/850608282X"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/ele-e-meu-irmao--836278/p",
+        "isbn13": "9788506082829",
+        "titulo_bateu": true,
+        "trecho": "ELE É MEU IRMÃO! - MAJOR, LENIA | Livraria Martins Fontes",
+        "em": "2026-12-18"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-18",
+  "capa": {
+    "arquivo": "9788506082829.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/335550-292-292/836278_ampliada.jpg?v=637260407731000000",
+    "obtida_em": "2026-12-18",
+    "sha1": "4dabb516b45b7d78554d79b08045cd925d4ef265",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "A sinopse diz \"adoação\", com o erro de digitação da loja; a citação copia como está. Texto em letra bastão, para quem está aprendendo a ler. A idade (6 a 7) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes."
+}

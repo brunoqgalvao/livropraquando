@@ -1,0 +1,107 @@
+{
+  "isbn13": "9786554851626",
+  "titulo": "Onde está a mamãe?",
+  "autor": "Adriana Carranca",
+  "ilustrador": "Isabela Santos",
+  "editora": "Companhia das Letrinhas",
+  "ano": 2026,
+  "origem": "nacional",
+  "paginas": 48,
+  "situacoes": [
+    "adocao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4+",
+      "base": 0
+    },
+    "nomeia_evento": {
+      "valor": "metafora",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "sim",
+      "base": 0
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/onde-esta-a-mamae--1183736/p",
+      "trecho": "Durante uma tempestade, um bebê hipopótamo chamado Owen se perde de sua família e vai parar em uma reserva ecológica bem longe de casa. Assustado e confuso, o pequeno corre em busca de proteção atrás do casco de uma grande tartaruga, Mzee. [...] Quando o hipopótamo quer ir atrás da história da sua família biológica, a tartaruga se sente esquisita, mas concorda em ajudá-lo mesmo assim. [...] Adriana também reúne muitas referências para pais e crianças que adotaram e foram adotados. Indicado para leitores a partir de 4 anos.",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/onde-esta-a-mamae--1183736/p",
+      "trecho": "EDITORA COMPANHIA DAS LETRINHAS ISBN 9786554851626 PÁGINAS 48",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6554851623",
+      "trecho": "Editora ‏ : ‎ Companhia das Letrinhas Data da publicação ‏ : ‎ 20 janeiro 2026 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 48 páginas ISBN-10 ‏ : ‎ 6554851623 ISBN-13 ‏ : ‎ 978-6554851626",
+      "acessado_em": "2026-12-18"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se Owen encontra a família de origem nem como a história termina. Não diz quem narra. A sinopse é da editora; não achamos resenha independente.",
+  "nao_aborda": "É uma história de animais, sem crianças nem processo de adoção. Pela sinopse, o livro mostra a perda da família de origem (Owen fica \"assustado e confuso\") e a vontade de conhecê-la; não é uma história só de chegada feliz.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/onde-esta-a-mamae--1183736/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6554851623"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/onde-esta-a-mamae--1183736/p",
+        "isbn13": "9786554851626",
+        "titulo_bateu": true,
+        "trecho": "ONDE ESTÁ A MAMÃE? - CARRANCA, ADRIANA | Livraria Martins Fontes",
+        "em": "2026-12-18"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-18",
+  "capa": {
+    "arquivo": "9786554851626.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1756754-292-292/1183736.jpg?v=638986807404070000",
+    "obtida_em": "2026-12-18",
+    "sha1": "a9b760113d4ea2d124cfcec2f4899da758e4e79b",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "A idade (a partir de 4) está na sinopse da editora. A ficha da Amazon diz \"0 - 4 anos\"; ficou a da editora."
+}

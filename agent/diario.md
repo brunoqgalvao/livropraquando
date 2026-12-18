@@ -258,6 +258,12 @@ incompleto vale mais que um catálogo completo e inventado.
    cuidado extra no tom: nenhum livro que trate adoção como segredo ou drama.
    Confira na sinopse e em resenha; se a fonte não deixar claro, fica na fila.
    Candidatos na fila de 16/12. **Depois: médico** (pistas na fila de 17/12).
+   **18/12: adoção no ar** com 6 livros (garimpo: `adocao`, `adotado`, `adotiva`,
+   `adotivo`, `familia adotiva` na Martins Fontes e na Vila). Ficaram na fila os
+   que a fonte não deixou claro o tom (ver a fila de 18/12). Entra no rodízio
+   automático, ainda sem 1ª automática. O blog da Companhia das Letras mostra
+   "Confirm you are human" ao Chromium da VM: não cite de lá, a auditoria não abre.
+   **Próxima situação: médico** (pistas na fila de 17/12), depois mudança de casa.
    A loja da CPB escreve o ISBN numa aba fechada; o `resolve.mjs` lê essa aba,
    só nesse site.
    Próximos garimpos à mão: medo-do-escuro e morte-do-bichinho em 27/12.

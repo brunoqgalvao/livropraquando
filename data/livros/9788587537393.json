@@ -1,0 +1,98 @@
+{
+  "isbn13": "9788587537393",
+  "titulo": "O livro da família",
+  "autor": "Todd Parr",
+  "editora": "Panda Books",
+  "ano": 2003,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "adocao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-livro-da-familia-219801/p",
+      "trecho": "Com frases curtas, diretas e envolventes, Todd Parr trabalha neste livro as diferenças das famílias, abordando assuntos polêmicos como adoção, diferenças raciais, culturais e sociais.",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-livro-da-familia-219801/p",
+      "trecho": "EDITORA PANDA BOOKS ISBN 9788587537393 PÁGINAS 32",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8587537393",
+      "trecho": "Editora ‏ : ‎ Panda Books Data da publicação ‏ : ‎ 17 dezembro 2003 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8587537393 ISBN-13 ‏ : ‎ 978-8587537393",
+      "acessado_em": "2026-12-18"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz quanto do livro fala de adoção nem o que ele diz sobre ela. As fichas não trazem tradutor. A Amazon só tem a idade sugerida por clientes, que não usamos. Não achamos resenha.",
+  "nao_aborda": "Não é uma história de adoção: pela sinopse, é um livro de frases curtas sobre famílias diferentes, em que a adoção é um dos assuntos.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-livro-da-familia-219801/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8587537393"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "FNGePgAACAAJ",
+        "isbn13": "9788587537393",
+        "titulo_bateu": true,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "open_library",
+        "id": "/works/OL27056143W",
+        "isbn13": "9788587537393",
+        "titulo_bateu": true,
+        "em": "2026-12-18"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-18",
+  "capa": {
+    "arquivo": "9788587537393.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81yzR08nu4L._SL1200_.jpg",
+    "obtida_em": "2026-12-18",
+    "sha1": "f6aef634ab52e2d663ea79d1354826d377c49d11",
+    "largura": 600,
+    "altura": 600
+  }
+}

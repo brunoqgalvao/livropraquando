@@ -1,0 +1,97 @@
+{
+  "isbn13": "9786589642244",
+  "titulo": "Flávia e o bolo de chocolate",
+  "autor": "Míriam Leitão",
+  "ilustrador": "Bruna Assis Brasil",
+  "editora": "Rocquinho",
+  "ano": 2022,
+  "origem": "nacional",
+  "paginas": 36,
+  "situacoes": [
+    "adocao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "nao_coberto"
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "descrição do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6589642249",
+      "trecho": "Em meio aos questionamentos da pequena Flávia sobre a sua pele marrom – tão diferente da pele branquinha da mãe –, a premiada jornalista Míriam Leitão aborda temas delicados como adoção e questões raciais de forma sensível e lúdica para os pequenos.",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6589642249",
+      "trecho": "Editora ‏ : ‎ Rocquinho Data da publicação ‏ : ‎ 28 julho 2022 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 36 páginas ISBN-10 ‏ : ‎ 6589642249 ISBN-13 ‏ : ‎ 978-6589642244",
+      "acessado_em": "2026-12-18"
+    }
+  ],
+  "nao_coberto": "A sinopse não conta a história: não diz como Flávia descobre ou conversa sobre a adoção, quem narra nem como termina. A Amazon só tem a idade sugerida por clientes, que não usamos; a idade ficou em aberto. Não achamos resenha de imprensa.",
+  "nao_aborda": "Pela sinopse, a diferença de cor entre filha e mãe é o centro da história, junto com a adoção; ela não fala de abrigo nem de família de origem.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6589642249"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/819221-flavia-e-o-bolo-de-chocolate/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/6589642249",
+        "isbn13": "9786589642244",
+        "titulo_bateu": true,
+        "trecho": "Flávia e o bolo de chocolate : Leitão, Míriam, Brasil, Bruna Assis: Amazon.com.br: Livros",
+        "em": "2026-12-18"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-18",
+  "capa": {
+    "arquivo": "9786589642244.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71m0-aziymL._SL1200_.jpg",
+    "obtida_em": "2026-12-18",
+    "sha1": "d72df986c4e14b6051a47412a8718b57f87caaba",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "A primeira edição saiu pela Rocco Pequenos Leitores (ISBN 9788562500756), hoje indisponível na Martins Fontes. Esta é a edição da Rocquinho, de 2022."
+}

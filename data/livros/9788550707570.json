@@ -1,0 +1,108 @@
+{
+  "isbn13": "9788550707570",
+  "titulo": "Quando você chegou…",
+  "autor": "Harriet Evans",
+  "ilustrador": "Nia Tudor",
+  "tradutor": "Equipe VR Editora",
+  "editora": "Vergara & Riba",
+  "ano": 2026,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "adocao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3+",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "adulto",
+      "base": 0
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/quando-voce-chegou…-1196917/p",
+      "trecho": "Quando você chegou na nossa família, eu soube que era exatamente quem eu esperei e desejei. Dos primeiros encontros ao processo de nos acostumarmos uns aos outros e criarmos novas tradições, este livro aborda com sensibilidade a experiência da adoção e mostra que o amor é o maior elo de união entre pessoas e também da família",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/quando-voce-chegou…-1196917/p",
+      "trecho": "EDITORA VERGARA & RIBA ISBN 9788550707570 PÁGINAS 32",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8550707570",
+      "trecho": "Editora ‏ : ‎ VR Editora Data da publicação ‏ : ‎ 2 março 2026 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8550707570 ISBN-13 ‏ : ‎ 978-8550707570 Peso do produto ‏ : ‎ 360 g Idade de leitura ‏ : ‎ 3 anos e acima",
+      "acessado_em": "2026-12-18"
+    }
+  ],
+  "nao_coberto": "A sinopse é curta: pela primeira frase, quem fala é alguém da família que recebe a criança, mas ela não diz se é a mãe ou o pai, nem a idade da criança que chega, nem como o livro termina. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "A sinopse não fala da família de origem, de abrigo nem do processo legal da adoção.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/quando-voce-chegou…-1196917/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8550707570"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/quando-voce-chegou…-1196917/p",
+        "isbn13": "9788550707570",
+        "titulo_bateu": true,
+        "trecho": "QUANDO VOCÊ CHEGOU… - EVANS, HARRIET | Livraria Martins Fontes",
+        "em": "2026-12-18"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-18",
+  "capa": {
+    "arquivo": "9788550707570.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61umyTbm8hL._SL1200_.jpg",
+    "obtida_em": "2026-12-18",
+    "sha1": "ccbc26ad9e45135353e4e01820c68824c4c82d1c",
+    "largura": 594,
+    "altura": 600
+  },
+  "nota": "A ficha da Martins Fontes credita a tradução à \"Equipe VR Editora\". A idade (3 anos e acima) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes."
+}

@@ -1,0 +1,105 @@
+{
+  "isbn13": "9788551307335",
+  "titulo": "Meu irmão não anda, mas pode voar",
+  "autor": "Angel Barcelos",
+  "ilustrador": "Manoel Veiga",
+  "editora": "Yellowfante",
+  "ano": 2020,
+  "origem": "nacional",
+  "paginas": 24,
+  "situacoes": [
+    "adocao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6+",
+      "base": 0
+    },
+    "nomeia_evento": {
+      "valor": "nao_coberto"
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/meu-irmao-nao-anda--mas-pode-voar-936428/p",
+      "trecho": "Faixa etária: A partir de 6 anos Temas: irmãos, adoção, pessoa com deficiência (PcD), inclusão, empatia. Uma menina que se sente muito solitária pede sempre que a mãe lhe dê um irmãozinho. No dia em que faz sete anos, fica sabendo que ele vai chegar e, quando isso acontece, é muito, muito melhor do que ela imaginava!",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/meu-irmao-nao-anda--mas-pode-voar-936428/p",
+      "trecho": "EDITORA YELLOWFANTE ISBN 9788551307335 PÁGINAS 24",
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8551307339",
+      "trecho": "Editora ‏ : ‎ Yellowfante Data da publicação ‏ : ‎ 13 abril 2020 Edição ‏ : ‎ 2ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 24 páginas ISBN-10 ‏ : ‎ 8551307339 ISBN-13 ‏ : ‎ 978-8551307335",
+      "acessado_em": "2026-12-18"
+    }
+  ],
+  "nao_coberto": "A adoção aparece só na lista de temas: a sinopse não diz que o irmão é adotado com essas palavras, nem a idade dele, nem qual é a deficiência. Não diz quem narra nem como o livro termina. Não achamos resenha.",
+  "nao_aborda": "A história é contada do lado da irmã que espera; pela sinopse, não trata do ponto de vista da criança que chega nem do processo de adoção.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/meu-irmao-nao-anda--mas-pode-voar-936428/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8551307339"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-18"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/meu-irmao-nao-anda--mas-pode-voar-936428/p",
+        "isbn13": "9788551307335",
+        "titulo_bateu": true,
+        "trecho": "MEU IRMÃO NÃO ANDA, MAS PODE VOAR - BARCELOS, ANGEL | Livraria Martins Fontes",
+        "em": "2026-12-18"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-18",
+  "capa": {
+    "arquivo": "9788551307335.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81of51cfu+L._SL1200_.jpg",
+    "obtida_em": "2026-12-18",
+    "sha1": "b3125cb4d88ba1b2515d77edecc1f76233519a7e",
+    "largura": 464,
+    "altura": 600
+  },
+  "nota": "A idade (a partir de 6) está na sinopse da editora; a Amazon dá 6 a 7. A ficha da Amazon é da 2ª edição, de 2020."
+}

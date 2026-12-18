@@ -1,0 +1,40 @@
+{
+  "slug": "adocao",
+  "titulo": "Livro pra quando a criança foi adotada ou vai chegar um irmão por adoção",
+  "pergunta": "Qual livro ler com a criança sobre adoção?",
+  "descricao": "{N_livros} livros com edição brasileira em que a adoção aparece na sinopse. Em \"Onde está a mamãe?\" e \"Ele é meu irmão!\" a família é de animais; \"O livro da família\" fala de vários tipos de família, e a adoção é um dos assuntos. Não entrou livro cuja sinopse trate a adoção como segredo. Idade indicada: {n_idade} de {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9788550707570",
+      "base": 0,
+      "faixa": "a partir de 3 anos (pela ficha da Amazon)"
+    },
+    {
+      "isbn13": "9786554851626",
+      "base": 0,
+      "faixa": "a partir de 4 anos (pela editora)"
+    },
+    {
+      "isbn13": "9788506082829",
+      "base": 0,
+      "faixa": "de 6 a 7 anos, para quem está aprendendo a ler (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-18",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "adoção",
+    "adotado",
+    "adotada",
+    "filho adotivo",
+    "família adotiva"
+  ]
+}
