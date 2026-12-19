@@ -1,0 +1,107 @@
+{
+  "isbn13": "9786586983630",
+  "titulo": "Zeca vai ao médico",
+  "autor": "Anna McQuinn",
+  "ilustrador": "Ruth Hearson",
+  "tradutor": "Nina Rizzi",
+  "editora": "Pallas Mini",
+  "ano": 2026,
+  "origem": "traducao",
+  "paginas": 24,
+  "situacoes": [
+    "medico"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 6",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/zeca-vai-ao-medico-1211973/p",
+      "trecho": "Como toda criança, Zeca precisa que seus pais o levem à pediatra para ter certeza de que ele está crescendo forte e saudável. Além disso, é preciso estar com a vacinação em dia, para ficar ainda mais protegido.",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/zeca-vai-ao-medico-1211973/p",
+      "trecho": "EDITORA PALLAS MINI ISBN 9786586983630 PÁGINAS 24",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6586983630",
+      "trecho": "Editora ‏ : ‎ Pallas Mini Data da publicação ‏ : ‎ 20 julho 2026 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 24 páginas ISBN-10 ‏ : ‎ 6586983630 ISBN-13 ‏ : ‎ 978-6586983630 Peso do produto ‏ : ‎ 170 g Idade de leitura ‏ : ‎ 4 - 6 anos",
+      "acessado_em": "2026-12-19"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que Zeca vai à pediatra e toma vacina, mas não diz a idade dele, quem narra, se ele sente medo nem como a consulta termina. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é a consulta de rotina de uma criança saudável; o livro não fala de doença, de hospital nem de internação.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/zeca-vai-ao-medico-1211973/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6586983630"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-19"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-19"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/zeca-vai-ao-medico-1211973/p",
+        "isbn13": "9786586983630",
+        "titulo_bateu": true,
+        "trecho": "ZECA VAI AO MÉDICO - MCQUINN, ANNA | Livraria Martins Fontes",
+        "em": "2026-12-19"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-19",
+  "capa": {
+    "arquivo": "9786586983630.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1802289-292-292/1211973.jpg.jpg?v=639174158429800000",
+    "obtida_em": "2026-12-19",
+    "sha1": "282efbd7b2eda6a281a182cb62cc4894c83ab22d",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "A idade (4 a 6 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2026) é a data de publicação da mesma ficha."
+}

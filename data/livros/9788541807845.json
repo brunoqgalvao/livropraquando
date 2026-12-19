@@ -1,0 +1,107 @@
+{
+  "isbn13": "9788541807845",
+  "titulo": "Bom dia, doutor",
+  "autor": "Michaël Escoffier",
+  "ilustrador": "Matthieu Maudet",
+  "tradutor": "Graziela R. S. Costa Pinto",
+  "editora": "Edições SM",
+  "ano": 2015,
+  "origem": "traducao",
+  "paginas": 36,
+  "situacoes": [
+    "medico"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 7",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/bom-dia--doutor-797511/p",
+      "trecho": "A sala de espera do consultório está cheia- um jacaré, um elefante, uma ovelha, um pato, um coelho e um lobo esperam sua vez. O médico atende primeiro o jacaré, que tem dor de dente. Depois, é a vez do elefante, que tem algo no nariz. Quando vai chamar o terceiro paciente, restam apenas o lobo e a ovelha. O médico nem parece notar que a fila andou muito mais rápido que o esperado, e essa distração pode ser seu fim.",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/bom-dia--doutor-797511/p",
+      "trecho": "EDITORA SM EDIÇOES * ISBN 9788541807845 PÁGINAS 36",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8541807843",
+      "trecho": "Editora ‏ : ‎ EDIÇÕES SM Data da publicação ‏ : ‎ 8 julho 2015 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 36 páginas ISBN-10 ‏ : ‎ 8541807843 ISBN-13 ‏ : ‎ 978-8541807845 Peso do produto ‏ : ‎ 120 g Idade de leitura ‏ : ‎ 6 - 7 anos",
+      "acessado_em": "2026-12-19"
+    }
+  ],
+  "nao_coberto": "A sinopse para no suspense: não diz o que acontece com o médico nem com os pacientes que sumiram. Não diz quem narra nem se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é uma história de humor numa sala de espera de bichos; não acompanha uma criança na consulta nem fala de medo de médico.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/bom-dia--doutor-797511/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8541807843"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-19"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-19"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/bom-dia--doutor-797511/p",
+        "isbn13": "9788541807845",
+        "titulo_bateu": true,
+        "trecho": "BOM DIA, DOUTOR - ESCOFFIER, MICHAEL | Livraria Martins Fontes",
+        "em": "2026-12-19"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-19",
+  "capa": {
+    "arquivo": "9788541807845.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81ZYgxolY6L._SL1200_.jpg",
+    "obtida_em": "2026-12-19",
+    "sha1": "4b172131873c3232d70d7012859c899c307c25cf",
+    "largura": 583,
+    "altura": 600
+  },
+  "nota": "A idade (6 a 7 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. A ficha da Martins Fontes não credita ilustrador nem tradutora; os dois nomes estão impressos na capa."
+}

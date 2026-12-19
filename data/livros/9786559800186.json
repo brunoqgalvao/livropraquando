@@ -1,0 +1,107 @@
+{
+  "isbn13": "9786559800186",
+  "titulo": "Paddington precisa ir ao hospital",
+  "autor": "Michael Bond e Karen Jankel",
+  "ilustrador": "R. W. Alley",
+  "tradutor": "Stefano Volp",
+  "editora": "HarperKids",
+  "ano": 2022,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "medico"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3 a 7",
+      "base": 0
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 1
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/paddington-precisa-ir-ao-hospital-988868/p",
+      "trecho": "Ideal para crianças entre 3 e 7 anos, Paddington precisa ir ao hospital é um ótimo livro ilustrado para conversar sobre saúde infantil e cuidados médicos de forma lúdica e descontraída.",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/paddington-precisa-ir-ao-hospital-988868/p",
+      "trecho": "Quando os Brown encontram o urso Paddington desacordado na grama, incapaz de se lembrar onde está ou até mesmo o que a palavra “pão” significa, eles percebem imediatamente que algo está errado e chamam uma ambulância. É a primeira vez que o urso precisa ir ao hospital [...] Em meio a exames, injeções e procedimentos, Paddington descobre o universo do hospital com muita curiosidade, e um pouco de apreensão",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/paddington-precisa-ir-ao-hospital-988868/p",
+      "trecho": "EDITORA HARPER KIDS (BR) ISBN 9786559800186 PÁGINAS 32",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6559800180",
+      "trecho": "Editora ‏ : ‎ HarperKids Data da publicação ‏ : ‎ 15 abril 2022 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas",
+      "acessado_em": "2026-12-19"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz quem narra, de que exames e procedimentos se trata nem se o livro explica por que Paddington desmaiou. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o personagem é um urso levado de ambulância; o livro não fala de consulta de rotina nem de vacina como evento próprio.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/paddington-precisa-ir-ao-hospital-988868/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6559800180"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "8ZwB0AEACAAJ",
+        "isbn13": "9786559800186",
+        "titulo_bateu": true,
+        "em": "2026-12-19"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-19"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-19",
+  "capa": {
+    "arquivo": "9786559800186.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91qk3PY9pIL._SL1200_.jpg",
+    "obtida_em": "2026-12-19",
+    "sha1": "453e437d23423cd9ac84242e50e9daafd1803c08",
+    "largura": 588,
+    "altura": 600
+  },
+  "nota": "A idade (3 a 7 anos) vem da própria sinopse da editora. A ficha da Amazon só traz a enquete de clientes, que não usamos."
+}

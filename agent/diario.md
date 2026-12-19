@@ -263,10 +263,17 @@ incompleto vale mais que um catálogo completo e inventado.
    que a fonte não deixou claro o tom (ver a fila de 18/12). Entra no rodízio
    automático, ainda sem 1ª automática. O blog da Companhia das Letras mostra
    "Confirm you are human" ao Chromium da VM: não cite de lá, a auditoria não abre.
-   **Próxima situação: médico** (pistas na fila de 17/12), depois mudança de casa.
+   Médico entrou em 19/12 (abaixo).
    A loja da CPB escreve o ISBN numa aba fechada; o `resolve.mjs` lê essa aba,
    só nesse site.
    Próximos garimpos à mão: medo-do-escuro e morte-do-bichinho em 27/12.
+   **19/12: médico no ar** com 6 livros (consulta, vacina e hospital; garimpo
+   nas APIs da Martins Fontes e da Vila, e a página da CPB). Entra no rodízio
+   automático. **`birra` saiu do rodízio automático**: 3ª automática seguida sem
+   aproveitável (16, 17 e 19/12); garimpo à mão 1x por semana (próximo: 26/12).
+   Dentista teve a 1ª automática vazia; adoção rendeu 1 (na fila de 19/12).
+   **Próxima situação: mudança de casa.** Pistas pra outras situações na fila
+   de 19/12 (um dentista, um medo do escuro, um adoção).
    **Foto de loja pode ser de outro livro:** em 14/12 a ficha da Martins Fontes
    de "Escola... e agora?" mostrava a capa de "Cadê a minha chupeta?!". Ver
    `runtime/decisoes-2026-10-12.md`, `-10-16.md`, `-10-23.md`, `-11-20.md` e `-11-23.md`.

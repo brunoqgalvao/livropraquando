@@ -1,0 +1,99 @@
+{
+  "isbn13": "9788534534017",
+  "titulo": "Medo de Quê? Injeção",
+  "autor": "Ronnie Roberto Campos e Jairo Ostemberg",
+  "editora": "Casa Publicadora Brasileira",
+  "paginas": 24,
+  "situacoes": [
+    "medico"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 6",
+      "base": 0
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na página da editora",
+      "url": "https://cpb.com.br/produto/21372/medo-de-que-injecao",
+      "trecho": "Faixa Etária: 4 a 6 anos Só uma picadinha Algumas situações, mesmo que pareçam complicadas, precisam ser enfrentadas. Uma delas é o medo que muitas crianças de vacinas e injeções.",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na página da editora",
+      "url": "https://cpb.com.br/produto/21372/medo-de-que-injecao",
+      "trecho": "Na história de Medo de Injeção, é dia de vacina, mas Angélica tem medo daquela agulha. A mãe conversa com a menina a respeito da importância da vacina para evitar doenças, mas o medo permanece.",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "aba Informações Adicionais na página da editora",
+      "url": "https://cpb.com.br/produto/21372/medo-de-que-injecao",
+      "trecho": "Número de Páginas: 24 ISBN: 978-85-345-3401-7 Acabamento: Grampeado",
+      "acessado_em": "2026-12-19"
+    }
+  ],
+  "nao_coberto": "A sinopse termina com uma pergunta: não diz se o segredo da enfermeira funciona nem como a menina sai da vacina. Não dá a idade de Angélica nem diz quem narra. A página da editora credita dois nomes sem separar texto de ilustração e não dá o ano.",
+  "nao_aborda": "Pela sinopse, é o dia da vacina; o livro não fala de consulta médica, de doença nem de hospital.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Casa Publicadora Brasileira",
+        "url": "https://cpb.com.br/produto/21372/medo-de-que-injecao"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-19"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-19"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "cpb.com.br",
+        "url": "https://cpb.com.br/produto/21372/medo-de-que-injecao",
+        "isbn13": "9788534534017",
+        "titulo_bateu": true,
+        "trecho": "Medo de Quê? Injeção",
+        "em": "2026-12-19"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-19",
+  "capa": {
+    "arquivo": "9788534534017.png",
+    "fonte": "cpb.com.br",
+    "url": "https://imagens.cpb.com.br/produtos/21372/21372-01-web-product-page.png",
+    "obtida_em": "2026-12-19",
+    "sha1": "7fa59cf1e60f6fc2948b217fd43b085f9fd79342",
+    "largura": 340,
+    "altura": 510
+  },
+  "nota": "Faz parte da coleção \"Medo de Quê?\", de quatro volumes; o de dentista também está no catálogo. A editora também vende Bíblias e hinários; a sinopse deste livro não traz tema religioso. As 24 páginas e o ISBN estão na aba \"Informações Adicionais\" da página da editora, única loja listada aqui."
+}

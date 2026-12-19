@@ -1,0 +1,106 @@
+{
+  "isbn13": "9788506087794",
+  "titulo": "Com vacina, tudo em cima!",
+  "autor": "Carme Dolz",
+  "ilustrador": "Esther Méndez",
+  "tradutor": "Laura Folgueira",
+  "editora": "Melhoramentos",
+  "ano": 2022,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "medico"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/com-vacina--tudo-em-cima--972956/p",
+      "trecho": "Este é o livro perfeito para descobrir como as vacinas funcionam! Com um texto leve, ilustrações coloridas e todo interativo, as crianças vão aprender o que acontece em nosso corpo quando ficamos doentes; entender as diferenças entre vírus e bactérias",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/com-vacina--tudo-em-cima--972956/p",
+      "trecho": "EDITORA MELHORAMENTOS ISBN 9788506087794 PÁGINAS 32",
+      "acessado_em": "2026-12-19"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8506087791",
+      "trecho": "Editora ‏ : ‎ Melhoramentos Data da publicação ‏ : ‎ 5 janeiro 2022 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas",
+      "acessado_em": "2026-12-19"
+    }
+  ],
+  "nao_coberto": "É livro informativo e interativo, não história: a sinopse não tem personagem nem narrador. Não diz se aparece a ida ao posto ou a injeção em si. Nem a editora nem a ficha da Amazon indicam idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, explica como as vacinas funcionam, vírus e bactérias; não acompanha uma criança numa consulta nem fala de medo de agulha.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/com-vacina--tudo-em-cima--972956/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8506087791"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-19"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-19"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/com-vacina--tudo-em-cima--972956/p",
+        "isbn13": "9788506087794",
+        "titulo_bateu": true,
+        "trecho": "COM VACINA, TUDO EM CIMA! - DOLZ, CARME | Livraria Martins Fontes",
+        "em": "2026-12-19"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-19",
+  "capa": {
+    "arquivo": "9788506087794.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/815jCtt81gL._SL1200_.jpg",
+    "obtida_em": "2026-12-19",
+    "sha1": "bf71b12f968c65c2c5d10b10fc930e0e9df32e84",
+    "largura": 516,
+    "altura": 600
+  },
+  "nota": "Livro informativo, com atividades. Nem a ficha da Martins Fontes nem a da Amazon indicam idade."
+}

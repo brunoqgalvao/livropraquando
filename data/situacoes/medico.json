@@ -1,0 +1,34 @@
+{
+  "slug": "medico",
+  "titulo": "Livro pra quando a criança vai ao médico, tomar vacina ou ao hospital",
+  "pergunta": "Qual livro ler com a criança antes de ir ao médico ou tomar vacina?",
+  "descricao": "{N_livros} livros com edição brasileira sobre consulta, vacina e hospital. \"Zeca vai ao médico\" é a consulta de rotina; \"Medo de Quê? Injeção\" é o dia da vacina; \"Arthur vai para o hospital\" e \"Paddington precisa ir ao hospital\" contam uma ida ao hospital. \"Bom dia, doutor\" é humor numa sala de espera de bichos, e \"Com vacina, tudo em cima!\" é informativo, sem história. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9786586983630",
+      "base": 0,
+      "faixa": "de 4 a 6 anos, consulta e vacina (pela ficha da Amazon)"
+    },
+    {
+      "isbn13": "9786559800186",
+      "base": 1,
+      "faixa": "de 3 a 7 anos, ida ao hospital (pela sinopse da editora)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-19",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "médico",
+    "pediatra",
+    "vacina",
+    "hospital"
+  ]
+}
