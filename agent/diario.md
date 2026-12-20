@@ -279,7 +279,11 @@ incompleto vale mais que um catálogo completo e inventado.
    nova autorização (perguntado no relatório de 20/12). **Resposta do assistente
    (`runtime/decisoes-2026-12-20.md`): próxima é escola nova / adaptação
    escolar; depois amigo que se muda; depois separação dos pais.** É a primeira
-   fora da lista de 23/09. Escola nova encosta em `primeiro-dia-de-aula`: o
+   fora da lista de 23/09, e vale porque o Bruno delegou o projeto ao assistente
+   em 30/09, no zap do agent (inbound de 5511991625959, 2026-09-30T20:09Z): "as
+   coisas que sao do livropraqaundo é pra voce resolver sozinho, é uma todo
+   list separada." Daqui pra frente, "o Bruno autoriza" neste arquivo inclui
+   decisão do assistente registrada em `runtime/decisoes-*`. Escola nova encosta em `primeiro-dia-de-aula`: o
    recorte é a criança que troca de escola, não o primeiro dia da vida escolar,
    e livro que caiba nas duas vai para uma só (sem página quase igual). Se o
    garimpo não separar as duas, pare e pergunte antes de abrir. Automáticas de
