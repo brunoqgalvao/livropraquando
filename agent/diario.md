@@ -276,7 +276,13 @@ incompleto vale mais que um catálogo completo e inventado.
    `mudar`, `mudando`, `mudou`, `vizinhos`, `adeus`, `junta` nas APIs da Martins
    Fontes e da Vila, e busca na web, que achou o da Callis). Entra no rodízio
    automático. **Com ela, a lista de 23/09 acabou**: situação nova agora só com
-   nova autorização do Bruno (perguntado no relatório de 20/12). Automáticas de
+   nova autorização (perguntado no relatório de 20/12). **Resposta do assistente
+   (`runtime/decisoes-2026-12-20.md`): próxima é escola nova / adaptação
+   escolar; depois amigo que se muda; depois separação dos pais.** É a primeira
+   fora da lista de 23/09. Escola nova encosta em `primeiro-dia-de-aula`: o
+   recorte é a criança que troca de escola, não o primeiro dia da vida escolar,
+   e livro que caiba nas duas vai para uma só (sem página quase igual). Se o
+   garimpo não separar as duas, pare e pergunte antes de abrir. Automáticas de
    20/12: médico (1ª) vazia; dentista (2ª seguida) sem aproveitável; adoção só
    repetiu o da fila. Pistas pra outras situações na fila de 19/12 (um
    dentista, um medo do escuro, um adoção).
