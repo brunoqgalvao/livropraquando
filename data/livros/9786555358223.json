@@ -1,0 +1,105 @@
+{
+  "isbn13": "9786555358223",
+  "titulo": "As aventuras de Mike 3: Mudando de casa",
+  "autor": "Gabriel Dearo e Manu Digilio",
+  "ilustrador": "Mack",
+  "editora": "Outro Planeta",
+  "origem": "nacional",
+  "paginas": 208,
+  "situacoes": [
+    "mudanca-de-casa"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3---vol--3-1010320/p",
+      "trecho": "Agora, Mike e sua família estão em busca de uma nova casa. Sim, eles vão se mudar! E com isso surgem muitos desafios, como: * Empacotar tudo em caixas de papelão. * Encontrar um caminhão para levar as coisas. * Descobrir um jeito de levar uma capivara na mudança.",
+      "acessado_em": "2026-12-20"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3---vol--3-1010320/p",
+      "trecho": "EDITORA OUTRO PLANETA ISBN 9786555358223 PÁGINAS 208",
+      "acessado_em": "2026-12-20"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se a família acha a casa nova, como termina a mudança, quantos anos Mike tem nem quem narra. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "É um livro de capítulos, de humor, com 208 páginas, e a mudança divide a sinopse com uma história da escola; não é um álbum ilustrado para ler junto com criança pequena.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/820923-as-aventuras-de-mike-3-mudando-de-casa/p"
+      },
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3---vol--3-1010320/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-20"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-20"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3---vol--3-1010320/p",
+        "isbn13": "9786555358223",
+        "titulo_bateu": true,
+        "trecho": "AS AVENTURAS DE MIKE 3 - VOL. 3 - DEARO, GABRIEL | DIGILIO, MANU | Livraria Martins Fontes",
+        "em": "2026-12-20"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-20",
+  "capa": {
+    "arquivo": "9786555358223.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1499071-292-292/1010320.jpg?v=639186943950670000",
+    "obtida_em": "2026-12-20",
+    "sha1": "d7ff0a9c5c6e4386c195d8d81fc21f7160a2454b",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "Terceiro volume da série; o segundo, sobre a chegada de um irmão, está em \"Vai nascer um irmão\". Sem ano: a página da Amazon deste ISBN-10 imprime outro ISBN-13 (978-8542231489), e por isso não a usamos como fonte. A Amazon mostra só a \"Idade sugerida pelo cliente\", que não entra. Em 20/12/2026 a Martins Fontes dava a brochura como indisponível; a Livraria da Vila tinha estoque.",
+  "outras_edicoes": [
+    {
+      "isbn13": "9788542234039",
+      "formato": "edição de colecionador, capa dura",
+      "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3--mudando-de-casa---vol--3-1144348/p",
+      "verificado_em": "2026-12-20"
+    }
+  ]
+}

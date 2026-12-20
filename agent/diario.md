@@ -272,8 +272,14 @@ incompleto vale mais que um catálogo completo e inventado.
    automático. **`birra` saiu do rodízio automático**: 3ª automática seguida sem
    aproveitável (16, 17 e 19/12); garimpo à mão 1x por semana (próximo: 26/12).
    Dentista teve a 1ª automática vazia; adoção rendeu 1 (na fila de 19/12).
-   **Próxima situação: mudança de casa.** Pistas pra outras situações na fila
-   de 19/12 (um dentista, um medo do escuro, um adoção).
+   **20/12: mudança de casa no ar** com 6 livros (garimpo: `mudança`, `mudanca`,
+   `mudar`, `mudando`, `mudou`, `vizinhos`, `adeus`, `junta` nas APIs da Martins
+   Fontes e da Vila, e busca na web, que achou o da Callis). Entra no rodízio
+   automático. **Com ela, a lista de 23/09 acabou**: situação nova agora só com
+   nova autorização do Bruno (perguntado no relatório de 20/12). Automáticas de
+   20/12: médico (1ª) vazia; dentista (2ª seguida) sem aproveitável; adoção só
+   repetiu o da fila. Pistas pra outras situações na fila de 19/12 (um
+   dentista, um medo do escuro, um adoção).
    **Foto de loja pode ser de outro livro:** em 14/12 a ficha da Martins Fontes
    de "Escola... e agora?" mostrava a capa de "Cadê a minha chupeta?!". Ver
    `runtime/decisoes-2026-10-12.md`, `-10-16.md`, `-10-23.md`, `-11-20.md` e `-11-23.md`.
@@ -434,6 +440,12 @@ incompleto vale mais que um catálogo completo e inventado.
     `null`. Também em 15/12 a capa da Amazon passou a vir em AVIF, com token novo
     na URL; o `capas.mjs` agora tenta a versão grande em JPEG mesmo se a da página
     não abrir.
+
+    **Oitava, em 20/12, na Amazon**: sem oferta da própria Amazon, o buy box só
+    diz "Ver todas as opções de compra", e o "Outros Novo a partir de R$" de
+    vendedor parceiro fica em `#mediaMatrixGridAODPopover_feature_div`. Três
+    dias disso esgotaram "Caio usa o troninho" com exemplar novo à venda.
+    O extrator lê o bloco (`outros`) e só "Novo" conta; usado, não.
 
     **Em 07/12 a ficha da Martins Fontes mudou de layout**: sumiram "Número da
     edição" e "Código de barras", e entrou um bloco "EDITORA X ISBN … PÁGINAS n".

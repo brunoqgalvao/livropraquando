@@ -73,6 +73,9 @@ const EXTRATOR = `(() => {
        || limpo(document.querySelector('#outOfStockBuyBox, #outOfStock'))
        || limpo(document.querySelector('#desktop_buybox, #buybox')),
     byline: limpo(document.querySelector('#bylineInfo')),
+    // Sem oferta da própria Amazon, o buy box só diz "Ver todas as opções de
+    // compra" e o "Outros Novo a partir de R$" de vendedor parceiro fica aqui.
+    outros: limpo(document.querySelector('#mediaMatrixGridAODPopover_feature_div')),
     core: limpo(document.querySelector('#corePriceDisplay_desktop_feature_div'))
        || limpo(document.querySelector('#corePrice_feature_div')),
     ficha: [...document.querySelectorAll('#detailBullets_feature_div li, #productDetailsTable li, #detailBulletsWrapper_feature_div li')]

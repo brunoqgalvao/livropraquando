@@ -1,0 +1,106 @@
+{
+  "isbn13": "9786556651170",
+  "titulo": "Amigo novo no pedaço!",
+  "autor": "Jennifer Moore-Mallinos",
+  "ilustrador": "Marta Fàbrega",
+  "editora": "Vale das Letras",
+  "ano": 2025,
+  "origem": "traducao",
+  "paginas": 36,
+  "situacoes": [
+    "mudanca-de-casa"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "5 a 8",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/amigo-novo-no-pedaco--1156152/p",
+      "trecho": "A história acompanha um menino e sua família que estão se mudando. No início, dizer adeus à antiga casa e aos velhos amigos parece assustador, gerando ansiedade e medo do desconhecido. Mas, aos poucos, a mudança se revela uma grande aventura, repleta de novas oportunidades. Com otimismo e coragem, o menino descobre que é possível fazer novos amigos sem deixar de lado os antigos, percebendo que a transição não é tão difícil quanto imaginava.",
+      "acessado_em": "2026-12-20"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/amigo-novo-no-pedaco--1156152/p",
+      "trecho": "EDITORA VALE DAS LETRAS ISBN 9786556651170 PÁGINAS 36",
+      "acessado_em": "2026-12-20"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6556651176",
+      "trecho": "Editora ‏ : ‎ Vale das Letras Data da publicação ‏ : ‎ 13 agosto 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 36 páginas ISBN-10 ‏ : ‎ 6556651176 ISBN-13 ‏ : ‎ 978-6556651170 Peso do produto ‏ : ‎ 140 g Idade de leitura ‏ : ‎ 5 - 8 anos",
+      "acessado_em": "2026-12-20"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz o nome nem a idade do menino, para onde a família se muda, por que, nem quem narra. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "A sinopse fala de deixar a casa e os amigos e de fazer amigos novos; não menciona escola nova nem o dia da mudança em si.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/amigo-novo-no-pedaco--1156152/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6556651176"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-20"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-20"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/amigo-novo-no-pedaco--1156152/p",
+        "isbn13": "9786556651170",
+        "titulo_bateu": true,
+        "trecho": "AMIGO NOVO NO PEDAÇO! - MOORE-MALLINOS, JENNIFER | Livraria Martins Fontes",
+        "em": "2026-12-20"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-20",
+  "capa": {
+    "arquivo": "9786556651170.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71recvGY5ZL._SL1200_.jpg",
+    "obtida_em": "2026-12-20",
+    "sha1": "9d9a17241751b0289654dadf6f9b7d84e0a1d810",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "A idade (5 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2025) é a data de publicação da mesma ficha. A Martins Fontes escreve a ilustradora como \"Fabrega, Marta\". O subtítulo \"Inclusão e valores\" é o nome da coleção. Na Amazon o livro é vendido por loja parceira."
+}

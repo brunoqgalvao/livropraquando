@@ -1,0 +1,29 @@
+{
+  "slug": "mudanca-de-casa",
+  "titulo": "Livro pra quando a criança vai mudar de casa ou de cidade",
+  "pergunta": "Qual livro ler com a criança antes de uma mudança de casa?",
+  "descricao": "{N_livros} livros com edição brasileira em que a mudança de casa está na sinopse. \"Junta, separa e guarda\" é o menino arrumando as caixas e o que não dá para levar; \"A mudança de Hugo\" e \"Amigo novo no pedaço!\" contam a mudança de cidade, com escola ou amigos novos. \"Mudanças\" fala de várias mudanças, e a de casa é uma delas; \"Dizendo adeus... dizendo olá...\" é um guia, sem história; e \"As aventuras de Mike 3\" é livro de capítulos, de humor, para criança maior. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9788574165400",
+      "base": 0,
+      "faixa": "de 5 a 8 anos (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-20",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "mudança",
+    "mudança de casa",
+    "casa nova",
+    "mudar de cidade"
+  ]
+}

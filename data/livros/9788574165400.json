@@ -1,0 +1,99 @@
+{
+  "isbn13": "9788574165400",
+  "titulo": "Junta, separa e guarda",
+  "autor": "Vera Lúcia Dias",
+  "ilustrador": "Thiago Lopes",
+  "editora": "Callis",
+  "ano": 2010,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "mudanca-de-casa"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "5 a 8",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/junta--separa-e-guarda-640249/p",
+      "trecho": "Ao saber que sua família vai mudar de cidade, o menino começa a organizar brinquedos e roupas em caixas. De repente, percebe que há coisas que não vai conseguir levar para a casa nova. Entende, então, que uma mudança traz coisas novas, mas também o separa de outras, que ficarão apenas em suas lembranças.",
+      "acessado_em": "2026-12-20"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/junta--separa-e-guarda-640249/p",
+      "trecho": "EDITORA CALLIS ISBN 9788574165400 PÁGINAS 32",
+      "acessado_em": "2026-12-20"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8574165409",
+      "trecho": "Editora ‏ : ‎ Callis Data da publicação ‏ : ‎ 13 outubro 2010 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8574165409 ISBN-13 ‏ : ‎ 978-8574165400 Peso do produto ‏ : ‎ 140 g Idade de leitura ‏ : ‎ 5 - 8 anos",
+      "acessado_em": "2026-12-20"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz a idade do menino, para que cidade a família vai, quem narra nem se o livro chega a mostrar a casa nova. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "A sinopse fala de arrumar as caixas e do que não dá para levar; não menciona escola nova nem amigos novos.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/junta--separa-e-guarda-640249/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8574165409"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "jC34zwEACAAJ",
+        "isbn13": "9788574165400",
+        "titulo_bateu": true,
+        "em": "2026-12-20"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-20"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-20",
+  "capa": {
+    "arquivo": "9788574165400.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/714PDe-VlYL._SL1200_.jpg",
+    "obtida_em": "2026-12-20",
+    "sha1": "ea407cfe12782fac204db8590f60e3e26c45a049",
+    "largura": 504,
+    "altura": 600
+  },
+  "nota": "A idade (5 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2010) é a data de publicação da mesma ficha. As fichas das lojas não dão crédito de ilustração; o nome do ilustrador (Thiago Lopes) está impresso na capa."
+}

@@ -143,9 +143,15 @@ export function soDoProduto(t) {
 export function estoqueDaPagina({ host, texto, titulo, amazon, botoes }) {
   if (/amazon\./.test(host)) {
     const s = semMarcas(amazon?.estoque);
-    if (!s) return { ok: null, nota: 'Amazon não mostrou bloco de disponibilidade' };
+    // Oitava casa (20/12): sem oferta da Amazon, exemplar novo de vendedor
+    // parceiro só aparece fora do buy box. Lido como `null`, esgotou "Caio usa
+    // o troninho" com "Outros Novo a partir de R$ 59,90" na página. Usado não conta.
+    const novo = semMarcas(amazon?.outros).match(/\bnovo\s+a\s+partir\s+de\s+R\$\s*[\d.,]+/i);
+    const deOutros = () => ({ ok: true, nota: `sem oferta da Amazon; ${novo[0].replace(/\s+/g, ' ')} de outros vendedores` });
+    if (!s) return novo ? deOutros() : { ok: null, nota: 'Amazon não mostrou bloco de disponibilidade' };
     if (FORA.some(re => re.test(s))) return { ok: false, nota: corta(s) };
     if (TEM.some(re => re.test(s))) return { ok: true, nota: corta(s) };
+    if (novo) return deOutros();
     const limpo = semEndereco(s);
     return { ok: null, nota: limpo ? `disponibilidade ilegível: ${limpo.slice(0, 60)}` : 'disponibilidade ilegível' };
   }

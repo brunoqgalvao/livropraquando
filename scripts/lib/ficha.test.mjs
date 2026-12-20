@@ -352,5 +352,16 @@ t('Panda: Comprar visível vale como à venda, e sem botão continua sem leitura
 t('Aletria: "Esse produto encontra-se indisponível" é fora de estoque', () =>
   assert.equal(estoqueDaPagina({ host: 'aletria.com.br', texto: 'Assistir Vídeo IRMÃO, IRMÃOZINHO, IRMÃOZÃO Código: GL5ZWZVJK Ops! Esse produto encontra-se indisponível. Deixe seu e-mail que avisaremos quando chegar. Meu irmão chegou causando muita confusão. Roubou tudo o que era meu: espaço, brinquedos e atenção. E agora, o que eu faço?! Indicado para pré-leitores (a partir de 0 anos) ISBN: 9786586881578 32 páginas', botoes: '' }).ok, false));
 
+const SEM_OFERTA = 'Enviar para Fulano - São Sebastião 11624218\u200c Ver todas as opções de compra Adicionar à Lista';
+t('Amazon sem oferta própria, com novo de vendedor parceiro, está à venda', () => {
+  const r = estoqueDaPagina({ host: 'amazon.com.br', amazon: { estoque: SEM_OFERTA, outros: 'Outros Novo a partir de R$ 59,90' } });
+  assert.equal(r.ok, true);
+  assert.equal(r.nota, 'sem oferta da Amazon; Novo a partir de R$ 59,90 de outros vendedores');
+});
+t('Amazon sem oferta própria e só usado segue ilegível', () =>
+  assert.equal(estoqueDaPagina({ host: 'amazon.com.br', amazon: { estoque: SEM_OFERTA, outros: 'Outros Usado a partir de R$ 30,00' } }).ok, null));
+t('Amazon "Não disponível" no buy box ganha do bloco de outros vendedores', () =>
+  assert.equal(estoqueDaPagina({ host: 'amazon.com.br', amazon: { estoque: 'Não disponível. Não temos previsão de quando este produto estará disponível novamente.', outros: 'Outros Novo a partir de R$ 59,90' } }).ok, false));
+
 console.log(`${ok} passaram, ${falhou} falharam`);
 process.exit(falhou ? 1 : 0);

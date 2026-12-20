@@ -1,0 +1,99 @@
+{
+  "isbn13": "9788581841472",
+  "titulo": "A mudança de Hugo",
+  "autor": "Anne Maar",
+  "ilustrador": "Verena Ballhaus",
+  "tradutor": "Hedi Gnadinger",
+  "editora": "Gaudí Editorial",
+  "ano": 2018,
+  "origem": "traducao",
+  "paginas": 48,
+  "situacoes": [
+    "mudanca-de-casa"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-mudanca-de-hugo-848276/p",
+      "trecho": "O menino Hugo muda-se para a cidade grande com a mãe, que arrumou um emprego novo, no qual trabalhará apenas no período da manhã, tendo muito mais tempo para ficar ele. Isso é ótimo! Mas agora serão somente os dois e Hugo, além de ter que ficar longe da avó e do seu melhor amigo, ainda tem que ir para uma escola nova, com colegas desconhecidos. Hugo está triste e com medo do primeiro dia de aula. Felizmente, ele vê uma menina do prédio da frente...",
+      "acessado_em": "2026-12-20"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-mudanca-de-hugo-848276/p",
+      "trecho": "EDITORA GAUDI EDITORIAL ISBN 9788581841472 PÁGINAS 48",
+      "acessado_em": "2026-12-20"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8581841473",
+      "trecho": "Editora ‏ : ‎ Gaudí Editorial Data da publicação ‏ : ‎ 8 agosto 2018 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 48 páginas",
+      "acessado_em": "2026-12-20"
+    }
+  ],
+  "nao_coberto": "A sinopse para quando Hugo vê a menina do prédio da frente: não diz como é o primeiro dia na escola nova, quantos anos ele tem nem quem narra. Não diz se há páginas para o adulto. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é mudança de cidade com escola nova junto: Hugo vai com a mãe e fica longe da avó e do melhor amigo. A sinopse não fala do dia da mudança em si.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/a-mudanca-de-hugo-848276/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8581841473"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "AC6g0QEACAAJ",
+        "isbn13": "9788581841472",
+        "titulo_bateu": true,
+        "em": "2026-12-20"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-20"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-20",
+  "capa": {
+    "arquivo": "9788581841472.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61bLkoeSkwL._SL1200_.jpg",
+    "obtida_em": "2026-12-20",
+    "sha1": "36040502ef17c5c082fcc3bdd74cd7f663ebabfc",
+    "largura": 413,
+    "altura": 600
+  },
+  "nota": "A ficha da Martins Fontes lista Hedi Gnadinger como ilustradora e tradutora; a da Amazon não dá crédito de ilustração. A capa imprime \"Ilustrações Verena Ballhaus\", e esta página credita a ilustração a ela e a tradução a Hedi Gnadinger. O ano (2018) é a data de publicação da ficha da Amazon. Na Amazon o livro é vendido por loja parceira, não pela Amazon."
+}

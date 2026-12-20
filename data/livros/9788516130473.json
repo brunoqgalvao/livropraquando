@@ -1,0 +1,105 @@
+{
+  "isbn13": "9788516130473",
+  "titulo": "Mudanças",
+  "autor": "Ilan Brenman",
+  "ilustrador": "Veridiana Scarpelli",
+  "editora": "Moderna",
+  "ano": 2022,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "mudanca-de-casa"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/mudancas-1005091/p",
+      "trecho": "Tem gente que gosta, tem gente que não. Mas não tem jeito, a vida é cheia de mudanças. Mudanças de tamanho, de escola, de casa, de amigos, de cidade...",
+      "acessado_em": "2026-12-20"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/mudancas-1005091/p",
+      "trecho": "EDITORA MODERNA - LITERATURA ISBN 9788516130473 PÁGINAS 32",
+      "acessado_em": "2026-12-20"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8516130479",
+      "trecho": "Editora ‏ : ‎ Moderna Literatura Data da publicação ‏ : ‎ 8 abril 2022 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas",
+      "acessado_em": "2026-12-20"
+    }
+  ],
+  "nao_coberto": "A sinopse é curta: não diz se há uma personagem, quem narra, qual das mudanças ganha mais espaço nem como o livro termina. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a mudança de casa é uma entre várias (de tamanho, de escola, de amigos, de cidade); não é um livro só sobre mudar de casa.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/mudancas-1005091/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8516130479"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-20"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-20"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/8516130479",
+        "isbn13": "9788516130473",
+        "titulo_bateu": true,
+        "trecho": "Mudanças | Amazon.com.br",
+        "em": "2026-12-20"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-20",
+  "capa": {
+    "arquivo": "9788516130473.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61OUH++ooDL._SL1200_.jpg",
+    "obtida_em": "2026-12-20",
+    "sha1": "7670deebb867dc29cf4059fa3320472436839a20",
+    "largura": 504,
+    "altura": 600
+  },
+  "nota": "O ano (2022) é a data de publicação da ficha da Amazon; a ficha chama a editora de \"Moderna Literatura\", e a da Martins Fontes, de \"Moderna - Literatura\". A existência está provada pela ficha da Amazon, que imprime o ISBN-13."
+}
