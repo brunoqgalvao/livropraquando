@@ -1,0 +1,105 @@
+{
+  "isbn13": "9788529406381",
+  "titulo": "@amigos.br: Novos amigos, novas descobertas!",
+  "autor": "Teresa Cristina Cume Grassi e Regina Christina Wielenska",
+  "ilustrador": "Herrero",
+  "editora": "Harbra",
+  "ano": 2025,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "escola-nova"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/-amigos-br---novos-amigos--novas-descobertas--1147160/p",
+      "trecho": "O livro conta a história de Beto, um garoto que vivia muito feliz com seus amigos de infância e sua família, até que descobriu que seu pai seria transferido de cidade. Então, inicia-se uma nova fase de sua vida: nova cidade, nova escola, nova rotina, novos amigos...",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/-amigos-br---novos-amigos--novas-descobertas--1147160/p",
+      "trecho": "EDITORA HARBRA ISBN 9788529406381",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8529406389",
+      "trecho": "Editora ‏ : ‎ HARBRA Data da publicação ‏ : ‎ 26 agosto 2025 Edição ‏ : ‎ 3ª Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8529406389 ISBN-13 ‏ : ‎ 978-8529406381",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "nao_coberto": "A sinopse para na lista do que é novo: não diz como é a chegada de Beto à escola, como ele faz amigos nem como termina. Não diz a idade dele, quem narra nem se há páginas para o adulto. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a escola nova vem junto com a mudança de cidade, por causa do trabalho do pai; não é uma história só sobre a escola.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/-amigos-br---novos-amigos--novas-descobertas--1147160/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8529406389"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/-amigos-br---novos-amigos--novas-descobertas--1147160/p",
+        "isbn13": "9788529406381",
+        "titulo_bateu": true,
+        "trecho": "@AMIGOS.BR - NOVOS AMIGOS, NOVAS DESCOBERTAS! - WIELENSKA, REGINA CHRISTINA | GRASSI, TERESA CRISTINA CUME | Livraria Ma",
+        "em": "2026-12-21"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-21",
+  "capa": {
+    "arquivo": "9788529406381.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1708632-292-292/1147160.jpg?v=638854342369770000",
+    "obtida_em": "2026-12-21",
+    "sha1": "b71ecfce80db072965cd2f809dd9a58fce1de745",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "O ano (2025) é o da 3ª edição. A Amazon dá 32 páginas e a Martins Fontes, 31; ficou o número da Amazon."
+}

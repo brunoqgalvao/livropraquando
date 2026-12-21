@@ -1,0 +1,94 @@
+{
+  "isbn13": "9786586036831",
+  "titulo": "Lili em um dia inesquecível",
+  "autor": "Zil de Paula",
+  "ilustrador": "Danilo Taqueto",
+  "editora": "Elo Editora",
+  "ano": 2024,
+  "origem": "nacional",
+  "paginas": 44,
+  "situacoes": [
+    "escola-nova"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "descrição do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6586036836",
+      "trecho": "Mudar de escola, de cidade, fazer novos amigos — tudo isso dá um friozinho na barriga. E para Lili não está sendo diferente. Ela está apreensiva com seu primeiro dia na nova escola. Mesmo com todos os preparativos, a menina não sabe se está pronta para tanta novidade.",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6586036836",
+      "trecho": "Editora ‏ : ‎ Elo Editora Data da publicação ‏ : ‎ 16 janeiro 2024 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 44 páginas ISBN-10 ‏ : ‎ 6586036836 ISBN-13 ‏ : ‎ 978-6586036831",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "nao_coberto": "A sinopse não conta como é o primeiro dia de Lili, como termina, a idade dela nem quem narra. Não diz se há páginas para o adulto. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "A sinopse fala de um dia só, o primeiro na escola nova; não diz se Lili também mudou de cidade nem fala dos amigos da escola antiga.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6586036836"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/6586036836",
+        "isbn13": "9786586036831",
+        "titulo_bateu": true,
+        "trecho": "Lili em um dia inesquecível | Amazon.com.br",
+        "em": "2026-12-21"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-21",
+  "capa": {
+    "arquivo": "9786586036831.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61jZ3ONkNaS._SL1200_.jpg",
+    "obtida_em": "2026-12-21",
+    "sha1": "bb9fed620f33b1c2174976401179750d1a40eeb6",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "Em 21/12/2026 a Amazon tinha 1 exemplar, com \"mais a caminho\", e a Livraria da Vila estava sem estoque."
+}

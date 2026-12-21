@@ -1,0 +1,106 @@
+{
+  "isbn13": "9786587659640",
+  "titulo": "O menino invisível",
+  "autor": "Trudy Ludwig",
+  "ilustrador": "Patrice Barton",
+  "editora": "Gaudí Editorial",
+  "ano": 2025,
+  "origem": "traducao",
+  "paginas": 40,
+  "situacoes": [
+    "escola-nova"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "sim",
+      "base": 1
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria da Vila",
+      "url": "https://www.livrariadavila.com.br/947724-o-menino-invisivel/p",
+      "trecho": "Brian, o protagonista, é um garoto que passa despercebido por seus colegas e até professores. Enquanto outros brilham nas aulas, o pequeno observa à margem, sentindo-se invisível. Porém, quando Justin, um novo aluno chega na escola, tudo começa a mudar. A partir da nova amizade Brian passa a ser notado e valorizado",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria da Vila",
+      "url": "https://www.livrariadavila.com.br/947724-o-menino-invisivel/p",
+      "trecho": "Inclui perguntas e sugestões de discussões no final, ideal para uso em sala de aula ou em rodas de conversa.",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6587659640",
+      "trecho": "Editora ‏ : ‎ Gaudí Editorial Data da publicação ‏ : ‎ 3 novembro 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 40 páginas ISBN-10 ‏ : ‎ 6587659640 ISBN-13 ‏ : ‎ 978-6587659640",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "nao_coberto": "A sinopse não conta como Justin e Brian ficam amigos, de onde Justin veio nem a idade dos dois. As fichas não trazem tradutor nem o título original. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "O protagonista é Brian, que já estuda na escola; o aluno novo é Justin. Pela sinopse, a história é de quem se sente de fora, e não da adaptação de quem chega.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/947724-o-menino-invisivel/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6587659640"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/6587659640",
+        "isbn13": "9786587659640",
+        "titulo_bateu": true,
+        "trecho": "O menino invisível : Ludwig, Trudy: Amazon.com.br: Livros",
+        "em": "2026-12-21"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-21",
+  "capa": {
+    "arquivo": "9786587659640.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/813xqGsRpnL._SL1200_.jpg",
+    "obtida_em": "2026-12-21",
+    "sha1": "69a3dc9742df60bfe69016ac9b764a3a03760837",
+    "largura": 462,
+    "altura": 600
+  },
+  "nota": "A existência está provada pela ficha da Amazon, que imprime o ISBN-13. O nome da ilustradora está na sinopse e na capa."
+}

@@ -1,0 +1,105 @@
+{
+  "isbn13": "9788529406695",
+  "titulo": "O valor da amizade",
+  "autor": "Thais Sanches Onofre Gama",
+  "ilustrador": "Luis Moura",
+  "editora": "Harbra",
+  "ano": 2025,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "escola-nova"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-valor-da-amizade-1156971/p",
+      "trecho": "Você já teve que se mudar para uma cidade nova,para um colégio novo? Essa pode ser uma experiência difícil! E algum(a) aluno(a) novo(a) já chegou à sua turma? Qual foi a sua reação? Cheio de coragem, Lucas resolveu tomar algumas atitudes muito diferentes do resto da galera! Ao lado de João e Gabriela, o grupo vai viver muitas emoções e aventuras, a partir do momento em que Charlotte chega, provocando todo mundo.",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-valor-da-amizade-1156971/p",
+      "trecho": "EDITORA HARBRA ISBN 9788529406695 PÁGINAS 32",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8529406699",
+      "trecho": "Editora ‏ : ‎ HARBRA Data da publicação ‏ : ‎ 18 agosto 2025 Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8529406699 ISBN-13 ‏ : ‎ 978-8529406695",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz quais são as atitudes de Lucas, o que Charlotte faz para provocar a turma, nem como termina. Não diz a idade das crianças nem quem narra. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história acompanha a turma que recebe a aluna nova, e não a criança que chega.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-valor-da-amizade-1156971/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8529406699"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/o-valor-da-amizade-1156971/p",
+        "isbn13": "9788529406695",
+        "titulo_bateu": true,
+        "trecho": "O VALOR DA AMIZADE - GAMA, THAIS SANCHES ONOFRE | Livraria Martins Fontes",
+        "em": "2026-12-21"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-21",
+  "capa": {
+    "arquivo": "9788529406695.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61uMPaJrGzL._SL1200_.jpg",
+    "obtida_em": "2026-12-21",
+    "sha1": "3a37b0f116711fee7ad3455ff739b82f6df3ab00",
+    "largura": 416,
+    "altura": 600
+  },
+  "nota": "O ano (2025) é a data de publicação da ficha da Amazon."
+}

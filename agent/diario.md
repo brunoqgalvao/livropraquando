@@ -290,6 +290,16 @@ incompleto vale mais que um catálogo completo e inventado.
    20/12: médico (1ª) vazia; dentista (2ª seguida) sem aproveitável; adoção só
    repetiu o da fila. Pistas pra outras situações na fila de 19/12 (um
    dentista, um medo do escuro, um adoção).
+   **21/12: escola nova no ar** com 9 livros: 7 novos (garimpo: `escola`,
+   `novata`, `aluno`, `amigos`, `mudar`, `cidade` e afins nas APIs da Martins
+   Fontes e da Vila) e 2 que saíram de `primeiro-dia-de-aula` porque a sinopse
+   fala em escola nova (`Medo da escola nova` e `Chico Chiclete`). `Escola... e
+   agora?` ficou no primeiro dia: a fonte não diz que é troca de escola. Entra no
+   rodízio automático, ainda sem 1ª automática. **Próxima situação: amigo que se
+   muda; depois separação dos pais.** **`dentista` saiu do rodízio automático**:
+   3ª automática seguida sem aproveitável (19, 20 e 21/12); garimpo à mão 1x por
+   semana (próximo: 28/12). Médico teve a 2ª vazia seguida; mudança de casa, a
+   1ª; adoção só repetiu a fila.
    **Foto de loja pode ser de outro livro:** em 14/12 a ficha da Martins Fontes
    de "Escola... e agora?" mostrava a capa de "Cadê a minha chupeta?!". Ver
    `runtime/decisoes-2026-10-12.md`, `-10-16.md`, `-10-23.md`, `-11-20.md` e `-11-23.md`.

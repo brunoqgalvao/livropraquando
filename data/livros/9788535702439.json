@@ -1,0 +1,106 @@
+{
+  "isbn13": "9788535702439",
+  "titulo": "Começar tudo de novo?",
+  "autor": "Fanny Abramovich",
+  "ilustrador": "Negreiros",
+  "editora": "Atual",
+  "ano": 2019,
+  "origem": "nacional",
+  "paginas": 48,
+  "situacoes": [
+    "escola-nova"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/comecar-tudo-de-novo--537774/p",
+      "trecho": "Como você se sentiria se tivesse de mudar de escola? Nesta história, vamos acompanhar os sentimentos e as sensações que Bruna experimenta ao começar a 3ª série numa nova escola, onde tudo é diferente - os amigos, a professora e o modo de aprender. Ela se sente uma estranha no ninho, mas, aos poucos, vai se enturmando e deixando para trás os seus medos.",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/comecar-tudo-de-novo--537774/p",
+      "trecho": "EDITORA ATUAL ISBN 9788535702439 PÁGINAS 48",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8535702431",
+      "trecho": "Editora ‏ : ‎ Atual Data da publicação ‏ : ‎ 3 dezembro 2019 Edição ‏ : ‎ 8ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 48 páginas ISBN-10 ‏ : ‎ 8535702431 ISBN-13 ‏ : ‎ 978-8535702439 Peso do produto ‏ : ‎ 130 g Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz por que Bruna troca de escola, quem narra nem se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história é da adaptação na escola nova; ela não fala de mudança de casa ou de cidade nem de despedida da escola antiga.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/comecar-tudo-de-novo--537774/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8535702431"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/comecar-tudo-de-novo--537774/p",
+        "isbn13": "9788535702439",
+        "titulo_bateu": true,
+        "trecho": "COMEÇAR TUDO DE NOVO? - ABRAMOVICH, FANNY | Livraria Martins Fontes",
+        "em": "2026-12-21"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-21",
+  "capa": {
+    "arquivo": "9788535702439.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91Jp7mC2DsL._SL1200_.jpg",
+    "obtida_em": "2026-12-21",
+    "sha1": "10e4f9c5e2dd0886089ee2760e39cde911fb00da",
+    "largura": 411,
+    "altura": 600
+  },
+  "nota": "A idade (6 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; a sinopse põe Bruna na 3ª série. O ano (2019) é o da 8ª edição, que é a da ficha da Amazon; não achamos o da primeira. A capa escreve \"Começar tudo de novo?!\" e credita as ilustrações a Negreiros, que as fichas não trazem."
+}

@@ -1,0 +1,106 @@
+{
+  "isbn13": "9788574922911",
+  "titulo": "Júlia e seus amigos",
+  "autor": "Lia Crespo",
+  "ilustrador": "Murilo",
+  "editora": "Nova Alexandria",
+  "ano": 2011,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "escola-nova"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/julia-e-seus-amigos-512572/p",
+      "trecho": "Júlia, um menina cadeirante, muda de escola. É hora de receber a nova amiga de braços abertos.",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/julia-e-seus-amigos-512572/p",
+      "trecho": "EDITORA NOVA ALEXANDRIA ISBN 9788574922911 PÁGINAS 32",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8574922919",
+      "trecho": "Editora ‏ : ‎ Editora Nova Alexandria Data da publicação ‏ : ‎ 28 abril 2011 Edição ‏ : ‎ 2ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8574922919 ISBN-13 ‏ : ‎ 978-8574922911",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "nao_coberto": "A sinopse tem duas frases: não diz por que Júlia muda de escola, o que acontece quando ela chega, quem narra nem como termina. Não diz se há páginas para o adulto. A idade ficou em aberto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a troca de escola aparece junto com a inclusão de uma criança que usa cadeira de rodas; ela não fala de saudade da escola antiga.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/julia-e-seus-amigos-512572/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8574922919"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "MLfzzwEACAAJ",
+        "isbn13": "9788574922911",
+        "titulo_bateu": true,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-21",
+  "capa": {
+    "arquivo": "9788574922911.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61CY237hAWL._SL1200_.jpg",
+    "obtida_em": "2026-12-21",
+    "sha1": "31de537a129a7b4317ad9f32f19ce22844d27ea9",
+    "largura": 456,
+    "altura": 600
+  },
+  "idade_recusada": [
+    {
+      "valor": "9 a 12",
+      "fonte": "amazon.com.br",
+      "motivo": "a ficha da Amazon diz \"9 - 12 anos\" para um livro ilustrado de 32 páginas; a faixa não combina com o formato (decisão de 22/11)",
+      "em": "2026-12-21"
+    }
+  ],
+  "nota": "A sinopse diz \"um menina\", com o erro da fonte; a citação copia como está. A Amazon indica \"9 - 12 anos\", faixa que não combina com um livro ilustrado de 32 páginas, e por isso não entrou. O ano (2011) é o da 2ª edição."
+}

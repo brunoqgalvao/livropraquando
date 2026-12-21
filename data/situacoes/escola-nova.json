@@ -1,0 +1,35 @@
+{
+  "slug": "escola-nova",
+  "titulo": "Livro pra quando a criança vai trocar de escola",
+  "pergunta": "Qual livro ler com a criança que vai para uma escola nova?",
+  "descricao": "{N_livros} livros com edição brasileira em que a sinopse fala de escola nova ou de aluno novo na turma. \"Medo da escola nova\" e \"Começar tudo de novo?\" são sobre trocar de escola; em \"@amigos.br\" e \"A aluna nova\", a troca vem com a mudança de cidade. \"O menino invisível\" e \"O valor da amizade\" ficam do lado de quem já está na turma e recebe o aluno novo. Em \"Chico Chiclete\", a sinopse fala em escola nova, mas não diz se é a primeira dele. Quem vai para a escola pela primeira vez tem outra página, a do primeiro dia de aula. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9786583646088",
+      "base": 2,
+      "faixa": "5 e 6 anos (pela editora)"
+    },
+    {
+      "isbn13": "9788535702439",
+      "base": 0,
+      "faixa": "de 6 a 8 anos (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-21",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "escola nova",
+    "mudar de escola",
+    "aluno novo",
+    "aluna nova",
+    "nova escola"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "isbn13": "9788538055273",
+  "titulo": "Diário de aventuras da Ellie: A aluna nova",
+  "autor": "Ruth McNally Barshaw",
+  "editora": "Ciranda Cultural",
+  "ano": 2014,
+  "origem": "traducao",
+  "paginas": 184,
+  "situacoes": [
+    "escola-nova"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/diario-de-aventuras-da-ellie---a-aluna-nova---livro-2-731531/p",
+      "trecho": "A família da Ellie está mudando de cidade, e ela tem certeza de que não vai se adaptar à escola nova. as outras crianças inventam o bingo da aluna nova sem ela saber, e parece que nem os professores se lembram do nome dela.",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/diario-de-aventuras-da-ellie---a-aluna-nova---livro-2-731531/p",
+      "trecho": "Ellie tem a oportunidade de liderar um protesto, e enfrentar a cantina da escola pode ser a maneira perfeita de fazer novos amigos.",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/diario-de-aventuras-da-ellie---a-aluna-nova---livro-2-731531/p",
+      "trecho": "EDITORA CIRANDA CULTURAL ISBN 9788538055273 PÁGINAS 184",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8538055275",
+      "trecho": "Editora ‏ : ‎ Ciranda Cultural Data da publicação ‏ : ‎ 1 janeiro 2014 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 184 páginas ISBN-10 ‏ : ‎ 8538055275 ISBN-13 ‏ : ‎ 978-8538055273",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz como o protesto termina, se Ellie faz amigos nem a idade dela. As fichas não trazem tradutor nem o ano da edição original. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "É um livro de 184 páginas, o segundo de uma série de seis, e a sinopse divide a escola nova com o protesto contra a cantina; não é um álbum ilustrado para ler junto com criança pequena.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/diario-de-aventuras-da-ellie---a-aluna-nova---livro-2-731531/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/358733-diario-de-aventuras-da-ellie---a-aluna/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8538055275"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-21"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/diario-de-aventuras-da-ellie---a-aluna-nova---livro-2-731531/p",
+        "isbn13": "9788538055273",
+        "titulo_bateu": true,
+        "trecho": "DIÁRIO DE AVENTURAS DA ELLIE - A ALUNA NOVA - LIVRO 2 - BARSHAW, RUTH MCNALLY | Livraria Martins Fontes",
+        "em": "2026-12-21"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-21",
+  "capa": {
+    "arquivo": "9788538055273.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91AOUZswmqL._SL1200_.jpg",
+    "obtida_em": "2026-12-21",
+    "sha1": "77224f998d4d0234ea76ad6856a587bdcbc1aadc",
+    "largura": 430,
+    "altura": 600
+  },
+  "nota": "A Amazon mostra só a \"Idade sugerida pelo cliente\", que não entra. O ano (2014) é a data de publicação da mesma ficha."
+}
