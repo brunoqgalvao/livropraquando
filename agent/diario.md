@@ -300,6 +300,19 @@ incompleto vale mais que um catálogo completo e inventado.
    3ª automática seguida sem aproveitável (19, 20 e 21/12); garimpo à mão 1x por
    semana (próximo: 28/12). Médico teve a 2ª vazia seguida; mudança de casa, a
    1ª; adoção só repetiu a fila.
+   **22/12: amigo que se muda no ar** com 4 livros (garimpo: `amigo`, `amiga`,
+   `melhor amigo/amiga`, `saudade`, `despedida`, `mudou`, `carta(s)` e afins nas
+   APIs da Martins Fontes e da Vila, e busca na web). O recorte é **quem fica**;
+   quando é a criança que se muda, o livro vai para mudança de casa. Entra no
+   rodízio automático, ainda sem 1ª automática. **Próxima situação: separação
+   dos pais** (decisão de 20/12). **`adocao` e `medico` saíram do rodízio
+   automático**: 3ª automática seguida sem aproveitável (20, 21 e 22/12);
+   garimpo à mão 1x por semana (próximos: 29/12). Mudança de casa teve a 2ª
+   vazia; escola nova, a 1ª. Garimpo de desfralde de 22/12: 1 novo, sob
+   encomenda; não volta (próximo: 29/12).
+   **Capa pode corrigir ficha:** em 22/12 a Amazon e a Vila davam "Os Desenhos
+   Secretos de Olívia 01" a Becky Cummings, e a capa credita Meredith Costain.
+   Olhe o crédito da capa ao conferir a imagem.
    **Foto de loja pode ser de outro livro:** em 14/12 a ficha da Martins Fontes
    de "Escola... e agora?" mostrava a capa de "Cadê a minha chupeta?!". Ver
    `runtime/decisoes-2026-10-12.md`, `-10-16.md`, `-10-23.md`, `-11-20.md` e `-11-23.md`.

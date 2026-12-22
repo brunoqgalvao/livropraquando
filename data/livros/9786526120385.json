@@ -1,0 +1,101 @@
+{
+  "isbn13": "9786526120385",
+  "titulo": "Adeus, Tristeza. Olá, Alegria!",
+  "autor": "Ciranda Cultural",
+  "editora": "Ciranda Cultural",
+  "ano": 2025,
+  "paginas": 32,
+  "situacoes": [
+    "amigo-que-se-muda"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 5",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria da Vila",
+      "url": "https://www.livrariadavila.com.br/935983-adeus-tristeza-ola-alegria/p",
+      "trecho": "Olívia, a rã, é cheia de alegria… mas hoje seu coração está apertado. Sua melhor amiga, a lagartixa Berta, vai se mudar, e Olívia não sabe como lidar com tanta tristeza. Como seguir em frente sem alguém tão especial por perto?",
+      "acessado_em": "2026-12-22"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6526120385",
+      "trecho": "Editora ‏ : ‎ Ciranda Cultural Data da publicação ‏ : ‎ 30 julho 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6526120385 ISBN-13 ‏ : ‎ 978-6526120385 Peso do produto ‏ : ‎ 340 g Idade de leitura ‏ : ‎ 4 - 5 anos",
+      "acessado_em": "2026-12-22"
+    }
+  ],
+  "nao_coberto": "A sinopse fala da tristeza de Olívia e de \"um novo começo\", mas não conta o que acontece entre a notícia e o fim, nem se as duas continuam em contato. Nenhuma das fontes dá o nome de quem escreveu ou ilustrou: a Vila credita a própria Ciranda Cultural como autora. Não diz quem narra. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história é de quem fica: quem se muda é a amiga, Berta. As personagens são bichos (uma rã e uma lagartixa), e as fontes não falam de escola nem de casa nova.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/935983-adeus-tristeza-ola-alegria/p"
+      },
+      {
+        "loja": "Livraria Martins Fontes",
+        "url": "https://www.martinsfontespaulista.com.br/adeus--tristeza--ola--alegria--1149256/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6526120385"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-22"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-22"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/6526120385",
+        "isbn13": "9786526120385",
+        "titulo_bateu": true,
+        "trecho": "Adeus, Tristeza. Olá, Alegria! | Amazon.com.br",
+        "em": "2026-12-22"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-22",
+  "capa": {
+    "arquivo": "9786526120385.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71w9HdELTiL._SL1200_.jpg",
+    "obtida_em": "2026-12-22",
+    "sha1": "00fa2779ca6f161d4aac6c2316ea623a0a2aa4c3",
+    "largura": 575,
+    "altura": 600
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Amazon, que imprime o ISBN-13. A idade (4 a 5 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. A Amazon credita a autoria a \"Ana Ciranda Cultural\"; a Vila, à Ciranda Cultural."
+}

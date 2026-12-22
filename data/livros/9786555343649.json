@@ -1,0 +1,105 @@
+{
+  "isbn13": "9786555343649",
+  "titulo": "Os Desenhos Secretos de Olívia 01: Minha Nova Melhor Amiga",
+  "autor": "Meredith Costain",
+  "ilustrador": "Danielle McDonald",
+  "editora": "Fundamento",
+  "ano": 2024,
+  "paginas": 96,
+  "situacoes": [
+    "amigo-que-se-muda"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 0
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria da Vila",
+      "url": "https://www.livrariadavila.com.br/906018-os-desenhos-secretos-de-olivia-01-minh/p",
+      "trecho": "Eu tenho um quarto novo. Eba! Minha melhor amiga se mudou na semana passada e eu vou sentir muito a falta dela.",
+      "acessado_em": "2026-12-22"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "descrição na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555343648",
+      "trecho": "Este livro, apresentado em forma de diário repleto de ilustrações, traz uma narrativa divertida e cheia de lições importantes.",
+      "acessado_em": "2026-12-22"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555343648",
+      "trecho": "Editora ‏ : ‎ Fundamento Data da publicação ‏ : ‎ 14 agosto 2024 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 96 páginas ISBN-10 ‏ : ‎ 6555343648 ISBN-13 ‏ : ‎ 978-6555343649",
+      "acessado_em": "2026-12-22"
+    }
+  ],
+  "nao_coberto": "A sinopse é a primeira página do diário: Olívia conta que a melhor amiga se mudou e que \"tem uma menina nova na escola\", mas não diz se as duas viram amigas nem se Olívia mantém contato com a antiga. As fichas não trazem tradutor nem título original. A editora não indica idade para este volume. Não achamos resenha.",
+  "nao_aborda": "A mudança da amiga é o ponto de partida; pela sinopse, a história também trata de um quarto novo, de invenções e de um mistério em casa. É livro de capítulos em forma de diário, 96 páginas, para criança que já lê.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/906018-os-desenhos-secretos-de-olivia-01-minh/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6555343648"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-22"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-22"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/6555343648",
+        "isbn13": "9786555343649",
+        "titulo_bateu": true,
+        "trecho": "Os Desenhos Secretos De Olivia 01: Minha Nova Melhor Amiga | Amazon.com.br",
+        "em": "2026-12-22"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-22",
+  "capa": {
+    "arquivo": "9786555343649.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91J04+46WQL._SL1200_.jpg",
+    "obtida_em": "2026-12-22",
+    "sha1": "70e85f0349ef764e83214a52c812c41e2a6e8352",
+    "largura": 407,
+    "altura": 600
+  },
+  "nota": "A existência está provada pela ficha da Amazon, que imprime o ISBN-13. Autora e ilustradora são as que a capa credita (Meredith Costain e Danielle McDonald), as mesmas que a Martins Fontes dá para outros volumes da série; a Amazon e a Vila creditam este volume a Becky Cummings, o que a capa desmente. Narradora criança: a sinopse está na primeira pessoa de Olívia, e a Amazon diz que o livro é um diário."
+}

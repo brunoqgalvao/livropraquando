@@ -1,0 +1,96 @@
+{
+  "isbn13": "9788516085742",
+  "titulo": "A carta de Hugo",
+  "autor": "Tom Percival",
+  "editora": "Salamandra",
+  "ano": 2013,
+  "paginas": 32,
+  "situacoes": [
+    "amigo-que-se-muda"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "descrição na Amazon",
+      "url": "https://www.amazon.com.br/dp/8516085740",
+      "trecho": "O urso Hugo está triste - Tony, seu melhor amigo de todo o universo se mudou para bem longe. E ainda por cima está se divertindo muito ao lado de seus novos amigos. Junte-se a Hugo em uma grande aventura para entregar uma carta muito especial e garantir que a amizade entre ele e Tony seja eterna, de verdade!",
+      "acessado_em": "2026-12-22"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8516085740",
+      "trecho": "Editora ‏ : ‎ Salamandra Data da publicação ‏ : ‎ 29 maio 2013 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8516085740 ISBN-13 ‏ : ‎ 978-8516085742",
+      "acessado_em": "2026-12-22"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-carta-de-hugo-716617/p",
+      "trecho": "Com cartinhas para abrir e ler!",
+      "acessado_em": "2026-12-22"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se a carta chega, como Hugo se sente no fim nem quem narra. As fichas não trazem tradutor nem título original. A editora não indica idade; a Amazon só tem a enquete de clientes, que não usamos. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história é de quem fica (Hugo) e começa depois da mudança: o amigo já foi embora. Os personagens são ursos.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8516085740"
+      },
+      {
+        "loja": "Livraria Martins Fontes",
+        "url": "https://www.martinsfontespaulista.com.br/a-carta-de-hugo-716617/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-22"
+      },
+      {
+        "fonte": "open_library",
+        "id": "/works/OL31419715W",
+        "isbn13": "9788516085742",
+        "titulo_bateu": true,
+        "em": "2026-12-22"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-22",
+  "capa": {
+    "arquivo": "9788516085742.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/614522-292-292/716617_ampliada.jpg?v=637260978221370000",
+    "obtida_em": "2026-12-22",
+    "sha1": "073b535b3ef2c39911f047dff7f0bca4599ac1e5",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "A existência está provada pela Open Library, que tem o ISBN com o título \"A Carta de Hugo\", Salamandra, 2013, Tom Percival; a ficha da Amazon imprime o mesmo ISBN-13. Em 22/12 a Amazon marcava \"Em estoque\" e a Martins Fontes vendia sob encomenda. O livro traz cartinhas para abrir, segundo a Martins Fontes."
+}

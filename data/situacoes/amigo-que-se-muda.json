@@ -1,0 +1,30 @@
+{
+  "slug": "amigo-que-se-muda",
+  "titulo": "Livro pra quando o melhor amigo da criança vai embora",
+  "pergunta": "Qual livro ler com a criança cujo melhor amigo vai se mudar?",
+  "descricao": "{N_livros} livros com edição brasileira em que a sinopse fala do melhor amigo ou da melhor amiga que vai embora, contados pelo lado de quem fica. Em \"Adeus, Tristeza. Olá, Alegria!\" e \"A carta de Hugo\" o amigo se muda de casa, e os personagens são bichos; em \"Os Desenhos Secretos de Olívia 01\" a amiga já se mudou na primeira página do diário. Em \"Oli procura uma (nova) melhor amiga\" a amiga não muda de cidade: muda de escola. Os dois últimos são livros de capítulos, para criança que já lê. Quando é a própria criança que se muda, a página é a da mudança de casa. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9786526120385",
+      "base": 0,
+      "faixa": "4 e 5 anos (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-22",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "melhor amiga",
+    "melhor amigo",
+    "amigo se mudou",
+    "amiga se mudou",
+    "adeus amigo"
+  ]
+}

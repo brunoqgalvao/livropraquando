@@ -1,0 +1,110 @@
+{
+  "isbn13": "9788555341694",
+  "titulo": "Oli procura uma (nova) melhor amiga",
+  "autor": "Janaina Tokitaka",
+  "ilustrador": "Fits",
+  "editora": "Seguinte",
+  "ano": 2021,
+  "origem": "nacional",
+  "paginas": 112,
+  "situacoes": [
+    "amigo-que-se-muda"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "8+",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse no site da Companhia das Letras",
+      "url": "https://www.companhiadasletras.com.br/9788555341694-oli-procura-uma--nova--melhor-amiga-2121/p",
+      "trecho": "Mas quando Fafá conta que vai mudar de escola, o mundo de Oli vira de cabeça para baixo: como é que ela vai sobreviver sem a sua fiel escudeira? Ela decide, então, tomar uma atitude e encontrar logo uma nova melhor amiga.",
+      "acessado_em": "2026-12-22"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica no site da Companhia das Letras",
+      "url": "https://www.companhiadasletras.com.br/9788555341694-oli-procura-uma--nova--melhor-amiga-2121/p",
+      "trecho": "Selo Seguinte Lançamento 31/08/2021 ISBN 978-85-5534-169-4 Acabamento Livro brochura Páginas 112 Formato 21x14 cm Peso 175 g Idade Indicada A partir de 9 anos até 11 anos Ilustração Fits",
+      "acessado_em": "2026-12-22"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse no site da Companhia das Letras",
+      "url": "https://www.companhiadasletras.com.br/9788555341694-oli-procura-uma--nova--melhor-amiga-2121/p",
+      "trecho": "Indicado para leitores a partir de 8 anos.",
+      "acessado_em": "2026-12-22"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sobre o autor, na Amazon",
+      "url": "https://www.amazon.com.br/dp/8555341698",
+      "trecho": "JANAINA TOKITAKA nasceu em São Paulo, em 1986, e é bacharela em artes plásticas pela USP.",
+      "acessado_em": "2026-12-22"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se Oli e Fafá continuam amigas depois da troca de escola, nem qual das candidatas, se alguma, vira a nova melhor amiga. Não diz quem narra. Não achamos resenha.",
+  "nao_aborda": "Fafá muda de escola, não de casa nem de cidade. Pela sinopse, o livro é de humor e acompanha as tentativas de Oli de arranjar uma nova melhor amiga; é livro de capítulos, 112 páginas, para criança que já lê.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Companhia das Letras",
+        "url": "https://www.companhiadasletras.com.br/9788555341694-oli-procura-uma--nova--melhor-amiga-2121/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/792167-oli-procura-uma-nova-melhor-amiga/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8555341698"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "939BzwEACAAJ",
+        "isbn13": "9788555341694",
+        "titulo_bateu": true,
+        "em": "2026-12-22"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-22"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-22",
+  "capa": {
+    "arquivo": "9788555341694.jpg",
+    "fonte": "companhiadasletras.com.br",
+    "url": "https://ciadasletras.vtexassets.com/arquivos/ids/188985/cdl-9788555341694.jpg?v=639232236119000000",
+    "obtida_em": "2026-12-22",
+    "sha1": "1fa53a51ab4c43bac35a8ab4dfbdfeed27285201",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "A editora indica duas idades: a ficha técnica diz \"A partir de 9 anos até 11 anos\" e a sinopse, \"a partir de 8 anos\". A página mostra 8+, a da sinopse, que é a que a extração automática lê primeiro no site da editora; a ficha da Amazon também diz 9 a 11. O registro do Google Books que prova o ISBN credita o livro a Joana Estrela e põe 2017; a editora, a Amazon e a Vila dizem Janaina Tokitaka e 2021, e é isso que a página mostra."
+}
