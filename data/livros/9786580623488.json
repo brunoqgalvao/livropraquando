@@ -1,0 +1,118 @@
+{
+  "isbn13": "9786580623488",
+  "titulo": "No meio do caminho: uma história sobre separação",
+  "autor": "Tom Tinn-Disbury",
+  "tradutor": "Milena Vargas",
+  "editora": "Globinho",
+  "ano": 2025,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "separacao-dos-pais"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "5+",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "sim",
+      "base": 3
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/no-meio-do-caminho-1125358/p",
+      "trecho": "Uma história sensível e comovente sobre os desafios da separação familiar Tilly vive nas montanhas com a mamãe e o papai, mas eles não moram mais juntos. Agora, seus pais estão em duas casas diferentes, em duas montanhas diferentes, e Tilly tem que subir e descer, ir e voltar o tempo todo. Um dia, Tilly se cansou disso! Agora, ela está determinada a resolver a situação.",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6580623489",
+      "trecho": "Editora ‏ : ‎ Globinho Data da publicação ‏ : ‎ 30 janeiro 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6580623489 ISBN-13 ‏ : ‎ 978-6580623488 Peso do produto ‏ : ‎ 320 g Idade de leitura ‏ : ‎ 5 anos e acima",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/6580623489",
+      "trecho": "por Tom Tinn-Disbury (Autor), Milena Vargas (Tradutor) Formato: Capa comum",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/no-meio-do-caminho-1125358/p",
+      "trecho": "Com ilustrações encantadoras e orientações de especialistas",
+      "acessado_em": "2026-12-23"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que Tilly \"está determinada a resolver a situação\", mas não conta o que ela faz nem como o livro termina. Fala em \"orientações de especialistas\" sem dizer o que são nem onde ficam no livro. Não diz quem narra nem traz o título original. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, os pais de Tilly já moram em duas casas quando a história começa; ela não fala da notícia da separação, de briga nem de novo casamento.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/no-meio-do-caminho-1125358/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/918785-no-meio-do-caminho-uma-historia-sobre/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6580623489"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/6580623489",
+        "isbn13": "9786580623488",
+        "titulo_bateu": true,
+        "trecho": "No meio do caminho: Uma história sobre separação | Amazon.com.br",
+        "em": "2026-12-23"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-23",
+  "capa": {
+    "arquivo": "9786580623488.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81w9RhG3gIL._SL1200_.jpg",
+    "obtida_em": "2026-12-23",
+    "sha1": "f1a9e0b895bda0328017b9e0a1e2babc94fdcb37",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Amazon, que imprime o ISBN-13. A idade (a partir de 5 anos) está na sinopse da editora (\"Indicado para crianças a partir de cinco anos\") e no campo \"Idade de leitura\" da Amazon. A tradução é de Milena Vargas, pelos créditos da Amazon."
+}

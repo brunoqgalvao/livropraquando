@@ -1,0 +1,105 @@
+{
+  "isbn13": "9788566642315",
+  "titulo": "Lá e aqui",
+  "autor": "Carolina Moreyra",
+  "ilustrador": "Odilon Moraes",
+  "editora": "Pequena Zahar",
+  "ano": 2015,
+  "origem": "nacional",
+  "paginas": 56,
+  "situacoes": [
+    "separacao-dos-pais"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 0
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/la-e-aqui-750278/p",
+      "trecho": "\"Era uma vez uma casa, a minha casa. Ela tinha um lago cheio de peixes, sapos no jardim, muitas flores coloridas, um pai e uma mãe. Mas, um dia, nossa casa virou duas\" A escritora Carolina Moreyra aborda com rara delicadeza um assunto difícil: a separação dos pais. Com o traço simples e característico de Odilon Moraes - ilustrador premiado que vem desenhando a mais fina literatura infantojuvenil - imagem e texto se unem em Lá e Aqui para contar que a separação, aos olhos de uma criança, pode ser vivida de uma maneira positiva, sem no entanto menosprezar o sofrimento inicial.",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8566642317",
+      "trecho": "Editora ‏ : ‎ Pequena Zahar Data da publicação ‏ : ‎ 26 fevereiro 2015 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 56 páginas ISBN-10 ‏ : ‎ 8566642317 ISBN-13 ‏ : ‎ 978-8566642315 Peso do produto ‏ : ‎ 80 g Idade de leitura ‏ : ‎ Idade sugerida pelo cliente: 3 - 7 anos",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/8566642317",
+      "trecho": "por Odilon Moraes (Autor), Carolina Moreyra (Autor) Formato: Capa dura",
+      "acessado_em": "2026-12-23"
+    }
+  ],
+  "nao_coberto": "A sinopse dá a primeira frase do livro e diz que a separação \"pode ser vivida de uma maneira positiva\", mas não conta o que acontece depois que a casa vira duas nem como o livro termina. Não diz se a criança tem irmãos nem se há páginas para o adulto. A editora não indica idade; a Amazon só tem a enquete de clientes, que não usamos. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o livro fala da casa que virou duas; ela não fala de briga entre os pais, de guarda nem de novo casamento.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/la-e-aqui-750278/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/399379-la-e-aqui/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8566642317"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "5uhdvgAACAAJ",
+        "isbn13": "9788566642315",
+        "titulo_bateu": true,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "open_library",
+        "id": "/works/OL26415922W",
+        "isbn13": "9788566642315",
+        "titulo_bateu": true,
+        "em": "2026-12-23"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-23",
+  "capa": {
+    "arquivo": "9788566642315.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81MiNI5yVXL._SL1200_.jpg",
+    "obtida_em": "2026-12-23",
+    "sha1": "69466f8e0ab61be82703664666e19164c5960220",
+    "largura": 585,
+    "altura": 600
+  },
+  "nota": "A sinopse começa por uma citação do próprio livro, em primeira pessoa (\"a minha casa\"); é daí que vem o narrador criança. A Amazon põe Odilon Moraes também como autor; a sinopse o apresenta como ilustrador, e é assim que aparece aqui. A idade fica sem número: a ficha da Amazon só traz a \"Idade sugerida pelo cliente\"."
+}

@@ -310,6 +310,16 @@ incompleto vale mais que um catálogo completo e inventado.
    garimpo à mão 1x por semana (próximos: 29/12). Mudança de casa teve a 2ª
    vazia; escola nova, a 1ª. Garimpo de desfralde de 22/12: 1 novo, sob
    encomenda; não volta (próximo: 29/12).
+   **23/12: separação dos pais no ar** com 7 livros (garimpo: `separacao`,
+   `divorcio`, `duas casas`, `pais separados` e afins nas APIs da Martins Fontes e
+   da Vila). Entra no rodízio automático, ainda sem 1ª automática. **Com ela, a
+   lista de 20/12 acabou**: situação nova só com nova decisão (perguntado no
+   relatório de 23/12). **`mudanca-de-casa` saiu do rodízio automático**: 3ª
+   automática vazia seguida (21, 22 e 23/12); garimpo à mão 1x por semana
+   (próximo: 30/12). Escola nova teve a 2ª vazia; amigo que se muda, a 1ª.
+   **A ficha da Martins Fontes não prova mais (23/12)**: os valores do bloco
+   "EDITORA ISBN PÁGINAS" não aparecem no texto visível. Prove pela Amazon
+   (ISBN-10 calculado, não chutado: chutei e deu 404 em quatro).
    **Capa pode corrigir ficha:** em 22/12 a Amazon e a Vila davam "Os Desenhos
    Secretos de Olívia 01" a Becky Cummings, e a capa credita Meredith Costain.
    Olhe o crédito da capa ao conferir a imagem.

@@ -1,0 +1,111 @@
+{
+  "isbn13": "9786526102473",
+  "titulo": "Tudo muda",
+  "autor": "Clare Helen Welsh",
+  "ilustrador": "Åsa Gilland",
+  "editora": "Ciranda Cultural",
+  "ano": 2023,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "separacao-dos-pais"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 5",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 0
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tudo-muda-1030113/p",
+      "trecho": "Eu amo o verão, pois os raios de sol cobrem o azul do céu, deixando-o ainda mais bonito. Meus pais e eu sempre aproveitamos essa época do ano... Mas, então, mamãe e papai me contaram que não vão mais morar juntos. E tudo mudou! Uma história comovente e cheia de afeto, que explora as estações do ano e as emoções que as crianças sentem quando os pais se separam.",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6526102476",
+      "trecho": "Editora ‏ : ‎ Ciranda Cultural Data da publicação ‏ : ‎ 1 abril 2023 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6526102476 ISBN-13 ‏ : ‎ 978-6526102473 Peso do produto ‏ : ‎ 440 g Idade de leitura ‏ : ‎ 4 - 5 anos",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/6526102476",
+      "trecho": "por Clare Helen Welsh (Autor) Formato: Capa dura",
+      "acessado_em": "2026-12-23"
+    }
+  ],
+  "nao_coberto": "A sinopse conta o verão com os pais e a notícia de que eles \"não vão mais morar juntos\"; não diz o que muda depois nem como o livro termina. Não traz título original, ano da edição estrangeira, nem tradutor. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história segue as estações do ano depois da notícia; ela não fala de duas casas, de guarda nem de novo casamento.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/tudo-muda-1030113/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/851395-tudo-muda/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6526102476"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/6526102476",
+        "isbn13": "9786526102473",
+        "titulo_bateu": true,
+        "trecho": "Tudo muda | Amazon.com.br",
+        "em": "2026-12-23"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-23",
+  "capa": {
+    "arquivo": "9786526102473.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61rr4ACmKLL._SL1200_.jpg",
+    "obtida_em": "2026-12-23",
+    "sha1": "868108c57f9bc481961562b0150a3265eaa8900f",
+    "largura": 527,
+    "altura": 600
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Amazon, que imprime o ISBN-13. A idade (4 a 5 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. A sinopse é em primeira pessoa (\"Meus pais e eu\"). A ilustradora, Åsa Gilland, vem da capa; as fichas não a creditam."
+}

@@ -1,0 +1,118 @@
+{
+  "isbn13": "9788526020719",
+  "titulo": "Guerra na casa do João",
+  "autor": "Toni Brandão",
+  "ilustrador": "Attílio",
+  "editora": "Global Editora",
+  "ano": 2015,
+  "origem": "nacional",
+  "paginas": 88,
+  "situacoes": [
+    "separacao-dos-pais"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "9 a 12",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 3
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/guerra-na-casa-do-joao-754511/p",
+      "trecho": "Em Guerra na casa do João, Toni Brandão dá início a uma série de três livros que contam a história do garoto João, desde a separação dos pais até os novos relacionamentos deles e os meios irmãos que surgem na sua vida. Neste primeiro volume, João se depara com um verdadeiro campo de batalha: o Oriente Médio, nome que ele mesmo deu ao seu apê. Os pais brigam o tempo todo, até que decidem se separar.",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8526020714",
+      "trecho": "Editora ‏ : ‎ Global Editora Data da publicação ‏ : ‎ 1 janeiro 2015 Edição ‏ : ‎ 2ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 88 páginas ISBN-10 ‏ : ‎ 8526020714 ISBN-13 ‏ : ‎ 978-8526020719 Peso do produto ‏ : ‎ 10 g Idade de leitura ‏ : ‎ 9 - 12 anos",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/8526020714",
+      "trecho": "por Toni Brandão (Autor), Attílio (Ilustrador) Formato: Capa comum",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/guerra-na-casa-do-joao-754511/p",
+      "trecho": "Aquele domingo, quando os meus pais falaram sério sobre se separar, foi o dia mais pesado de toda a minha boa vida!",
+      "acessado_em": "2026-12-23"
+    }
+  ],
+  "nao_coberto": "A sinopse conta como os pais de João decidem se separar e dá um trecho do livro, mas não diz como este primeiro volume termina. Não diz se há páginas para o adulto. O ano (2015) é o da 2ª edição, a da ficha da Amazon; não achamos o da primeira. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, este volume vai das brigas dos pais até a decisão de se separar; os novos relacionamentos e os meios-irmãos ficam para os outros livros da série.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/guerra-na-casa-do-joao-754511/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/406614-guerra-na-casa-do-joao/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8526020714"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/8526020714",
+        "isbn13": "9788526020719",
+        "titulo_bateu": true,
+        "trecho": "Guerra na casa do joão | Amazon.com.br",
+        "em": "2026-12-23"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-23",
+  "capa": {
+    "arquivo": "9788526020719.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91UyEkzAIJL._SL1200_.jpg",
+    "obtida_em": "2026-12-23",
+    "sha1": "3216dac0ab9d6834d65850c79d8aa42ba37a4eb8",
+    "largura": 400,
+    "altura": 600
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Amazon, que imprime o ISBN-13. A idade (9 a 12 anos) é o campo \"Idade de leitura\" da Amazon, coerente com um livro de 88 páginas. O trecho citado na sinopse é em primeira pessoa (\"os meus pais\"), por isso o narrador é o João. É o primeiro livro de uma série sobre o João."
+}

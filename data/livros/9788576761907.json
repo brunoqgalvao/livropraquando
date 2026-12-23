@@ -1,0 +1,96 @@
+{
+  "isbn13": "9788576761907",
+  "titulo": "Go Girl 13: A grande separação",
+  "autor": "Rowan McAuley",
+  "editora": "Fundamento",
+  "ano": 2015,
+  "origem": "traducao",
+  "paginas": 80,
+  "situacoes": [
+    "separacao-dos-pais"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "7 a 13",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/go-girl-13---a-grande-separacao-506472/p",
+      "trecho": "Quando os pais de Holly decidem se separar, ela fica muito chateada. Como suas amigas vão entender o que ela está passando? Por sorte, Holly tem uma irmã mais velha com quem conversar.Mas, rapidamente, Holly percebe que a vida é cheia de surpresas... e que talvez isso não seja tão ruim assim...",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8576761904",
+      "trecho": "Editora ‏ : ‎ Fundamento Data da publicação ‏ : ‎ 26 junho 2015 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 80 páginas ISBN-10 ‏ : ‎ 8576761904 ISBN-13 ‏ : ‎ 978-8576761907 Peso do produto ‏ : ‎ 500 g Idade de leitura ‏ : ‎ 7 - 13 anos",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/8576761904",
+      "trecho": "por Rowan Mcauley (Autor) Formato: Capa comum",
+      "acessado_em": "2026-12-23"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que Holly \"percebe que a vida é cheia de surpresas\", mas não conta o que acontece nem como o livro termina. Não diz quem narra, não traz título original, tradutor nem ilustrador. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história é de Holly, de suas amigas e da irmã mais velha; ela não fala de duas casas, de guarda nem de novo casamento.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/go-girl-13---a-grande-separacao-506472/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8576761904"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/8576761904",
+        "isbn13": "9788576761907",
+        "titulo_bateu": true,
+        "trecho": "Go Girl 13. A Grande Separação | Amazon.com.br",
+        "em": "2026-12-23"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-23",
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Amazon, que imprime o ISBN-13. A idade (7 a 13 anos) é o campo \"Idade de leitura\" da Amazon; a descrição da série na mesma página fala em leitoras \"a partir de 7 anos\". É o volume 13 de uma série de livros de capítulos."
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "separacao-dos-pais",
+  "titulo": "Livro pra quando os pais da criança se separam",
+  "pergunta": "Qual livro ler com a criança cujos pais vão se separar?",
+  "descricao": "{N_livros} livros com edição brasileira em que a sinopse fala da separação dos pais. Em \"Lá e aqui\", \"Tudo muda\" e \"Guerra na casa do João\" a sinopse dá a voz da criança, em primeira pessoa; em \"No meio do caminho\" os pais já moram em duas casas quando a história começa, e em \"As duas casas de Clara\" as personagens são bichos. \"Duas casas\", de Roseana Murray, é prosa poética, sem enredo na sinopse. \"Guerra na casa do João\" e \"A grande separação\" são livros de capítulos, para criança que já lê. A série do João segue com os novos relacionamentos dos pais e os meios-irmãos, em outros volumes. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9786526102473",
+      "base": 0,
+      "faixa": "4 e 5 anos (pela ficha da Amazon)"
+    },
+    {
+      "isbn13": "9788526020719",
+      "base": 0,
+      "faixa": "9 a 12 anos (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-23",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "separação dos pais",
+    "pais separados",
+    "duas casas",
+    "divórcio",
+    "meus pais se separaram"
+  ]
+}

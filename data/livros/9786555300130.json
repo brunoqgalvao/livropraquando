@@ -1,0 +1,101 @@
+{
+  "isbn13": "9786555300130",
+  "titulo": "Conta comigo: As duas casas de Clara",
+  "autor": "Paula Furtado",
+  "ilustrador": "Carol Juste",
+  "editora": "Girassol",
+  "ano": 2023,
+  "origem": "nacional",
+  "paginas": 16,
+  "situacoes": [
+    "separacao-dos-pais"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4+",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/conta-comigo---as-duas-casas-de-clara---vol--5-907950/p",
+      "trecho": "Clara era uma avestruz muito simpática, amiga de todos e muito engraçada. Vivia com seus pais e com Sara, sua irmã caçula. Todo final de semana gostavam de passear. Clara vivia um sonho em seu lar, com brincadeiras, beijinhos e muita proteção. Mas um dia recebeu uma notícia que parecia um furacão. Uma história sensível sobre sentimentos, família e divórcio",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555300132",
+      "trecho": "Editora ‏ : ‎ Girassol Data da publicação ‏ : ‎ 1 outubro 2023 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 16 páginas ISBN-10 ‏ : ‎ 6555300132 ISBN-13 ‏ : ‎ 978-6555300130 Peso do produto ‏ : ‎ 64 g Idade de leitura ‏ : ‎ 4 anos e acima",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555300132",
+      "trecho": "por Paula Furtado (Autor), Carol Juste (Ilustrador) Formato: Capa comum",
+      "acessado_em": "2026-12-23"
+    }
+  ],
+  "nao_coberto": "A sinopse conta a vida de Clara antes da \"notícia que parecia um furacão\" e diz que a história é sobre divórcio, mas não descreve o que acontece depois nem como termina. Não diz quem narra nem se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história é de Clara e da irmã caçula, Sara; ela não fala de briga, de guarda nem de novo casamento.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/conta-comigo---as-duas-casas-de-clara---vol--5-907950/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6555300132"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "gOvrzgEACAAJ",
+        "isbn13": "9786555300130",
+        "titulo_bateu": true,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "open_library",
+        "id": "/works/OL27281556W",
+        "isbn13": "9786555300130",
+        "titulo_bateu": true,
+        "em": "2026-12-23"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-23",
+  "capa": {
+    "arquivo": "9786555300130.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1190194-292-292/907950.jpg?v=638325517953870000",
+    "obtida_em": "2026-12-23",
+    "sha1": "408c8450296918c3d6f28b7316e3bd701189ed31",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "A idade (4 anos ou mais) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. É o volume 5 da coleção \"Conta comigo\". As personagens são bichos (Clara é uma avestruz)."
+}

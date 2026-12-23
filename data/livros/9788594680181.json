@@ -1,0 +1,106 @@
+{
+  "isbn13": "9788594680181",
+  "titulo": "Duas casas",
+  "autor": "Roseana Murray",
+  "ilustrador": "Elvira Vigna",
+  "editora": "Abacatte",
+  "ano": 2017,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "separacao-dos-pais"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "8 a 11",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/duas-casas-836772/p",
+      "trecho": "Fazendo uso da prosa poética, a autora leva o leitor a refletir sobre a separação dos pais, tema perturbador e delicado muito presente na sociedade contemporânea. Daí surgem indagações, como: o que acontece quando uma casa se divide em duas? O pai numa casa, a mãe na outra? O que acontece dentro do coração dos irmãos? O leitor aos poucos percebe como amarrar duas casas e dois amores. É simples. Com poesia.",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/859468018X",
+      "trecho": "Editora ‏ : ‎ Abacatte Data da publicação ‏ : ‎ 1 dezembro 2017 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 859468018X ISBN-13 ‏ : ‎ 978-8594680181 Peso do produto ‏ : ‎ 180 g Idade de leitura ‏ : ‎ 8 - 11 anos",
+      "acessado_em": "2026-12-23"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/859468018X",
+      "trecho": "por Roseana Murray (Autor), & 5 mais Formato: Capa comum",
+      "acessado_em": "2026-12-23"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que o livro é escrito em \"prosa poética\" e lista as perguntas que ele faz, mas não conta uma história, não diz quem fala nem como termina. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o livro fala do pai numa casa, da mãe na outra e dos irmãos; ela não fala de briga, de guarda nem de novo casamento.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/duas-casas-836772/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/859468018X"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-23"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/859468018X",
+        "isbn13": "9788594680181",
+        "titulo_bateu": true,
+        "trecho": "Duas Casas | Amazon.com.br",
+        "em": "2026-12-23"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-23",
+  "capa": {
+    "arquivo": "9788594680181.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61htbCFBsvL._SL1200_.jpg",
+    "obtida_em": "2026-12-23",
+    "sha1": "a0ccb61f5445df16fa13fc97f18ce8302d31aba7",
+    "largura": 460,
+    "altura": 600
+  },
+  "nota": "O Google Books e a Open Library não têm este ISBN; a existência está provada pela ficha da Amazon, que imprime o ISBN-13. A idade (8 a 11 anos) é o campo \"Idade de leitura\" da Amazon. A Abacatte é uma editora independente de Belo Horizonte, com catálogo próprio desde 2009. A Martins Fontes credita as ilustrações a Elvira Vigna."
+}
