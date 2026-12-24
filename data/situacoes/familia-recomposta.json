@@ -1,0 +1,35 @@
+{
+  "slug": "familia-recomposta",
+  "titulo": "Livro pra quando a criança ganha padrasto, madrasta ou meio-irmão",
+  "pergunta": "Qual livro ler com a criança quando o pai ou a mãe começa uma família nova?",
+  "descricao": "{N_livros} livros com edição brasileira em que a sinopse fala do namorado da mãe, do padrasto, da casa nova com os filhos do outro adulto ou do meio-irmão que nasce. Em \"O namorado da mamãe\" é a primeira visita do namorado; em \"Minha caixa de aventuras\" o menino e a mãe vão morar com outro pai e os dois filhos dele; em \"Amor inteiro para meio-irmão\" a menina, filha de pais separados, ganha um meio-irmão; em \"Minha família\" um menino de sete anos conta a vida em duas casas, com a mãe, o padrasto e o pai. \"O casamento da mãe do João\" e \"Tudo ao mesmo tempo\" continuam a série que começa em \"Guerra na casa do João\", na página da separação dos pais, e são livros de capítulos, para criança que já lê. Quando o livro é sobre a separação em si, ele está na página da separação dos pais. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9786586742282",
+      "base": 0,
+      "faixa": "4 anos ou mais (pela ficha da Amazon)"
+    },
+    {
+      "isbn13": "9788508143481",
+      "base": 0,
+      "faixa": "9 a 12 anos (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-24",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "padrasto",
+    "madrasta",
+    "meio-irmão",
+    "namorado da mãe",
+    "família recomposta"
+  ]
+}

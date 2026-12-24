@@ -1,0 +1,106 @@
+{
+  "isbn13": "9788526022751",
+  "titulo": "Tudo ao mesmo tempo",
+  "autor": "Toni Brandão",
+  "ilustrador": "Attílio",
+  "editora": "Global Editora",
+  "ano": 2017,
+  "origem": "nacional",
+  "paginas": 120,
+  "situacoes": [
+    "familia-recomposta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "8 a 11",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tudo-ao-mesmo-tempo---vol--3-805767/p",
+      "trecho": "João agora tem de aprender a conviver com as novidades dos pais: sua mãe está grávida do Dr. Spielberg, a “Se Achenta” da Penélope vai morar junto com eles, e o seu pai encontrou um novo amor.",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/852602275X",
+      "trecho": "Editora ‏ : ‎ Global Editora Data da publicação ‏ : ‎ 10 março 2017 Edição ‏ : ‎ 2ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 120 páginas ISBN-10 ‏ : ‎ 852602275X ISBN-13 ‏ : ‎ 978-8526022751 Peso do produto ‏ : ‎ 100 g Idade de leitura ‏ : ‎ 8 - 11 anos",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/852602275X",
+      "trecho": "por Toni Brandão (Autor), Attílio (Ilustrador) Formato: Capa comum",
+      "acessado_em": "2026-12-24"
+    }
+  ],
+  "nao_coberto": "A sinopse lista as novidades (a mãe grávida do padrasto, a filha dele vindo morar junto, o pai com um novo amor) e termina com uma pergunta: não diz como João sai disso. Não diz quem narra nem se há páginas para o adulto. O ano (2017) é o da 2ª edição, a da ficha da Amazon. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a separação já é passado; a sinopse também fala de \"novos sentimentos\" do próprio João, sem dizer quais.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/tudo-ao-mesmo-tempo---vol--3-805767/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/852602275X"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-24"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-24"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/tudo-ao-mesmo-tempo---vol--3-805767/p",
+        "isbn13": "9788526022751",
+        "titulo_bateu": true,
+        "trecho": "TUDO AO MESMO TEMPO - VOL. 3 - BRANDAO, TONI | Livraria Martins Fontes",
+        "em": "2026-12-24"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-24",
+  "capa": {
+    "arquivo": "9788526022751.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/818CHjXAoWL._SL1200_.jpg",
+    "obtida_em": "2026-12-24",
+    "sha1": "6e276d37b6f841f8f170d54db3d607070cb0dc39",
+    "largura": 394,
+    "altura": 600
+  },
+  "nota": "Terceiro livro da série do João: a Amazon e a Martins Fontes põem \"Volume 3\" no título, embora a sinopse, copiada da anterior, diga \"segundo volume\". A idade (8 a 11 anos) é o campo \"Idade de leitura\" da ficha da Amazon."
+}

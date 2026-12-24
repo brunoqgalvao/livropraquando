@@ -1,0 +1,100 @@
+{
+  "isbn13": "9788581301655",
+  "titulo": "Minha família",
+  "autor": "Antônio Anselmo Emediato",
+  "ilustrador": "Mance",
+  "editora": "Geraçãozinha",
+  "ano": 2013,
+  "origem": "nacional",
+  "paginas": 64,
+  "situacoes": [
+    "familia-recomposta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "5 a 8",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 0
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Amazon",
+      "url": "https://www.amazon.com.br/dp/8581301657",
+      "trecho": "um menino de sete anos de idade conta, de forma inteligente e bem humorada, como é sua vida em duas casas, com duas famílias, irmãos adultos, uma mãe severa, um padrasto muito organizado e um pai escritor, libertário e sem rotina.",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8581301657",
+      "trecho": "Editora ‏ : ‎ Geraçãozinha Data da publicação ‏ : ‎ 14 outubro 2013 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 64 páginas ISBN-10 ‏ : ‎ 8581301657 ISBN-13 ‏ : ‎ 978-8581301655 Peso do produto ‏ : ‎ 222 g Idade de leitura ‏ : ‎ 5 - 8 anos",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/8581301657",
+      "trecho": "por Antônio Anselmo Emediato (Autor), Mance (Ilustrador) Formato: Capa comum",
+      "acessado_em": "2026-12-24"
+    }
+  ],
+  "nao_coberto": "A sinopse diz quem é quem nas duas casas, mas não conta nenhum episódio nem como o livro termina. Não diz se a mãe e o padrasto chegam durante a história ou se já estão lá desde o começo. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é um retrato da vida em duas casas, não a história da separação nem do casamento novo.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/minha-familia-718132/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8581301657"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "SDfT0AEACAAJ",
+        "isbn13": "9788581301655",
+        "titulo_bateu": true,
+        "em": "2026-12-24"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-24"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-24",
+  "capa": {
+    "arquivo": "9788581301655.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81b1CelMm9L._SL1200_.jpg",
+    "obtida_em": "2026-12-24",
+    "sha1": "c17510968d73fbce19841e03c96c1f539b18aed5",
+    "largura": 427,
+    "altura": 600
+  },
+  "nota": "Geraçãozinha é o selo infantil da Geração Editorial. A sinopse diz que o livro é para \"todos os pais – separados ou não\"; é a editora falando, não nós. O menino conta a própria vida, por isso o narrador é criança. A idade (5 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon."
+}

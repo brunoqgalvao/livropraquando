@@ -1,0 +1,105 @@
+{
+  "isbn13": "9786586742282",
+  "titulo": "Minha caixa de aventuras",
+  "autor": "Karl Newson",
+  "ilustrador": "Emily Hamilton",
+  "editora": "Caminho Suave",
+  "ano": 2024,
+  "paginas": 32,
+  "situacoes": [
+    "familia-recomposta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4+",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/minha-caixa-de-aventuras---livro-infantil-separacao-dos-pais-1079191/p",
+      "trecho": "A vida deste menino virou de cabeça para baixo. Ele e a mãe se mudaram para uma casa nova para viverem com duas crianças e o pai delas.",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/minha-caixa-de-aventuras---livro-infantil-separacao-dos-pais-1079191/p",
+      "trecho": "Autor: WERNER, CAMILA | NEWSON, KARL Ilustrador: HAMILTON, EMILY",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6586742285",
+      "trecho": "Editora ‏ : ‎ Caminho Suave Data da publicação ‏ : ‎ 5 janeiro 2024 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6586742285 ISBN-13 ‏ : ‎ 978-6586742282 Peso do produto ‏ : ‎ 200 g Idade de leitura ‏ : ‎ 4 anos e acima",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/minha-caixa-de-aventuras---livro-infantil-separacao-dos-pais-1079191/p",
+      "trecho": "Nada mais parece legal. Exceto por uma caixa, que virou seu castelo, seu navio pirata, sua casa na árvore…",
+      "acessado_em": "2026-12-24"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que o menino e a mãe foram morar com outro adulto e os dois filhos dele, e que a caixa \"era só dele, mas tudo está prestes a mudar\", mas não diz o que acontece com a caixa nem como termina. Não diz onde está o pai do menino, quem narra nem a idade dele. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a mudança já aconteceu quando a história começa; o livro não fala da separação dos pais nem de meio-irmão que nasce.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/minha-caixa-de-aventuras---livro-infantil-separacao-dos-pais-1079191/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6586742285"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "32iE0gEACAAJ",
+        "isbn13": "9786586742282",
+        "titulo_bateu": true,
+        "em": "2026-12-24"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-24"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-24",
+  "capa": {
+    "arquivo": "9786586742282.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81jcC4Y0S-L._SL1200_.jpg",
+    "obtida_em": "2026-12-24",
+    "sha1": "db60c10c00cc72e90b53ef1517d41e649ea51aea",
+    "largura": 515,
+    "altura": 600
+  },
+  "nota": "As lojas vendem o livro com \"Livro infantil separação dos pais\" no título, mas a sinopse fala da família nova, por isso ele está nesta página e não na da separação. A Martins Fontes e a Amazon creditam Karl Newson e Camila Werner como autores; a capa e o Google Books creditam só Karl Newson, e a capa traz Emily Hamilton como ilustradora. Ficou o da capa. Nenhuma fonte diz se é tradução. A idade (4 anos e acima) é o campo \"Idade de leitura\" da ficha da Amazon."
+}

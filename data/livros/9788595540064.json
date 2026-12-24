@@ -66,7 +66,7 @@
   "nao_coberto": "A sinopse diz que a primeira vez no penico não dá muito certo e que Caio aprende aos poucos, mas não descreve o que dá errado nem como a mãe reage. Não diz quem narra nem se há páginas para o adulto dentro do livro. Nenhuma das fichas lidas dá o título nem o ano da edição original.",
   "nao_aborda": "Pela sinopse, a história é a do primeiro penico, durante o aprendizado; ela não fala de fralda pelo nome, da noite, de xixi na cama nem de usar a privada.",
   "disponibilidade": {
-    "estado": "a_venda",
+    "estado": "esgotado",
     "compra": [
       {
         "loja": "Martins Fontes Paulista",
@@ -98,7 +98,12 @@
         "em": "2026-12-13"
       }
     ],
-    "mudou_em": "2026-12-20"
+    "mudou_em": "2026-12-24",
+    "evidencia": [
+      "martinsfontespaulista.com.br: PRODUTO INDISPONÍVEL; amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível… (24/12/2026)",
+      "martinsfontespaulista.com.br: PRODUTO INDISPONÍVEL; amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível… (23/12/2026)",
+      "martinsfontespaulista.com.br: PRODUTO INDISPONÍVEL; amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível… (22/12/2026)"
+    ]
   },
   "curadoria": "agente",
   "verificado_em": "2026-12-13",

@@ -1,0 +1,118 @@
+{
+  "isbn13": "9788526020702",
+  "titulo": "O casamento da mãe do João",
+  "autor": "Toni Brandão",
+  "ilustrador": "Attílio",
+  "editora": "Global Editora",
+  "ano": 2015,
+  "origem": "nacional",
+  "paginas": 120,
+  "situacoes": [
+    "familia-recomposta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "9 a 12",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 3
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-casamento-da-mae-do-joao-764038/p",
+      "trecho": "O casamento da mãe do João é o segundo volume da trilogia infantojuvenil João e seus meio irmãos, do autor Toni Brandão. A série conta a história do garoto João e sua experiência com a separação dos pais, seus relacionamentos posteriores e a vinda de meios irmãos. Neste lançamento, o jovem de onze anos não precisa mais aguentar as brigas de seus pais, no entanto, deve encarar outra realidade: sua mãe tem um novo amor.",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8526020706",
+      "trecho": "Editora ‏ : ‎ Global Editora Data da publicação ‏ : ‎ 1 janeiro 2015 Edição ‏ : ‎ 2ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 120 páginas ISBN-10 ‏ : ‎ 8526020706 ISBN-13 ‏ : ‎ 978-8526020702 Peso do produto ‏ : ‎ 150 g Idade de leitura ‏ : ‎ 9 - 12 anos",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-casamento-da-mae-do-joao-764038/p",
+      "trecho": "Ilustrador: ATTILIO",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/o-casamento-da-mae-do-joao-764038/p",
+      "trecho": "Se pelo telefone o cara já tinha sido muito chato, como é que ele ia ser pessoalmente? Eu não ia precisar de muito tempo para saber disso.",
+      "acessado_em": "2026-12-24"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que a mãe de João, de onze anos, tem um novo amor e dá um trecho do livro, mas não diz como João termina a história com o padrasto. Não diz se há páginas para o adulto. O ano (2015) é o da 2ª edição, a da ficha da Amazon; não achamos o da primeira. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a separação já aconteceu; ela está no primeiro volume, \"Guerra na casa do João\", na página da separação dos pais.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-casamento-da-mae-do-joao-764038/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/771230-o-casamento-da-mae-do-joao/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8526020706"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-24"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-24"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/o-casamento-da-mae-do-joao-764038/p",
+        "isbn13": "9788526020702",
+        "titulo_bateu": true,
+        "trecho": "O CASAMENTO DA MÃE DO JOÃO - BRANDAO, TONI | Livraria Martins Fontes",
+        "em": "2026-12-24"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-24",
+  "capa": {
+    "arquivo": "9788526020702.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61V6VkNRSxL._SL1200_.jpg",
+    "obtida_em": "2026-12-24",
+    "sha1": "eb1bb089f3686cd0b1d30cdc2a843d0cac0c0885",
+    "largura": 401,
+    "altura": 600
+  },
+  "nota": "Segundo livro da série do João. A Amazon credita só Toni Brandão; o ilustrador vem da ficha da Martins Fontes. O trecho citado da sinopse é em primeira pessoa, por isso o narrador é o João."
+}

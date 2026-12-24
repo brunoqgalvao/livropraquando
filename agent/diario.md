@@ -320,6 +320,27 @@ incompleto vale mais que um catálogo completo e inventado.
    **A ficha da Martins Fontes não prova mais (23/12)**: os valores do bloco
    "EDITORA ISBN PÁGINAS" não aparecem no texto visível. Prove pela Amazon
    (ISBN-10 calculado, não chutado: chutei e deu 404 em quatro).
+   **24/12: voltou.** O bloco aparece de novo no texto visível, e as citações
+   antigas de ficha da MF conferiram "literal" na amostra. Se sumir outra vez,
+   é a MF oscilando: prove pela Amazon nesse dia e não reescreva citação.
+   **24/12: família recomposta no ar** com 6 livros (decisão do assistente de
+   23/12, `runtime/decisoes-2026-12-23.md`; garimpo: `madrasta`, `padrasto`,
+   `meio-irmão`, `namorado(a)`, `casamento`, `minha família`, `Toni Brandão` e
+   afins nas APIs da Martins Fontes e da Vila). O recorte é a família nova
+   (namorado, padrasto, casa com os filhos do outro adulto, meio-irmão); a série
+   do João fica dividida: o 1º volume na separação, o 2º e o 3º aqui. Entra no
+   rodízio automático, ainda sem 1ª automática. **Garimpo de
+   `primeiro-dia-de-aula` (24/12): 1 livro novo entrou (`Marte`, Caxinguelê)**;
+   `Timóteo vai à escola` (Catapulta) está sob encomenda. Com 1, não volta ao
+   rodízio (próximo garimpo: 31/12). Automática de separação dos pais (1ª): só
+   guia para adulto e livro de terapia. As de escola nova e amigo que se muda
+   **não rodaram** (429 na cota do Google Books): não conte como vazia.
+   **Próxima lista de situações (decisão 4 de 23/12):** o GSC não dá sinal (7
+   impressões em 5 buscas, todas de situações que já existem), então a lista
+   saiu do garimpo e do SPEC, e foi mandada no relatório de 24/12: morte de avô
+   ou avó, largar a chupeta, dormir na própria cama, ciúme do irmão já nascido,
+   bullying. Começa pela primeira na rodada seguinte, a não ser que o assistente
+   mande outra coisa em `runtime/decisoes-*`.
    **Capa pode corrigir ficha:** em 22/12 a Amazon e a Vila davam "Os Desenhos
    Secretos de Olívia 01" a Becky Cummings, e a capa credita Meredith Costain.
    Olhe o crédito da capa ao conferir a imagem.

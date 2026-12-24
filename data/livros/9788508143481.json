@@ -1,0 +1,106 @@
+{
+  "isbn13": "9788508143481",
+  "titulo": "Amor inteiro para meio-irmão",
+  "autor": "Cristina Agostinho",
+  "ilustrador": "Márcia Misawa",
+  "editora": "Ática",
+  "ano": 2019,
+  "origem": "nacional",
+  "paginas": 56,
+  "situacoes": [
+    "familia-recomposta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "9 a 12",
+      "base": 1
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Amazon",
+      "url": "https://www.amazon.com.br/dp/8508143486",
+      "trecho": "Filha de pais separados, Lelena acaba de ganhar um irmãozinho. Mas ela fica confusa quando descobre que o mais novo integrante da família é seu meio-irmão.",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8508143486",
+      "trecho": "Editora ‏ : ‎ Ática Data da publicação ‏ : ‎ 3 dezembro 2019 Edição ‏ : ‎ 13ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 56 páginas ISBN-10 ‏ : ‎ 9788508143481 ISBN-13 ‏ : ‎ 978-8508143481 Peso do produto ‏ : ‎ 160 g Idade de leitura ‏ : ‎ 9 - 12 anos",
+      "acessado_em": "2026-12-24"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/8508143486",
+      "trecho": "por Cristina Agostinho (Autor), Marcia Misawa (Ilustrador) Formato: Capa comum",
+      "acessado_em": "2026-12-24"
+    }
+  ],
+  "nao_coberto": "A sinopse diz só que Lelena, filha de pais separados, ganha um meio-irmão e fica confusa; não diz se o bebê é filho do pai ou da mãe, quem narra nem como termina. Não diz se há páginas para o adulto. O ano (2019) é o da 13ª edição na ficha da Amazon; não achamos o da primeira. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o assunto é o meio-irmão que nasce; o livro não conta a separação dos pais, que já aconteceu.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/amor-inteiro-para-meio-irmao-687662/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8508143486"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-24"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-24"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/amor-inteiro-para-meio-irmao-687662/p",
+        "isbn13": "9788508143481",
+        "titulo_bateu": true,
+        "trecho": "AMOR INTEIRO PARA MEIO-IRMÃO - AGOSTINHO, CRISTINA | Livraria Martins Fontes",
+        "em": "2026-12-24"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-24",
+  "capa": {
+    "arquivo": "9788508143481.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81XxDyvPK6L._SL1200_.jpg",
+    "obtida_em": "2026-12-24",
+    "sha1": "b04176b3d977337b5ea47e9efb1ec19f9482102e",
+    "largura": 500,
+    "altura": 600
+  },
+  "nota": "É da coleção Boi Voador, da Ática. A idade (9 a 12 anos) é o campo \"Idade de leitura\" da ficha da Amazon, num livro de 56 páginas. A sinopse da editora fecha com \"Uma história que pode ajudar qualquer criança nessa situação\"; é promessa da editora, que não repetimos."
+}
