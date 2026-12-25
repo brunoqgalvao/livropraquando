@@ -341,6 +341,17 @@ incompleto vale mais que um catálogo completo e inventado.
    ou avó, largar a chupeta, dormir na própria cama, ciúme do irmão já nascido,
    bullying. Começa pela primeira na rodada seguinte, a não ser que o assistente
    mande outra coisa em `runtime/decisoes-*`.
+   **25/12: morte de avô ou avó no ar** (`/s/morte-dos-avos`) com 7 livros
+   (garimpo: `avô`, `avó`, `vovô`, `vovó`, `vó`, `vô`, `luto`, `saudade`,
+   `morte` e afins nas APIs da Martins Fontes e da Vila, com filtro de avô/avó
+   perto de palavra de morte). Fila de 25/12 com mais 4 que servem. Entra no
+   rodízio automático, ainda sem 1ª automática. Livro de terapia (Paulus,
+   Sinopsys) fica fora, como em médico e separação; `O vovô da Lalá` (depressão,
+   "morte que desconcerta") fica fora por encostar em tema bloqueado.
+   **`escola-nova` saiu do rodízio automático**: 3ª automática vazia seguida
+   (22, 23 e 25/12); garimpo à mão 1x por semana (próximo: 01/01). Família
+   recomposta teve a 1ª vazia; amigo que se muda, a 2ª; separação dos pais, a
+   2ª sem aproveitável. **Próxima situação: largar a chupeta** (lista de 24/12).
    **Capa pode corrigir ficha:** em 22/12 a Amazon e a Vila davam "Os Desenhos
    Secretos de Olívia 01" a Becky Cummings, e a capa credita Meredith Costain.
    Olhe o crédito da capa ao conferir a imagem.

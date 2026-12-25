@@ -1,0 +1,104 @@
+{
+  "isbn13": "9786586135640",
+  "titulo": "Vovó virou semente",
+  "autor": "Rodrigo Ciríaco",
+  "ilustrador": "Priwi",
+  "editora": "Editora Nós",
+  "ano": 2023,
+  "origem": "nacional",
+  "paginas": 40,
+  "situacoes": [
+    "morte-dos-avos"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "nao_coberto"
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vovo-virou-semente-1043085/p",
+      "trecho": "Luiza passava as tardes ouvindo histórias de sua avó, de como nos comunicamos com a natureza e somos parte dela. Até que um vírus atravessa sua existência. Pelo seu olhar de criança, acompanhamos o impacto da pandemia do coronavírus no cotidiano de Luiza, ao parar de ir à escola e a dor da perda da avó que era a sua melhor companhia.",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vovo-virou-semente-1043085/p",
+      "trecho": "Autor: CIRIACO, RODRIGO Ilustrador: PRIWI Editora: NOS EDITORA",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vovo-virou-semente-1043085/p",
+      "trecho": "EDITORA NOS EDITORA ISBN 9786586135640 PÁGINAS 40",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6586135648",
+      "trecho": "Editora ‏ : ‎ Editora Nós Data da publicação ‏ : ‎ 18 abril 2023 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 40 páginas ISBN-10 ‏ : ‎ 6586135648 ISBN-13 ‏ : ‎ 978-6586135640 Peso do produto ‏ : ‎ 280 g",
+      "acessado_em": "2026-12-25"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que a avó de Luiza morre na pandemia de coronavírus, mas não diz se o livro usa a palavra morte, quem narra nem como termina. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a perda acontece na pandemia; o livro fala também da escola fechada.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/vovo-virou-semente-1043085/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6586135648"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "BzcF0AEACAAJ",
+        "isbn13": "9786586135640",
+        "titulo_bateu": true,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-25",
+  "capa": {
+    "arquivo": "9786586135640.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81ZmpqhGXPL._SL1200_.jpg",
+    "obtida_em": "2026-12-25",
+    "sha1": "b3e2fcfa9b0b6ceb9e3ceddc5e1ba89e652d046e",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "Nem a editora nem a Amazon indicam idade."
+}

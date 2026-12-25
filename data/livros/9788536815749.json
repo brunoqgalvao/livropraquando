@@ -1,0 +1,113 @@
+{
+  "isbn13": "9788536815749",
+  "titulo": "O guarda-chuva do vovô",
+  "autor": "Carolina Moreyra",
+  "ilustrador": "Odilon Moraes",
+  "editora": "DCL",
+  "ano": 2013,
+  "origem": "nacional",
+  "paginas": 36,
+  "situacoes": [
+    "morte-dos-avos"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-guarda-chuva-do-vovo-711157/p",
+      "trecho": "O vovô era misterioso, um avô que “nunca saía do quarto”. Esse fato intrigava a neta, porque pairava um silêncio em torno do assunto. Assim são as nuances da relação entre esse avô, que está muito doente e morre, e sua neta. O elo que vai deixá-los sempre ligados é a memória afetiva, especialmente nos dias chuvosos, quando a garota pode usar o guarda-chuva do avô, que ficou de herança para ela.",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-guarda-chuva-do-vovo-711157/p",
+      "trecho": "Autor: MOREYRA, CAROLINA Ilustrador: MORAES, ODILON Editora: DCL DIFUSAO CULTURAL",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-guarda-chuva-do-vovo-711157/p",
+      "trecho": "EDITORA DCL DIFUSAO CULTURAL ISBN 9788536815749 PÁGINAS 36",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8536815744",
+      "trecho": "Editora ‏ : ‎ DCL Data da publicação ‏ : ‎ 25 março 2013 Edição ‏ : ‎ 2ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 36 páginas ISBN-10 ‏ : ‎ 8536815744 ISBN-13 ‏ : ‎ 978-8536815749 Peso do produto ‏ : ‎ 160 g Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-25"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que o avô está muito doente, que morre e que a neta herda o guarda-chuva dele, mas não diz quem narra, quanto tempo a doença dura no livro nem se a menina vai ao velório. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o livro não explica a doença do avô; diz só que \"pairava um silêncio em torno do assunto\".",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-guarda-chuva-do-vovo-711157/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8536815744"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/o-guarda-chuva-do-vovo-711157/p",
+        "isbn13": "9788536815749",
+        "titulo_bateu": true,
+        "trecho": "O GUARDA-CHUVA DO VOVÔ - MOREYRA, CAROLINA | Livraria Martins Fontes",
+        "em": "2026-12-25"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-25",
+  "capa": {
+    "arquivo": "9788536815749.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61JO+-+pN-L._SL1200_.jpg",
+    "obtida_em": "2026-12-25",
+    "sha1": "921a250249cea171914cd347d9923d5044ef508c",
+    "largura": 521,
+    "altura": 600
+  },
+  "nota": "A data da Amazon (março de 2013) é da 2ª edição, a que está à venda. A idade (6 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon."
+}

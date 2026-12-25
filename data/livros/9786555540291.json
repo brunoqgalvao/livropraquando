@@ -1,0 +1,113 @@
+{
+  "isbn13": "9786555540291",
+  "titulo": "Seu Vô e a Baleia",
+  "autor": "Mariana Elisabetsky",
+  "ilustrador": "Valentina Fraiz",
+  "editora": "Martins Fontes (selo Martins)",
+  "ano": 2023,
+  "origem": "nacional",
+  "paginas": 40,
+  "situacoes": [
+    "morte-dos-avos"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "5 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/seu-vo-e-a-baleia---vol--1-1051809/p",
+      "trecho": "Seu Vô e a Baleia conta a história de como o garoto Mundinho, filho e neto de pescadores, lida com a morte de Seu Vô. O vazio deixado por ele é representado de forma simbólica, metafórica e poética. Com o tempo, Mundinho se lembra como sorrir, brincar, e vai processando a perda até a dor virar saudade.",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/seu-vo-e-a-baleia---vol--1-1051809/p",
+      "trecho": "Autor: ELISABETSKY, MARIANA Editora: MARTINS FONTES - SELO MARTINS",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/seu-vo-e-a-baleia---vol--1-1051809/p",
+      "trecho": "EDITORA MARTINS FONTES - SELO MARTINS ISBN 9786555540291 PÁGINAS 40",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/655554029X",
+      "trecho": "Editora ‏ : ‎ Martins Fontes - selo Martins Data da publicação ‏ : ‎ 24 maio 2023 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 40 páginas ISBN-10 ‏ : ‎ 655554029X ISBN-13 ‏ : ‎ 978-6555540291 Peso do produto ‏ : ‎ 249 g Idade de leitura ‏ : ‎ 5 - 8 anos",
+      "acessado_em": "2026-12-25"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que Mundinho, filho e neto de pescadores, lida com a morte de Seu Vô e que o vazio é representado \"de forma simbólica, metafórica e poética\", mas não diz o que a baleia representa nem quem narra. Não diz se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o livro não conta como o avô morreu.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/seu-vo-e-a-baleia---vol--1-1051809/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/655554029X"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/seu-vo-e-a-baleia---vol--1-1051809/p",
+        "isbn13": "9786555540291",
+        "titulo_bateu": true,
+        "trecho": "SEU VÔ E A BALEIA - VOL. 1 - ELISABETSKY, MARIANA | Livraria Martins Fontes",
+        "em": "2026-12-25"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-25",
+  "capa": {
+    "arquivo": "9786555540291.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71agdbVeWYL._SL1200_.jpg",
+    "obtida_em": "2026-12-25",
+    "sha1": "601dc1b06465ecf0837567959eba1f1e1d7da720",
+    "largura": 458,
+    "altura": 600
+  },
+  "nota": "A loja vende como \"Vol. 1\"; nenhuma fonte que abrimos fala de um segundo volume. A idade (5 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon. A ilustradora, Valentina Fraiz, vem do crédito da capa; a Martins Fontes e a Amazon não a nomeiam."
+}

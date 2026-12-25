@@ -1,0 +1,35 @@
+{
+  "slug": "morte-dos-avos",
+  "titulo": "Livro pra quando morre o avô ou a avó",
+  "pergunta": "Qual livro ler com a criança quando o avô ou a avó morre?",
+  "descricao": "{N_livros} livros com edição brasileira em que a sinopse fala da morte de um avô ou de uma avó. A tabela traz o que a fonte da editora sustenta: idade indicada, tamanho, preço e se está à venda. Nem toda sinopse usa a palavra morte: a de \"Fantasman\" diz que o avô \"partiu\", a de \"Vovó virou semente\" fala da \"perda da avó\" na pandemia. Em \"Pode chorar, coração, mas fique inteiro\" a Morte é uma personagem que chega à casa da avó. \"A última história do vovô\" é o único em que a editora fala de fé e de vida eterna; nos outros, a sinopse não fala de religião. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso. Quando quem morre é o bicho de estimação, os livros estão em outra página.",
+  "faixas": [
+    {
+      "isbn13": "9786583396198",
+      "base": 0,
+      "faixa": "de 3 a 10 anos (pela ficha da Amazon)"
+    },
+    {
+      "isbn13": "9788574068947",
+      "base": 0,
+      "faixa": "a partir de 6 anos (pela editora)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-25",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "morte do avô",
+    "morte da avó",
+    "luto",
+    "saudade",
+    "vovô"
+  ]
+}

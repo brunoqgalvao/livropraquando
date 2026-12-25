@@ -1,0 +1,111 @@
+{
+  "isbn13": "9788574068947",
+  "titulo": "Pode chorar, coração, mas fique inteiro",
+  "autor": "Glenn Ringtved",
+  "ilustrador": "Charlotte Pardi",
+  "tradutor": "Caetano W. Galindo",
+  "editora": "Companhia das Letrinhas",
+  "ano": 2020,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "morte-dos-avos"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6+",
+      "base": 0
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/pode-chorar--coracao--mas-fique-inteiro-899966/p",
+      "trecho": "É o que as quatro crianças deste livro vão descobrir quando a Morte aparece na casa da avó delas. E essa figura tão assustadora se mostra uma gentil admiradora da vida, mostrando às crianças — e a todos os leitores — a importância e a beleza de conseguirmos nos despedir de quem amamos na hora que ela chegar. Livro indicado para leitores a partir de 6 anos.",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/pode-chorar--coracao--mas-fique-inteiro-899966/p",
+      "trecho": "Autor: RINGTVED, GLENN Ilustrador: PARDI, CHARLOTTE Tradutor: GALINDO, CAETANO W. Editora: COMPANHIA DAS LETRINHAS",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/pode-chorar--coracao--mas-fique-inteiro-899966/p",
+      "trecho": "EDITORA COMPANHIA DAS LETRINHAS ISBN 9788574068947 PÁGINAS 32",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8574068942",
+      "trecho": "Editora ‏ : ‎ Companhia das Letrinhas Data da publicação ‏ : ‎ 14 fevereiro 2020 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8574068942 ISBN-13 ‏ : ‎ 978-8574068947 Peso do produto ‏ : ‎ 170 g",
+      "acessado_em": "2026-12-25"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que a Morte aparece na casa da avó das quatro crianças, mas não diz o que as crianças fazem nem como o livro termina, e não diz com todas as letras que a avó morre. Não diz quem narra nem se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a Morte é uma personagem que conversa; o livro não fala de velório, enterro nem do que acontece depois.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/pode-chorar--coracao--mas-fique-inteiro-899966/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/719437-pode-chorar-coracao-mas-fique-inteiro/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8574068942"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "zB44zQEACAAJ",
+        "isbn13": "9788574068947",
+        "titulo_bateu": true,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-25",
+  "capa": {
+    "arquivo": "9788574068947.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/A1h7IQu0qbL._SL1200_.jpg",
+    "obtida_em": "2026-12-25",
+    "sha1": "cb46e28b17209008462c9c19cd9af6a7365d6eb6",
+    "largura": 467,
+    "altura": 600
+  },
+  "nota": "A idade (a partir de 6 anos) está na sinopse da editora (\"Livro indicado para leitores a partir de 6 anos\"). A Amazon mostra só a \"Idade sugerida pelo cliente\", que não usamos. A sinopse diz que o livro foi traduzido do dinamarquês; nenhuma fonte que abrimos dá o ano da edição original."
+}

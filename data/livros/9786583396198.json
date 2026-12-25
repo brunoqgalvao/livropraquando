@@ -1,0 +1,116 @@
+{
+  "isbn13": "9786583396198",
+  "titulo": "Fantasman",
+  "autor": "Jó Rivadulla",
+  "tradutor": "Victor Scatolin",
+  "editora": "Caxinguelê",
+  "ano": 2025,
+  "origem": "traducao",
+  "paginas": 36,
+  "situacoes": [
+    "morte-dos-avos"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3 a 10",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "nao_coberto"
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/fantasman-1149786/p",
+      "trecho": "A emocionante jornada de uma menina que perdeu o avô e ganhou um amigo invisível. Fantasman aparece no quarto de Sofi num dia em que ela está muito triste. Ninguém mais pode vê-lo além dela, e, mesmo o avô tendo partido, ela continua contando as novidades para ele em cartas simbólicas.",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/fantasman-1149786/p",
+      "trecho": "Autor: RIVADULLA, JÓ Tradutor: SCATOLIN, VICTOR Editora: CAXINGUELÊ",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/fantasman-1149786/p",
+      "trecho": "EDITORA CAXINGUELÊ ISBN 9786583396198 PÁGINAS 36",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/658339619X",
+      "trecho": "Editora ‏ : ‎ Caxinguelê Data da publicação ‏ : ‎ 1 julho 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 36 páginas ISBN-10 ‏ : ‎ 658339619X ISBN-13 ‏ : ‎ 978-6583396198 Peso do produto ‏ : ‎ 540 g Idade de leitura ‏ : ‎ 3 - 10 anos",
+      "acessado_em": "2026-12-25"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que Sofi \"perdeu o avô\" e que ele \"partiu\", mas não diz se o livro usa a palavra morte, nem como o avô morreu. Não diz quem narra, o que acontece com o Fantasman no fim nem se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a maior parte do livro é a aventura da menina com o amigo invisível; não fala de velório nem de como a família recebe a notícia.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/fantasman-1149786/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/937334-fantasman/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/658339619X"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/658339619X",
+        "isbn13": "9786583396198",
+        "titulo_bateu": true,
+        "trecho": "Fantasman | Amazon.com.br",
+        "em": "2026-12-25"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-25",
+  "capa": {
+    "arquivo": "9786583396198.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71sHAyFxC6L._SL1200_.jpg",
+    "obtida_em": "2026-12-25",
+    "sha1": "16c039fcaa39e5e5d862e7593d9c392a1e84ff88",
+    "largura": 600,
+    "altura": 574
+  },
+  "nota": "O autor é argentino e o livro é traduzido (Victor Scatolin), mas nenhuma fonte que abrimos diz a língua nem o ano da edição original. A sinopse diz que a impressão deixa achar o Fantasman \"por meio do toque ou do movimento do livro\". A idade (3 a 10 anos) é o campo \"Idade de leitura\" da ficha da Amazon. É do mesmo autor de \"Marte\", que está na página do primeiro dia de aula."
+}

@@ -1,0 +1,113 @@
+{
+  "isbn13": "9786585310987",
+  "titulo": "A última história do vovô",
+  "autor": "Araceli Alcântara",
+  "ilustrador": "Felipe Gianni",
+  "editora": "Texugo",
+  "ano": 2025,
+  "origem": "nacional",
+  "paginas": 24,
+  "situacoes": [
+    "morte-dos-avos"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "5 a 9",
+      "base": 0
+    },
+    "nomeia_evento": {
+      "valor": "nao_coberto"
+    },
+    "enquadramento": {
+      "valor": "religioso",
+      "base": 0
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-ultima-historia-do-vovo-1154475/p",
+      "trecho": "Até que, em um dia comum, Isabel recebe a notícia que mudaria tudo: o vovô partiu. Cheia de saudade e dúvidas, a menina encontra consolo numa resposta simples e terna de sua mãe — e finalmente compreende que a última história do vovô não terminou, apenas começou em outro lugar. […] Uma história comovente e cheia de ternura sobre perda, memória e esperança na vida eterna, escrita por Araceli Alcântara e ilustrada por Felipe Gianni. […] Para crianças de 5 a 9 anos.",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-ultima-historia-do-vovo-1154475/p",
+      "trecho": "Autor: ALCÂNTARA, ARACELI Editora: TEXUGO EDITORA - CEDET",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-ultima-historia-do-vovo-1154475/p",
+      "trecho": "EDITORA TEXUGO EDITORA - CEDET ISBN 9786585310987 PÁGINAS 24",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6585310985",
+      "trecho": "Editora ‏ : ‎ Texugo Data da publicação ‏ : ‎ 15 agosto 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 24 páginas ISBN-10 ‏ : ‎ 6585310985 ISBN-13 ‏ : ‎ 978-6585310987 Peso do produto ‏ : ‎ 120 g",
+      "acessado_em": "2026-12-25"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que Isabel recebe a notícia de que \"o vovô partiu\" e encontra consolo numa resposta da mãe, mas não diz qual é a resposta nem se o livro usa a palavra morte. Não diz quem narra nem se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é um livro de fé: fala em \"esperança na vida eterna\". Para família que não quer essa leitura, os outros livros da página não trazem religião na sinopse.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/a-ultima-historia-do-vovo-1154475/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6585310985"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/a-ultima-historia-do-vovo-1154475/p",
+        "isbn13": "9786585310987",
+        "titulo_bateu": true,
+        "trecho": "A ÚLTIMA HISTÓRIA DO VOVÔ - ALCÂNTARA, ARACELI | Livraria Martins Fontes",
+        "em": "2026-12-25"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-25",
+  "capa": {
+    "arquivo": "9786585310987.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71gbMffnhPL._SL1200_.jpg",
+    "obtida_em": "2026-12-25",
+    "sha1": "7467c6c9c2d071244e1e426b8bf271165683702a",
+    "largura": 398,
+    "altura": 600
+  },
+  "nota": "A idade (5 a 9 anos), o enquadramento religioso (\"esperança na vida eterna\") e o nome do ilustrador estão na sinopse da editora."
+}

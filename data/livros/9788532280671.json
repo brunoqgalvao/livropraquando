@@ -1,0 +1,107 @@
+{
+  "isbn13": "9788532280671",
+  "titulo": "Esperando vovó",
+  "autor": "Séverine Vidal",
+  "ilustrador": "Cécile Vangout",
+  "tradutor": "Maria Viana",
+  "editora": "FTD",
+  "ano": 2012,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "morte-dos-avos"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/esperando-vovo-795876/p",
+      "trecho": "Uma garotinha muito ligada à avó não se cansa de esperar por ela, ainda que seus pais lhe digam que a avozinha morreu. Mas a menina insiste na espera... Até perceber que um novo tempo chegou: um tempo da vida sem a presença da avó.",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/esperando-vovo-795876/p",
+      "trecho": "Autor: VIDAL, SEVERINE Ilustrador: VANGOUT, CÉCILE Tradutor: VIANA, MARIA Editora: FTD*",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/esperando-vovo-795876/p",
+      "trecho": "EDITORA FTD* ISBN 9788532280671 PÁGINAS 32",
+      "acessado_em": "2026-12-25"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8532280676",
+      "trecho": "Editora ‏ : ‎ FTD Educação Data da publicação ‏ : ‎ 1 janeiro 2012 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8532280676 ISBN-13 ‏ : ‎ 978-8532280671 Peso do produto ‏ : ‎ 140 g Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-25"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que os pais contam à menina que a avó morreu e que ela continua esperando, até perceber \"um novo tempo\", mas não diz quanto tempo passa, quem narra nem se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o livro não conta como a avó morreu nem fala de velório.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/esperando-vovo-795876/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8532280676"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "nqfFzwEACAAJ",
+        "isbn13": "9788532280671",
+        "titulo_bateu": true,
+        "em": "2026-12-25"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-25"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-25",
+  "capa": {
+    "arquivo": "9788532280671.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/51fC0q3rDnL._SL1200_.jpg",
+    "obtida_em": "2026-12-25",
+    "sha1": "2fa3935f538da62619becac1dc339731c80a71c3",
+    "largura": 404,
+    "altura": 600
+  },
+  "nota": "A autora é francesa; nenhuma fonte que abrimos dá o título nem o ano da edição original. A Martins Fontes põe o livro na \"Série Arco-Íris\" da FTD. A idade (6 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon. No dia em que entrou, a Martins Fontes tinha 1 exemplar."
+}
