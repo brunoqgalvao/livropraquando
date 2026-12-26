@@ -31,3 +31,7 @@ Pedido do Bruno: "procura as boas práticas de SEO/AEO, vamos criando hipóteses
 - [ ] Página "Como verificamos"
 - [ ] `lastmod` igual à data real de verificação
 - [ ] aeo.mjs toda segunda, histórico guardado (já combinado)
+
+## Ideias de 25/12 (post da Runable sobre SEO, enviado pelo Bruno)
+- [ ] Loop da posição 11: no GSC, pegar consultas em que uma página nossa está entre as posições 8 e 20. Ler as páginas que aparecem acima e acrescentar à nossa a pergunta que elas respondem e nós não. Uma edição por página, registrada no relatório.
+- [ ] Ficha factual do site, a página "Como verificamos" ampliada: o que é, para quem é, como os livros são escolhidos e o que não fazemos. Num teste da Seer, uma ficha assim foi citada pelas IAs em 3 de 4 clientes, e o llms.txt em nenhum.
