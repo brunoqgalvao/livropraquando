@@ -1,0 +1,117 @@
+{
+  "isbn13": "9788581841465",
+  "titulo": "Tchau, tchau, chupeta",
+  "autor": "Maria van Lieshout",
+  "tradutor": "Flávia Baggio",
+  "editora": "Gaudí Editorial",
+  "ano": 2019,
+  "origem": "traducao",
+  "paginas": 24,
+  "situacoes": [
+    "largar-a-chupeta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 0
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tchau--tchau--chupeta-862242/p",
+      "trecho": "Uma menina decide que está pronta para abandonar sua chupeta, afinal os grandinhos não precisam de chupeta. Ela sabe que usa sua chupeta para se acalmar em diversas situações, mas está preparada para lidar com suas emoções: Quando estou cansada eu agarro o meu bichinho. Quando estou triste me aconchego com um amigo.",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/tchau--tchau--chupeta-862242/p",
+      "trecho": "E ela tem uma grande ideia para a chupeta: dar a alguém que precisa mesmo do objeto.",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tchau--tchau--chupeta-862242/p",
+      "trecho": "Autor: LIESHOUT, MARIA VAN Tradutor: BAGGIO, FLAVIA Editora: GAUDI EDITORIAL",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8581841465",
+      "trecho": "Editora ‏ : ‎ Gaudí Editorial Data da publicação ‏ : ‎ 10 fevereiro 2019 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 24 páginas",
+      "acessado_em": "2026-12-26"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que a menina decide largar a chupeta e que tem a ideia de dá-la a alguém, mas não diz a quem nem como termina. Não diz o nome nem a idade da menina, e não fala de páginas para o adulto. Nem a editora nem a ficha da Amazon indicam idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a decisão é da própria menina; o livro não mostra os pais tirando a chupeta nem fala de dentes.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/tchau--tchau--chupeta-862242/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/501563-tchau-tchau-chupeta/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8581841465"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/tchau--tchau--chupeta-862242/p",
+        "isbn13": "9788581841465",
+        "titulo_bateu": true,
+        "trecho": "TCHAU, TCHAU, CHUPETA - LIESHOUT, MARIA VAN | Livraria Martins Fontes",
+        "em": "2026-12-26"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-26",
+  "capa": {
+    "arquivo": "9788581841465.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/810xWeM1ZFL._SL1200_.jpg",
+    "obtida_em": "2026-12-26",
+    "sha1": "f350d6f530f406b3bea7a938c9b9c8cefcc04aee",
+    "largura": 594,
+    "altura": 600
+  },
+  "nota": "A sinopse fala em primeira pessoa pela menina (\"Quando estou cansada eu agarro o meu bichinho\"). É tradução (Flávia Baggio), mas nenhuma fonte dá o título nem o ano do original. A autora é holandesa e mora nos Estados Unidos, pela biografia na Martins Fontes; o livro é da coleção \"Eu já sou grande\"."
+}

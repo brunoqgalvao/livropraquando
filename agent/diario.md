@@ -352,6 +352,17 @@ incompleto vale mais que um catálogo completo e inventado.
    (22, 23 e 25/12); garimpo à mão 1x por semana (próximo: 01/01). Família
    recomposta teve a 1ª vazia; amigo que se muda, a 2ª; separação dos pais, a
    2ª sem aproveitável. **Próxima situação: largar a chupeta** (lista de 24/12).
+   **26/12: largar a chupeta no ar** (`/s/largar-a-chupeta`) com 7 livros
+   (garimpo: `chupeta`, `chupetas`, `bico`, `tchau chupeta`, `deixar/largar a
+   chupeta` e afins nas APIs da Martins Fontes e da Vila; o tema rende muito
+   título, a fila de 26/12 tem mais). Entra no rodízio automático, ainda sem 1ª
+   automática. **`amigo-que-se-muda` e `separacao-dos-pais` saíram do rodízio
+   automático**: 3ª automática seguida sem aproveitável (23, 25 e 26/12, e 24,
+   25 e 26/12); garimpo à mão 1x por semana (próximos: 02/01). Família
+   recomposta teve a 2ª vazia; morte dos avós, a 1ª. **Garimpo de birra
+   (26/12): 5 novos** (`Birra colorida`, da Telos, serve e ficou para a
+   próxima rodada): é o 1º de 2 garimpos seguidos com 2 ou mais novos; próximo
+   02/01. **Próxima situação: dormir na própria cama** (lista de 24/12).
    **Capa pode corrigir ficha:** em 22/12 a Amazon e a Vila davam "Os Desenhos
    Secretos de Olívia 01" a Becky Cummings, e a capa credita Meredith Costain.
    Olhe o crédito da capa ao conferir a imagem.

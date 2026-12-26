@@ -1,0 +1,35 @@
+{
+  "slug": "largar-a-chupeta",
+  "titulo": "Livro pra quando chega a hora de largar a chupeta",
+  "pergunta": "Qual livro ler com a criança que vai largar a chupeta?",
+  "descricao": "{N_livros} livros com edição brasileira em que a sinopse fala de deixar a chupeta. Os caminhos que as sinopses contam são diferentes: em \"Tchau, tchau, chupeta\" a menina decide sozinha e quer dar a chupeta a alguém; em \"Minha chupeta virou estrela\" Pedro precisa largá-la por causa de um dente; em \"O balde das chupetas\" a família inteira dá palpite até a tia ter uma ideia. \"Careta pra chupeta!\" e \"Tchau, chupeta!\" trazem dicas para o adulto, e a sinopse diz isso. A tabela traz o que a fonte sustenta: idade indicada, tamanho, preço e se está à venda. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9786555395433",
+      "base": 0,
+      "faixa": "de 0 a 3 anos (pela ficha da Amazon)"
+    },
+    {
+      "isbn13": "9788557590090",
+      "base": 0,
+      "faixa": "de 6 a 8 anos (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-26",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "largar a chupeta",
+    "tirar a chupeta",
+    "tchau chupeta",
+    "livro chupeta",
+    "deixar a chupeta"
+  ]
+}

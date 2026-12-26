@@ -1,0 +1,113 @@
+{
+  "isbn13": "9786586742015",
+  "titulo": "Careta pra chupeta!",
+  "autor": "Maíra Lot Micales",
+  "ilustrador": "Samanta Flôor",
+  "editora": "Caminho Suave",
+  "ano": 2020,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "largar-a-chupeta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "sim",
+      "base": 1
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/careta-pra-chupeta----o-livro-infantil-para-largar-a-chupeta-920793/p",
+      "trecho": "É só o menino estar com a chupeta na boca que todo mundo faz careta pra ele. Cansado de tanta cara feia, ele tem uma ideia: guardar em uma caixinha todas as chupetas que encontrar. Será que agora vão acabar as caretas?",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/careta-pra-chupeta----o-livro-infantil-para-largar-a-chupeta-920793/p",
+      "trecho": "Além de uma história muito divertida, o livro contém um guia detalhado, escrito pelo odontopediatra Daniel Korytnicki, com valiosas dicas sobre como ajudar a criança a interromper o hábito da chupeta, inclusive um passo a passo, tanto para crianças pequenas quanto para as maiorzinhas.",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/careta-pra-chupeta----o-livro-infantil-para-largar-a-chupeta-920793/p",
+      "trecho": "Autor: LOT MICALES, MAÍRA Ilustrador: FLÔOR, SAMANTA Editora: CAMINHO SUAVE*",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6586742013",
+      "trecho": "Editora ‏ : ‎ Caminho Suave Data da publicação ‏ : ‎ 10 outubro 2020 Edição ‏ : ‎ Com guia do adeus à chupeta do odontopediatra dr. Daniel Korytnicki Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas",
+      "acessado_em": "2026-12-26"
+    }
+  ],
+  "nao_coberto": "A sinopse para numa pergunta: não diz se o menino larga a chupeta nem o que acontece com a caixinha. Não diz o nome nem a idade do menino, nem quem narra. A editora não indica idade; a ficha da Amazon só traz a enquete de clientes, que não usamos. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, quem incomoda o menino são as caretas dos outros; o livro não conta a chupeta da hora de dormir nem fala de dentes na história (os dentes aparecem no guia, escrito por um odontopediatra).",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/careta-pra-chupeta----o-livro-infantil-para-largar-a-chupeta-920793/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6586742013"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/careta-pra-chupeta----o-livro-infantil-para-largar-a-chupeta-920793/p",
+        "isbn13": "9786586742015",
+        "titulo_bateu": true,
+        "trecho": "CARETA PRA CHUPETA! - O LIVRO INFANTIL PARA LARGAR A CHUPETA - LOT MICALES, MAÍRA | Livraria Martins Fontes",
+        "em": "2026-12-26"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-26",
+  "capa": {
+    "arquivo": "9786586742015.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91NdFaCEeML._SL1500_.jpg",
+    "obtida_em": "2026-12-26",
+    "sha1": "3427c4925c49d2f16695ba2a3ee2ad1f3bd780d2",
+    "largura": 600,
+    "altura": 599
+  },
+  "nota": "Tem duas partes, diz a editora: a história e um guia para pais e cuidadores, escrito pelo odontopediatra Daniel Korytnicki. A promessa de que o livro \"vai ajudá-lo a ver que pode ser fácil\" é da sinopse da editora, não nossa. É o segundo livro da autora na coleção Crescidinhos."
+}

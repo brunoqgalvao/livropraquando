@@ -1,0 +1,102 @@
+{
+  "isbn13": "9788574125480",
+  "titulo": "O balde das chupetas",
+  "autor": "Bia Hetzel",
+  "ilustrador": "Mariana Massarani",
+  "editora": "Brinque-Book",
+  "ano": 2016,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "largar-a-chupeta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-balde-das-chupetas-803087/p",
+      "trecho": "Desde sempre Joca dorme todas as noites com sua querida chupeta, a pepeta. Mas agora ele já está grande, e chegou a hora de deixá-la. Seus pais, a irmã e vários familiares têm uma ideia sobre o que Joca deveria fazer com a chupeta, mas nenhuma deixa o menino satisfeito, até que sua tia aparece com uma sugestão criativa e inusitada… qual será?",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-balde-das-chupetas-803087/p",
+      "trecho": "Autor: HETZEL, BIA Ilustrador: MASSARANI, MARIANA Editora: BRINQUE BOOK",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8574125482",
+      "trecho": "Editora ‏ : ‎ Brinque-Book Data da publicação ‏ : ‎ 13 setembro 2016 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas",
+      "acessado_em": "2026-12-26"
+    }
+  ],
+  "nao_coberto": "A sinopse para numa pergunta: não diz qual é a sugestão da tia nem o que Joca faz com a chupeta no fim. Não diz quem narra nem a idade de Joca, e não fala de páginas para o adulto. A editora não indica idade; a ficha da Amazon só traz a enquete de clientes, que não usamos. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é a chupeta da hora de dormir; o livro não fala de dentes, de fala nem de mamadeira.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-balde-das-chupetas-803087/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/456980-o-balde-das-chupetas/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8574125482"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "VdqmswEACAAJ",
+        "isbn13": "9788574125480",
+        "titulo_bateu": true,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-26",
+  "capa": {
+    "arquivo": "9788574125480.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81dI8dwIb1L._SL1200_.jpg",
+    "obtida_em": "2026-12-26",
+    "sha1": "76e9921f9f36fbdde79e28671c68f9770982e22e",
+    "largura": 599,
+    "altura": 600
+  },
+  "nota": "A Amazon dá a data de 13 de setembro de 2016; a Livraria da Vila também diz 2016. As fichas não creditam tradutor, e as duas autoras são brasileiras pelas fichas das lojas."
+}

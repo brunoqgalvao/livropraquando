@@ -1,0 +1,113 @@
+{
+  "isbn13": "9788557590090",
+  "titulo": "Minha chupeta virou estrela",
+  "autor": "Januária Cristina Alves",
+  "ilustrador": "Tati Móes",
+  "editora": "Caramelo",
+  "ano": 2021,
+  "origem": "nacional",
+  "paginas": 24,
+  "situacoes": [
+    "largar-a-chupeta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/minha-chupeta-virou-estrela-932956/p",
+      "trecho": "Pedro vivia com sua chupeta verde, mas, após um pequeno acidente, precisou abrir mão dela para não perder seu dente. Este livro narra a jornada de um menino pequeno ao enfrentar uma escolha difícil e desafiadora. Com o apoio da família e um toque de fantasia e imaginação, Pedro descobre como lidar com essa mudança em sua vida.",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/minha-chupeta-virou-estrela-932956/p",
+      "trecho": "Autor: ALVES, JANUÁRIA CRISTINA Ilustrador: MOES, TATI Editora: CARAMELO",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/minha-chupeta-virou-estrela-932956/p",
+      "trecho": "EDITORA CARAMELO ISBN 9788557590090 PÁGINAS 24",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8557590091",
+      "trecho": "Editora ‏ : ‎ Caramelo Data da publicação ‏ : ‎ 12 janeiro 2021 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 24 páginas ISBN-10 ‏ : ‎ 8557590091 ISBN-13 ‏ : ‎ 978-8557590090 Peso do produto ‏ : ‎ 60 g Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-26"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz que acidente foi, como a chupeta \"virou estrela\" nem quem narra (o título está em primeira pessoa). Não diz a idade de Pedro, só que é \"um menino pequeno\", e não fala de páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, Pedro larga a chupeta por causa de um dente, depois de um acidente; não é a criança que decide sozinha nem a chupeta da hora de dormir.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/minha-chupeta-virou-estrela-932956/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8557590091"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/minha-chupeta-virou-estrela-932956/p",
+        "isbn13": "9788557590090",
+        "titulo_bateu": true,
+        "trecho": "MINHA CHUPETA VIROU ESTRELA - ALVES, JANUÁRIA CRISTINA | Livraria Martins Fontes",
+        "em": "2026-12-26"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-26",
+  "capa": {
+    "arquivo": "9788557590090.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71xfI25w-IL._SL1200_.jpg",
+    "obtida_em": "2026-12-26",
+    "sha1": "83cd0a3246fb100717b4fedba159902a476fca3f",
+    "largura": 417,
+    "altura": 600
+  },
+  "nota": "A idade (6 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; a sinopse fala de \"um menino pequeno\" e não dá a idade dele. A autora é brasileira, pela biografia na Martins Fontes. A ilustradora aparece como \"MOES, TATI\" na ficha."
+}

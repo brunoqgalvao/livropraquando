@@ -1,0 +1,113 @@
+{
+  "isbn13": "9788537631751",
+  "titulo": "Eu estou crescendo! Tchau, tchau chupeta",
+  "autor": "Suelen Katerine A. Santos",
+  "ilustrador": "Darlion Amorim",
+  "editora": "Todolivro",
+  "ano": 2018,
+  "origem": "nacional",
+  "paginas": 18,
+  "situacoes": [
+    "largar-a-chupeta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/eu-estou-crescendo--tchau--tchau-chupeta-848755/p",
+      "trecho": "Na história Tchau, Tchau Chupeta, a personagem Mila consegue compreender que já está grande e não precisa mais utilizar a chupeta. Com a participação constante da mãe, Mila observa, naturalmente, que bebês precisam de chupeta e não ela.",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/eu-estou-crescendo--tchau--tchau-chupeta-848755/p",
+      "trecho": "Autor: SANTOS, SUELEN KATERINE A. Ilustrador: AMORIM, DARLION Editora: TODOLIVRO *",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/eu-estou-crescendo--tchau--tchau-chupeta-848755/p",
+      "trecho": "EDITORA TODOLIVRO * ISBN 9788537631751 PÁGINAS 18",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8537631752",
+      "trecho": "Editora ‏ : ‎ Todolivro Data da publicação ‏ : ‎ 1 agosto 2018 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 18 páginas",
+      "acessado_em": "2026-12-26"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que Mila percebe que não precisa mais da chupeta, com a mãe junto, mas não diz a idade dela, quem narra nem o que acontece com a chupeta. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o argumento é que \"bebês precisam de chupeta e não ela\"; o livro não fala de dentes nem de trocar a chupeta por outra coisa.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/eu-estou-crescendo--tchau--tchau-chupeta-848755/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8537631752"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "6dwzugEACAAJ",
+        "isbn13": "9788537631751",
+        "titulo_bateu": true,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-26",
+  "capa": {
+    "arquivo": "9788537631751.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71-6dZx7NhL._SL1000_.jpg",
+    "obtida_em": "2026-12-26",
+    "sha1": "92094ed2216875c54691b1542c740a346be750b8",
+    "largura": 600,
+    "altura": 600
+  },
+  "idade_recusada": [
+    {
+      "valor": "12+",
+      "fonte": "amazon.com.br",
+      "motivo": "a ficha da Amazon diz \"12 anos e acima\" num cartonado de 18 páginas sobre largar a chupeta, em que a personagem percebe que \"já está grande\"; a faixa não combina com o formato (regra de 22/11)",
+      "em": "2026-12-26"
+    }
+  ],
+  "nota": "A ficha da Amazon diz \"Idade de leitura: 12 anos e acima\" para um cartonado de 18 páginas sobre largar a chupeta; recusamos essa faixa. A Amazon e o Google Books dão 2018; a ficha da Martins Fontes já dizia \"1ª EDIÇÃO - 2020\" na linha que não aparece mais na página."
+}

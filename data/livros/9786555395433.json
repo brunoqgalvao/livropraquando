@@ -1,0 +1,118 @@
+{
+  "isbn13": "9786555395433",
+  "titulo": "Tchauzinho, chupeta!",
+  "autor": "Altea Villa",
+  "ilustrador": "Jessica Antonini",
+  "tradutor": "Jana Bianchi",
+  "editora": "Melhoramentos",
+  "ano": 2024,
+  "origem": "traducao",
+  "paginas": 12,
+  "situacoes": [
+    "largar-a-chupeta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "0 a 3",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tchauzinho--chupeta--1090597/p",
+      "trecho": "É hora de dar tchau para a chupeta, mas Nico está preocupado: o que ele vai fazer sem ela? Então, com a ajuda dos filhotes da floresta, ele descobre uma forma de lidar com essa separação. Crescendo com Nico - Tchauzinho, Chupeta! é um livro divertido com abas para puxar que tornam a leitura mais dinâmica e lúdica!",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tchauzinho--chupeta--1090597/p",
+      "trecho": "Autor: VILLA, ALTEA Ilustrador: ANTONINI, JESSICA Tradutor: BIANCHI, JANA Editora: MELHORAMENTOS",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tchauzinho--chupeta--1090597/p",
+      "trecho": "EDITORA MELHORAMENTOS ISBN 9786555395433 PÁGINAS 12",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555395435",
+      "trecho": "Editora ‏ : ‎ Melhoramentos Data da publicação ‏ : ‎ 20 abril 2024 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 12 páginas ISBN-10 ‏ : ‎ 6555395435 ISBN-13 ‏ : ‎ 978-6555395433 Peso do produto ‏ : ‎ 260 g Idade de leitura ‏ : ‎ 0 - 3 anos",
+      "acessado_em": "2026-12-26"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz que bicho é Nico, qual é a \"forma de lidar com essa separação\" que ele descobre nem o que acontece com a chupeta. Não diz quem narra nem fala de páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é um livro curto, de abas, com a decisão já tomada (\"é hora de dar tchau\"); não fala de dentes nem de por que largar.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/tchauzinho--chupeta--1090597/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/885946-tchauzinho-chupeta-crescendo-com-nico/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6555395435"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/tchauzinho--chupeta--1090597/p",
+        "isbn13": "9786555395433",
+        "titulo_bateu": true,
+        "trecho": "TCHAUZINHO, CHUPETA! - VILLA, ALTEA | Livraria Martins Fontes",
+        "em": "2026-12-26"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-26",
+  "capa": {
+    "arquivo": "9786555395433.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/710wf0S73jL._SL1500_.jpg",
+    "obtida_em": "2026-12-26",
+    "sha1": "6cc6c5db973dfb90fee7e300c61f44a8fb6b0dc9",
+    "largura": 600,
+    "altura": 596
+  },
+  "nota": "A idade (0 a 3 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. É da série \"Crescendo com Nico\" e é tradução (Jana Bianchi), mas nenhuma fonte dá o título nem o ano do original. Tem abas para puxar, diz a sinopse."
+}

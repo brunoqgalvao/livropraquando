@@ -1,0 +1,113 @@
+{
+  "isbn13": "9786555008357",
+  "titulo": "Tchau, chupeta!",
+  "autor": "Ciranda Cultural",
+  "ilustrador": "Angelika Scudamore",
+  "editora": "Ciranda Cultural",
+  "ano": 2022,
+  "paginas": 10,
+  "situacoes": [
+    "largar-a-chupeta"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "0 a 3",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "sim",
+      "base": 0
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tchau--chupeta--975275/p",
+      "trecho": "Este livro traz, de forma lúdica e visual, uma história para os pequenos, além de dicas para os adultos auxiliarem a criança a passar por essa etapa com leveza e diversão.",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tchau--chupeta--975275/p",
+      "trecho": "Autor: CIRANDA CULTURAL Ilustrador: SCUDAMORE, ANGELIKA Editora: CIRANDA CULTURAL",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tchau--chupeta--975275/p",
+      "trecho": "EDITORA CIRANDA CULTURAL ISBN 9786555008357 PÁGINAS 10",
+      "acessado_em": "2026-12-26"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555008350",
+      "trecho": "Editora ‏ : ‎ Ciranda Cultural Data da publicação ‏ : ‎ 15 março 2022 Edição ‏ : ‎ O momento de dar tchau à chupeta Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 10 páginas ISBN-10 ‏ : ‎ 6555008350 ISBN-13 ‏ : ‎ 978-6555008357 Peso do produto ‏ : ‎ 110 g Idade de leitura ‏ : ‎ 0 - 3 anos",
+      "acessado_em": "2026-12-26"
+    }
+  ],
+  "nao_coberto": "A sinopse não conta a história: não diz quem é a criança, quem narra nem como ela larga a chupeta. Só diz que há uma história e dicas para os adultos. O autor é a própria editora; nenhuma fonte diz se é tradução. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, não dá para saber o que a história aborda além do título.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/tchau--chupeta--975275/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6555008350"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-26"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/tchau--chupeta--975275/p",
+        "isbn13": "9786555008357",
+        "titulo_bateu": true,
+        "trecho": "TCHAU, CHUPETA! - CIRANDA CULTURAL | Livraria Martins Fontes",
+        "em": "2026-12-26"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-26",
+  "capa": {
+    "arquivo": "9786555008357.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61yjpQJ0b6L._SL1200_.jpg",
+    "obtida_em": "2026-12-26",
+    "sha1": "901c7d2aa7f51766f93a3a088a685e4d973076b7",
+    "largura": 537,
+    "altura": 600
+  },
+  "nota": "A idade (0 a 3 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. Há uma edição anterior com o mesmo título (Ciranda Cultural, 2020, 16 páginas, ISBN 9786555002508); esta é a de 2022, de 10 páginas. A Livraria da Vila está sem estoque desta edição."
+}
