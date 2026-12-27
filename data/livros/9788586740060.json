@@ -1,0 +1,104 @@
+{
+  "isbn13": "9788586740060",
+  "titulo": "Vovô foi viajar",
+  "autor": "Maurício Veneza",
+  "editora": "Compor",
+  "origem": "nacional",
+  "paginas": 24,
+  "situacoes": [
+    "morte-dos-avos"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "metafora",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vovo-foi-viajar-542451/p",
+      "trecho": "O avô, que não aparece mais, intriga a netinha. A mãe, o pai, ninguém tem respostas para as perguntas diretas da menina. Essa história trata de um assunto delicado – a perda de uma pessoa querida –, de forma sensível e inteligente.",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vovo-foi-viajar-542451/p",
+      "trecho": "EDITORA COMPOR ISBN 9788586740060 PÁGINAS 24",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8586740063",
+      "trecho": "Editora ‏ : ‎ Compor Data da publicação ‏ : ‎ 1 janeiro 1997 Edição ‏ : ‎ 2ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 24 páginas ISBN-10 ‏ : ‎ 8586740063 ISBN-13 ‏ : ‎ 978-8586740060",
+      "acessado_em": "2026-12-27"
+    }
+  ],
+  "nao_coberto": "A sinopse não usa a palavra morte: fala do avô \"que não aparece mais\" e de \"a perda de uma pessoa querida\". Não diz o que a menina descobre, quem narra, nem como termina. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o livro gira em torno das perguntas da neta e do silêncio dos adultos; não fala de velório, doença nem religião.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/vovo-foi-viajar-542451/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8586740063"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "zESBPgAACAAJ",
+        "isbn13": "9788586740060",
+        "titulo_bateu": true,
+        "em": "2026-12-27"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-27"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-27",
+  "capa": {
+    "arquivo": "9788586740060.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/819t791nEJL._SL1200_.jpg",
+    "obtida_em": "2026-12-27",
+    "sha1": "5ddee31ca363088ffa36089f3ab5ad782852cd78",
+    "largura": 493,
+    "altura": 600
+  },
+  "idade_recusada": [
+    {
+      "valor": "8 a 11",
+      "fonte": "amazon.com.br",
+      "motivo": "a ficha da Amazon diz \"8 - 11 anos\" para uma brochura de 24 páginas sobre uma neta pequena; a Compor não indica faixa nas fontes que abrimos. Recusada pela regra de 22/11: Amazon em conflito com o formato fica n/i",
+      "em": "2026-12-27"
+    }
+  ],
+  "nota": "O título é a explicação que a menina recebe (\"foi viajar\"), e a sinopse fala em \"perda de uma pessoa querida\" sem dizer a palavra morte. O ano fica em branco porque as fontes discordam: a Amazon diz 2ª edição, 1º de janeiro de 1997; o registro do Google Books que prova o ISBN diz 1999 e 22 páginas. As páginas (24) são as da Martins Fontes e da Amazon, que concordam. A ficha da Amazon diz 8 a 11 anos, o que não combina com o formato, e a página não usa essa faixa."
+}

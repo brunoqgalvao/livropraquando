@@ -1,0 +1,109 @@
+{
+  "isbn13": "9788564816695",
+  "titulo": "Dentro do escuro mora um segredo",
+  "autor": "Alessandra Roscoe",
+  "ilustrador": "Albert Arrayás",
+  "editora": "Gaivota",
+  "ano": 2015,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "medo-do-escuro"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/dentro-do-escuro-mora-um-segredo-765145/p",
+      "trecho": "O menino Leo não gostava do escuro, pois não conseguia enxergar nele o futuro. O avô Teo, por outro lado, preferia viver no escuro, para não precisar pensar em seu próprio futuro. Um dia Teo ensina Leo a espantar o medo do escuro brincando com as sombras do quarto.",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/dentro-do-escuro-mora-um-segredo-765145/p",
+      "trecho": "EDITORA GAIVOTA ISBN 9788564816695 PÁGINAS 32",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8564816695",
+      "trecho": "Editora ‏ : ‎ Gaivota Data da publicação ‏ : ‎ 1 agosto 2015 Edição ‏ : ‎ 3ª reimpressão 2023 Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8564816695 ISBN-13 ‏ : ‎ 978-8564816695",
+      "acessado_em": "2026-12-27"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz quem narra, que brincadeira de sombras é essa, nem por que o avô \"preferia viver no escuro\". Nenhuma fonte que abrimos indica idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o medo é tratado numa brincadeira entre neto e avô no quarto; não fala de monstros nem de pesadelos.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/dentro-do-escuro-mora-um-segredo-765145/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8564816695"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/423284-dentro-do-escuro-mora-um-segredo/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-27"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-27"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/dentro-do-escuro-mora-um-segredo-765145/p",
+        "isbn13": "9788564816695",
+        "titulo_bateu": true,
+        "trecho": "DENTRO DO ESCURO MORA UM SEGREDO - ROSCOE, ALESSANDRA | Livraria Martins Fontes",
+        "em": "2026-12-27"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-27",
+  "capa": {
+    "arquivo": "9788564816695.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91N4vvPplPL._SL1200_.jpg",
+    "obtida_em": "2026-12-27",
+    "sha1": "ee8e10d94d90fbf0b2700c166fcd45278c96c193",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "A Amazon diz 1ª publicação em agosto de 2015 e \"3ª reimpressão 2023\"; o ano aqui é o da publicação. Nenhuma fonte que abrimos indica idade. Em 27/12 a Martins Fontes tinha em pronta entrega e a Amazon, 3 em estoque; a Livraria da Vila estava sem estoque."
+}

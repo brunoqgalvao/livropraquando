@@ -1,0 +1,109 @@
+{
+  "isbn13": "9788578887155",
+  "titulo": "O escuro que mora dentro do escuro",
+  "autor": "Anna Claudia Ramos",
+  "ilustrador": "Vanessa Prezoto",
+  "editora": "Panda Books",
+  "ano": 2019,
+  "origem": "nacional",
+  "paginas": 96,
+  "situacoes": [
+    "medo-do-escuro"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-escuro-que-mora-dentro-do-escuro-859078/p",
+      "trecho": "Paulo e Pedro se tornam amigos por terem algo em comum: medo daquilo que não podem ver com os olhos, medo do escuro que mora dentro do escuro. Mas a história de Pedro guarda um segredo, e a história de Paulo guarda um sentimento.",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-escuro-que-mora-dentro-do-escuro-859078/p",
+      "trecho": "EDITORA PANDA BOOKS ISBN 9788578887155 PÁGINAS 96",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8578887158",
+      "trecho": "Editora ‏ : ‎ Panda Books Data da publicação ‏ : ‎ 18 janeiro 2019 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 96 páginas ISBN-10 ‏ : ‎ 8578887158 ISBN-13 ‏ : ‎ 978-8578887155",
+      "acessado_em": "2026-12-27"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz qual é o segredo de Pedro nem o sentimento de Paulo, quem narra, nem como termina. Nenhuma fonte que abrimos indica idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse e pelo tamanho (96 páginas, brochura), é leitura de criança que já lê sozinha, mais sobre amizade entre dois meninos com o mesmo medo do que sobre a hora de dormir.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-escuro-que-mora-dentro-do-escuro-859078/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8578887158"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/508550-o-escuro-que-mora-dentro-do-escuro/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-27"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-27"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/o-escuro-que-mora-dentro-do-escuro-859078/p",
+        "isbn13": "9788578887155",
+        "titulo_bateu": true,
+        "trecho": "O ESCURO QUE MORA DENTRO DO ESCURO - RAMOS, ANNA CLAUDIA | Livraria Martins Fontes",
+        "em": "2026-12-27"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-27",
+  "capa": {
+    "arquivo": "9788578887155.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91gvFkWfs+L._SL1200_.jpg",
+    "obtida_em": "2026-12-27",
+    "sha1": "1892b334187a9d083d807da519ce6c41a96aafec",
+    "largura": 418,
+    "altura": 600
+  },
+  "nota": "Livro de 96 páginas, em brochura, de Anna Claudia Ramos com ilustrações de Vanessa Prezoto; nenhuma fonte que abrimos indica idade. Em 27/12 a Martins Fontes tinha em pronta entrega e a Amazon, em estoque; a Livraria da Vila estava sem estoque."
+}

@@ -1,0 +1,112 @@
+{
+  "isbn13": "9786586106695",
+  "titulo": "Birra colorida",
+  "autor": "Emmanuel Trèdez",
+  "ilustrador": "Amandine Piu",
+  "tradutor": "Sandra Pina",
+  "editora": "Telos",
+  "ano": 2022,
+  "origem": "traducao",
+  "paginas": 36,
+  "situacoes": [
+    "birra"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "2 a 10",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 0
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/birra-colorida-999900/p",
+      "trecho": "Cada vez que a explosão começa, fico vermelha feito uma lagosta. Meus pais não sabem mais o que fazer: quando, nos meus olhos, veem a birra crescer...",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/birra-colorida-999900/p",
+      "trecho": "Autor: TREDEZ, EMMANUEL Ilustrador: PIU, ARMANDINE Tradutor: PINA, SANDRA Editora: TELOS EDITORA",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6586106699",
+      "trecho": "Editora ‏ : ‎ Telos Data da publicação ‏ : ‎ 10 junho 2022 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 36 páginas ISBN-10 ‏ : ‎ 6586106699 ISBN-13 ‏ : ‎ 978-6586106695",
+      "acessado_em": "2026-12-27"
+    }
+  ],
+  "nao_coberto": "A sinopse tem duas frases e para no meio (\"veem a birra crescer...\"): não diz o que a menina ou os pais fazem, nem como a história termina. Não diz o título nem o ano do original, nem se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a birra é contada de dentro, pela criança; não fala de uma causa da birra nem de um lugar (escola, mercado).",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/birra-colorida-999900/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6586106699"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/813751-birra-colorida/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-27"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-27"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/birra-colorida-999900/p",
+        "isbn13": "9786586106695",
+        "titulo_bateu": true,
+        "trecho": "BIRRA COLORIDA - TREDEZ, EMMANUEL | Livraria Martins Fontes",
+        "em": "2026-12-27"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-27",
+  "capa": {
+    "arquivo": "9786586106695.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/912egwPX9tL._SL1200_.jpg",
+    "obtida_em": "2026-12-27",
+    "sha1": "ca9d8135e117106bdafdf7927f6605f4c4bdf448",
+    "largura": 448,
+    "altura": 600
+  },
+  "nota": "A idade (2 a 10 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; a Telos não indica faixa nas fontes que abrimos. É tradução (Sandra Pina) de Emmanuel Trèdez, capa dura de 36 páginas. Em 27/12 a Martins Fontes e a Amazon tinham à venda; a Livraria da Vila mostrava \"Produto indisponível na loja online\". A ilustradora é Amandine Piu, como está na capa; a Martins Fontes e a Amazon escrevem \"Armandine\"."
+}

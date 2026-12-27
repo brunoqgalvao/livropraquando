@@ -363,6 +363,17 @@ incompleto vale mais que um catálogo completo e inventado.
    (26/12): 5 novos** (`Birra colorida`, da Telos, serve e ficou para a
    próxima rodada): é o 1º de 2 garimpos seguidos com 2 ou mais novos; próximo
    02/01. **Próxima situação: dormir na própria cama** (lista de 24/12).
+   **27/12: dormir na própria cama NÃO abriu**: o garimpo só achou 2 livros de
+   editora verificada (Scipione e Moderna) e 3 duvidosos (fila de 27/12).
+   Perguntado no relatório se abre com 2 ou se pula para ciúme do irmão já
+   nascido; até a resposta em `runtime/decisoes-*`, não abra. Entraram no
+   lugar 4 livros em situações existentes (birra, morte dos avós e 2 em medo
+   do escuro). **`medo-do-escuro` volta ao rodízio automático** (garimpo de
+   27/12 com 5 aproveitáveis). **`familia-recomposta` saiu do rodízio
+   automático**: 3ª automática vazia seguida (25, 26 e 27/12); garimpo à mão
+   1x por semana (próximo: 03/01). Morte dos avós teve a 2ª sem aproveitável;
+   largar a chupeta, a 1ª. Garimpo de morte-do-bichinho (27/12): 1 novo, sob
+   encomenda; não volta (próximo: 10/01).
    **Capa pode corrigir ficha:** em 22/12 a Amazon e a Vila davam "Os Desenhos
    Secretos de Olívia 01" a Becky Cummings, e a capa credita Meredith Costain.
    Olhe o crédito da capa ao conferir a imagem.
