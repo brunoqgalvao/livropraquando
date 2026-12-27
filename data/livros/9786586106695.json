@@ -51,6 +51,13 @@
     },
     {
       "tipo": "ficha_tecnica",
+      "veiculo": "ficha em Amazon",
+      "url": "https://www.amazon.com.br/dp/6586106699",
+      "trecho": "Idade de leitura : 2 - 10 anos",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "tipo": "ficha_tecnica",
       "veiculo": "detalhes do produto na Amazon",
       "url": "https://www.amazon.com.br/dp/6586106699",
       "trecho": "Editora ‏ : ‎ Telos Data da publicação ‏ : ‎ 10 junho 2022 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 36 páginas ISBN-10 ‏ : ‎ 6586106699 ISBN-13 ‏ : ‎ 978-6586106695",
