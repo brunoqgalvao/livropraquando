@@ -374,6 +374,21 @@ incompleto vale mais que um catálogo completo e inventado.
    1x por semana (próximo: 03/01). Morte dos avós teve a 2ª sem aproveitável;
    largar a chupeta, a 1ª. Garimpo de morte-do-bichinho (27/12): 1 novo, sob
    encomenda; não volta (próximo: 10/01).
+   **28/12: ciúme do irmão no ar** (`/s/ciume-do-irmao`) com 7 livros
+   (decisão 2 de 27/12; garimpo: `ciúme`, `ciumento(a)`, `irmão mais
+   novo/velho`, `irmãos`, `briga`, `rivalidade`, `gêmeos`, `caçula`, `meu
+   irmão`, `minha irmã` e afins nas APIs da Martins Fontes e da Vila). O recorte
+   é o irmão que **já mora em casa**: sinopse que nomeia ciúme, disputa ou briga
+   entre irmãos. Livro cuja sinopse fica na gravidez ou na chegada sem nomear
+   ciúme vai para `vai-nascer-um-irmao`, e os livros que já estão lá (curadoria
+   humana) não foram mexidos. Entra no rodízio automático, ainda sem 1ª
+   automática. **`morte-dos-avos` saiu do rodízio automático**: 3ª automática
+   seguida sem aproveitável (26, 27 e 28/12); garimpo à mão 1x por semana
+   (próximo: 04/01). Medo do escuro teve a 1ª vazia desde a volta; largar a
+   chupeta, a 2ª sem aproveitável (com 429 em 2 consultas). Garimpo de dentista
+   (28/12): nada sólido, só escovação e editora não verificada; não volta
+   (próximo: 04/01). **Próxima situação:** a lista de 24/12 tem ainda
+   bullying (dormir na própria cama está no backlog, decisão 1 de 27/12).
    **Capa pode corrigir ficha:** em 22/12 a Amazon e a Vila davam "Os Desenhos
    Secretos de Olívia 01" a Becky Cummings, e a capa credita Meredith Costain.
    Olhe o crédito da capa ao conferir a imagem.

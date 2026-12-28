@@ -1,0 +1,116 @@
+{
+  "isbn13": "9786555300109",
+  "titulo": "Também quero ser grande",
+  "autor": "Paula Furtado",
+  "ilustrador": "Carol Juste",
+  "editora": "Girassol",
+  "origem": "nacional",
+  "paginas": 16,
+  "situacoes": [
+    "ciume-do-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 5",
+      "base": 4
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/conta-comigo---tambem-quero-ser-grande---vol--7-907956/p",
+      "trecho": "Há oito anos, Isabela era filha única de uma família de girafas muito esperta. E vinha a caminho a girafinha Catarina. Quando a irmã nasceu, Isabela tratava a caçula como uma bonequinha. Isabela também queria ser paparicada. Mas quando Catarina cresceu, tudo se inverteu. Vire as páginas deste livro e descubra como termina essa emocionante e delicada história.",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/conta-comigo---tambem-quero-ser-grande---vol--7-907956/p",
+      "trecho": "TAMBÉM QUERO SER GRANDE Autor: FURTADO, PAULA Ilustrador: JUSTE, CAROL Editora: GIRASSOL",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/conta-comigo---tambem-quero-ser-grande---vol--7-907956/p",
+      "trecho": "EDITORA GIRASSOL ISBN 9786555300109 PÁGINAS 16",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/conta-comigo---tambem-quero-ser-grande---vol--7-907956/p",
+      "trecho": "Vire as páginas deste livro e descubra como termina essa emocionante e delicada história sobre família e ciúmes entre irmãos.",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555300108",
+      "trecho": "Editora ‏ : ‎ Girassol Data da publicação ‏ : ‎ 1 outubro 2023 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 16 páginas ISBN-10 ‏ : ‎ 6555300108 ISBN-13 ‏ : ‎ 978-6555300109 [...] Idade de leitura ‏ : ‎ 4 - 5 anos",
+      "acessado_em": "2026-12-28"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que \"tudo se inverteu\" quando Catarina cresceu, mas não diz o que mudou nem como termina (\"descubra como termina\"). Não diz quem narra nem traz páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o ciúme aparece depois que a caçula cresce, não na chegada do bebê.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/conta-comigo---tambem-quero-ser-grande---vol--7-907956/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/871605-conta-comigo---tambem-quero-ser-grande/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6555300108"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "Ieu1zgEACAAJ",
+        "isbn13": "9786555300109",
+        "titulo_bateu": true,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-28",
+  "capa": {
+    "arquivo": "9786555300109.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81jyD4a1PQL._SL1200_.jpg",
+    "obtida_em": "2026-12-28",
+    "sha1": "2b5fd32053201b730d3c190b0cdd6448419ac464",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "A idade (4 a 5 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano ficou em branco: a Amazon diz 2023 e o Google Books, 2020. Volume da coleção Conta Comigo, da Girassol, que a sinopse apresenta para casa, escola ou consultório. O Google Books registra 18 páginas e a Martins Fontes e a Amazon, 16; ficou o das fichas."
+}

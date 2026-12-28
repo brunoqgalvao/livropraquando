@@ -1,0 +1,113 @@
+{
+  "isbn13": "9788532260512",
+  "titulo": "Em briga de irmãos quem dá opinião?",
+  "autor": "Luciano Pontes",
+  "ilustrador": "Roberto Weigand",
+  "editora": "FTD",
+  "ano": 2007,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "ciume-do-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/em-briga-de-irmaos-quem-da-opiniao--532907/p",
+      "trecho": "Cada um dos irmãos Cosme e Damião ganha do coronel Rubião um pacote do doce mais doce que o doce de batata-doce. Damião come devagarinho. Cosme, ao contrário, come rápido feito um bode e ainda por cima pega o doce do irmão. Parece que a situação vai azedar... E agora, quem tem coragem de dar opinião no meio dessa briga?",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/em-briga-de-irmaos-quem-da-opiniao--532907/p",
+      "trecho": "Autor: PONTES, LUCIANO Editora: FTD*",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/em-briga-de-irmaos-quem-da-opiniao--532907/p",
+      "trecho": "EDITORA FTD* ISBN 9788532260512 PÁGINAS 32",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8532260519",
+      "trecho": "Editora ‏ : ‎ FTD Educação Data da publicação ‏ : ‎ 1 janeiro 2007 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8532260519 ISBN-13 ‏ : ‎ 978-8532260512 [...] Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-28"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz a idade de Cosme e Damião, quem dá opinião na briga nem como ela acaba. Não diz quem narra, nem se há páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a briga é por um doce e entre irmãos da mesma idade aparente; não fala de bebê nem de atenção dos pais.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/em-briga-de-irmaos-quem-da-opiniao--532907/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8532260519"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/em-briga-de-irmaos-quem-da-opiniao--532907/p",
+        "isbn13": "9788532260512",
+        "titulo_bateu": true,
+        "trecho": "EM BRIGA DE IRMÃOS QUEM DÁ OPINIÃO? - PONTES, LUCIANO | Livraria Martins Fontes",
+        "em": "2026-12-28"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-28",
+  "capa": {
+    "arquivo": "9788532260512.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81w2+aWI5rL._SL1200_.jpg",
+    "obtida_em": "2026-12-28",
+    "sha1": "761af64aadb967e41cba540c3eb904ca99012c45",
+    "largura": 529,
+    "altura": 600
+  },
+  "nota": "A idade (6 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2007) é o da ficha da Amazon. O ilustrador, Roberto Weigand, vem do crédito da capa; as fichas que abrimos não o nomeiam. Os nomes Cosme e Damião são os da sinopse; nenhuma fonte diz se o livro conversa com a festa de Cosme e Damião. Em 28/12 a Martins Fontes e a Amazon marcavam 1 exemplar cada."
+}

@@ -1,0 +1,116 @@
+{
+  "isbn13": "9786526120361",
+  "titulo": "Adeus, ciúme. Olá, confiança!",
+  "autor": "Ciranda Cultural",
+  "editora": "Ciranda Cultural",
+  "ano": 2025,
+  "paginas": 32,
+  "situacoes": [
+    "ciume-do-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 5",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/adeus--ciume--ola--confianca--1149260/p",
+      "trecho": "Olavo, o ouriço, acaba de ganhar um irmãozinho — mas, para ele, isso não parece ser uma boa notícia. De repente, o bebê virou o centro das atenções, e Olavo se sente deixado de lado. E ele, onde fica nessa história? Ainda bem que Olavo pode contar com amigos que o ajudam a entender esse turbilhão de sentimentos.",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/adeus--ciume--ola--confianca--1149260/p",
+      "trecho": "Autor: CIRANDA CULTURAL Editora: CIRANDA CULTURAL",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/adeus--ciume--ola--confianca--1149260/p",
+      "trecho": "EDITORA CIRANDA CULTURAL ISBN 9786526120361 PÁGINAS 32",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6526120369",
+      "trecho": "Editora ‏ : ‎ Ciranda Cultural Data da publicação ‏ : ‎ 30 julho 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6526120369 ISBN-13 ‏ : ‎ 978-6526120361 [...] Idade de leitura ‏ : ‎ 4 - 5 anos",
+      "acessado_em": "2026-12-28"
+    }
+  ],
+  "nao_coberto": "As fichas dão a própria Ciranda Cultural como autora e não nomeiam quem escreve nem quem ilustra; não dizem se é tradução. A sinopse não diz quem narra nem traz páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, quem ajuda Olavo são os amigos; a sinopse não diz o que os pais fazem.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/adeus--ciume--ola--confianca--1149260/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/935981-adeus-ciume-ola-confianca/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6526120369"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/adeus--ciume--ola--confianca--1149260/p",
+        "isbn13": "9786526120361",
+        "titulo_bateu": true,
+        "trecho": "ADEUS, CIÚME. OLÁ, CONFIANÇA! - CIRANDA CULTURAL | Livraria Martins Fontes",
+        "em": "2026-12-28"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-28",
+  "autor_organizacao": true,
+  "capa": {
+    "arquivo": "9786526120361.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71HFQdLnmNL._SL1200_.jpg",
+    "obtida_em": "2026-12-28",
+    "sha1": "12b8e22b2c0eac9f6d37aa764dff6bd00de7909b",
+    "largura": 575,
+    "altura": 600
+  },
+  "nota": "A idade (4 a 5 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2025) é o da ficha da Amazon. Capa dura, pela ficha da Martins Fontes. A capa traz o selo da série \"O bosque dos sentimentos\"."
+}

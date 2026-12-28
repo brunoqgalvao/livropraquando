@@ -1,0 +1,117 @@
+{
+  "isbn13": "9788574069517",
+  "titulo": "Eu também!",
+  "autor": "Patricia Auerbach",
+  "ilustrador": "Isabela Santos",
+  "editora": "Companhia das Letrinhas",
+  "ano": 2021,
+  "origem": "nacional",
+  "paginas": 40,
+  "situacoes": [
+    "ciume-do-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "0+",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/eu-tambem--942751/p",
+      "trecho": "Os irmãos Tuca e Lipe têm muitas coisas em comum — e muitas diferentes! Mas o que acontece quando os dois querem tudo ao mesmo tempo? Como vão expressar o que estão sentindo? Este é um livro ilustrado que conta a história do Tuca e do Lipe. O Tuca é um menino que adora brincar, comer pizza, passear… e o Lipe também! Afinal, eles são irmãos muito parecidos. Às vezes até brigam, mas quando a saudade bate, eles têm seus jeitinhos de demonstrar o que sentem um pelo outro.",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/eu-tambem--942751/p",
+      "trecho": "Autor: AUERBACH, PATRICIA Ilustrador: SANTOS, ISABELA Editora: COMPANHIA DAS LETRINHAS",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/eu-tambem--942751/p",
+      "trecho": "EDITORA COMPANHIA DAS LETRINHAS ISBN 9788574069517 PÁGINAS 40",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/eu-tambem--942751/p",
+      "trecho": "Livro indicado para leitores a partir de 0 anos.",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8574069515",
+      "trecho": "Editora ‏ : ‎ Companhia das Letrinhas Data da publicação ‏ : ‎ 29 junho 2021 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 40 páginas ISBN-10 ‏ : ‎ 8574069515 ISBN-13 ‏ : ‎ 978-8574069517",
+      "acessado_em": "2026-12-28"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz a idade dos dois irmãos, quem é o mais velho, nem por que eles brigam; também não diz como a história termina. Não diz quem narra nem traz páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, não fala de bebê que chega nem usa a palavra ciúme: é a disputa entre dois irmãos parecidos que \"querem tudo ao mesmo tempo\".",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/eu-tambem--942751/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/777552-eu-tambem/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8574069515"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "zTEvzwEACAAJ",
+        "isbn13": "9788574069517",
+        "titulo_bateu": true,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-28",
+  "capa": {
+    "arquivo": "9788574069517.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/919zgqdMmPL._SL1200_.jpg",
+    "obtida_em": "2026-12-28",
+    "sha1": "69797f5ff38eea89b015cf1072003c5d383237c6",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "A idade vem da frase final da sinopse da editora na Martins Fontes (\"a partir de 0 anos\"); a ficha da Amazon diz 0 a 3 anos. O ano (2021) é o da ficha da Amazon, e o Google Books registra o mesmo."
+}

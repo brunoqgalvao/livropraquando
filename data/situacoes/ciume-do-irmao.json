@@ -1,0 +1,35 @@
+{
+  "slug": "ciume-do-irmao",
+  "titulo": "Livro pra quando a criança tem ciúme do irmão",
+  "pergunta": "Qual livro ler com a criança que tem ciúme do irmão que já nasceu?",
+  "descricao": "{N_livros} livros com edição brasileira em que a sinopse fala de ciúme, disputa ou briga entre irmãos que já moram juntos. Os casos que as sinopses contam são diferentes: em \"Meu irmão dinossauro\" e \"Adeus, ciúme. Olá, confiança!\" o bebê acabou de chegar; em \"Também quero ser grande\" o ciúme vem quando a caçula cresce; em \"Eu também!\", \"Irmãos gêmeos\" e \"Em briga de irmãos quem dá opinião?\" os dois disputam o mesmo copo, o mesmo doce, a mesma coisa. \"Rosa, minha irmã Rosa\" é uma narrativa longa, com protagonista de dez anos. Quem ainda espera o bebê encontra os livros da gravidez e da chegada em \"vai nascer um irmão\". A tabela traz o que a fonte sustenta: idade indicada, tamanho, preço e se está à venda. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9788574069517",
+      "base": 0,
+      "faixa": "a partir de 0 anos (pela sinopse da editora)"
+    },
+    {
+      "isbn13": "9786557500521",
+      "base": 0,
+      "faixa": "de 2 a 5 anos (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-28",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "ciúme do irmão",
+    "livro ciúme irmão",
+    "ciúme do irmão mais novo",
+    "briga de irmãos livro",
+    "rivalidade entre irmãos livro infantil"
+  ]
+}

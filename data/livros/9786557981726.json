@@ -1,0 +1,114 @@
+{
+  "isbn13": "9786557981726",
+  "titulo": "Rosa, minha irmã Rosa",
+  "autor": "Alice Vieira",
+  "ilustrador": "Odilon Moraes",
+  "editora": "Maralto",
+  "paginas": 112,
+  "situacoes": [
+    "ciume-do-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/rosa--minha-irma-rosa-1025905/p",
+      "trecho": "Mariana é uma menina de dez anos que adora preencher álbuns de figurinhas com a amiga Rita e sente muita saudade da avó Lídia, de quem ouvia muitas histórias. O nascimento de Rosa, sua irmãzinha, muda toda a sua rotina, além de fazer com que se sinta menos amada pelos pais, que só têm olhos para a pequena. Mas, aos poucos, o ciúme vai se transformando em cuidado e atenção, e Mariana começa a compreender sua relação com a irmã e com a família, especialmente com o pai e a mãe.",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/rosa--minha-irma-rosa-1025905/p",
+      "trecho": "Autor: VIEIRA, ALICE Ilustrador: MORAES, ODILON Editora: MARALTO EDIÇÕES *",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/rosa--minha-irma-rosa-1025905/p",
+      "trecho": "EDITORA MARALTO EDIÇÕES * ISBN 9786557981726 PÁGINAS 112",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6557981722",
+      "trecho": "Editora ‏ : ‎ Maralto Data da publicação ‏ : ‎ 1 janeiro 2023 Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 112 páginas ISBN-10 ‏ : ‎ 6557981722 ISBN-13 ‏ : ‎ 978-6557981726",
+      "acessado_em": "2026-12-28"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz quem narra nem traz páginas para o adulto. Diz que o ciúme \"vai se transformando em cuidado\", mas não conta o final. Não diz se há edição anterior. Não achamos resenha.",
+  "nao_aborda": "É uma narrativa de 112 páginas com protagonista de dez anos, não um livro ilustrado para os pequenos. A sinopse fala também da saudade da avó Lídia, sem dizer o que aconteceu com ela.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/rosa--minha-irma-rosa-1025905/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/865657-rosa-minha-irma-rosa/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6557981722"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/rosa--minha-irma-rosa-1025905/p",
+        "isbn13": "9786557981726",
+        "titulo_bateu": true,
+        "trecho": "ROSA, MINHA IRMÃ ROSA - VIEIRA, ALICE | Livraria Martins Fontes",
+        "em": "2026-12-28"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-28",
+  "capa": {
+    "arquivo": "9786557981726.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/61Mg6tWKPLL._SL1200_.jpg",
+    "obtida_em": "2026-12-28",
+    "sha1": "35a474276aac6720536889a7f0809096d8632126",
+    "largura": 418,
+    "altura": 600
+  },
+  "nota": "O ano ficou em branco: a Amazon dá 2023 como data de publicação, e não achamos segunda fonte que mostre o ano desta edição. Nenhuma fonte que abrimos indica idade. Em 28/12 a Amazon marcava 1 exemplar."
+}

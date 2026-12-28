@@ -1,0 +1,117 @@
+{
+  "isbn13": "9786557500521",
+  "titulo": "Meu irmão dinossauro",
+  "autor": "Caio Riter",
+  "ilustrador": "Bruna Assis Brasil",
+  "editora": "Edelbra",
+  "ano": 2022,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "ciume-do-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "2 a 5",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/meu-irmao-dinossauro-1113620/p",
+      "trecho": "Um novo integrante da família chegou e o primogênito está com ciúmes. O que fazer? Ao ler este livro e acompanhar os pensamentos do irmão mais velho, o pequeno leitor reflete sobre o que está vivendo e se diverte com as situações.",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/meu-irmao-dinossauro-1113620/p",
+      "trecho": "COLEÇÃO MEUS Autor: RITER, CAIO Ilustrador: ASSIS BRASIL, BRUNA Editora: EDELBRA",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/meu-irmao-dinossauro-1113620/p",
+      "trecho": "EDITORA EDELBRA ISBN 9786557500521 PÁGINAS 32",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/655750052X",
+      "trecho": "Editora ‏ : ‎ Edelbra Data da publicação ‏ : ‎ 11 outubro 2022 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 655750052X ISBN-13 ‏ : ‎ 978-6557500521 [...] Idade de leitura ‏ : ‎ 2 - 5 anos",
+      "acessado_em": "2026-12-28"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se o \"novo integrante\" é bebê, nem o que o título quer dizer com dinossauro, nem como a história termina. Fala em \"acompanhar os pensamentos do irmão mais velho\", mas não diz se é ele quem narra. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é o ciúme do primogênito depois da chegada; não fala da gravidez nem da espera.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/meu-irmao-dinossauro-1113620/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/908042-meu-irmao-dinossauro/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/655750052X"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/meu-irmao-dinossauro-1113620/p",
+        "isbn13": "9786557500521",
+        "titulo_bateu": true,
+        "trecho": "MEU IRMÃO DINOSSAURO - RITER, CAIO | Livraria Martins Fontes",
+        "em": "2026-12-28"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-28",
+  "capa": {
+    "arquivo": "9786557500521.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/611OdGw0cvL._SL1200_.jpg",
+    "obtida_em": "2026-12-28",
+    "sha1": "5b1971c639fac094098a5cd0a5851fec72232e1a",
+    "largura": 447,
+    "altura": 600
+  },
+  "nota": "A idade (2 a 5 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2022) é o da ficha da Amazon. Da Coleção Meus, da Edelbra, pela ficha da Martins Fontes."
+}

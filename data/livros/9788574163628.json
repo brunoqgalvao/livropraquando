@@ -1,0 +1,111 @@
+{
+  "isbn13": "9788574163628",
+  "titulo": "Irmãos gêmeos",
+  "autor": "Young So Yoo",
+  "ilustrador": "Young Mi Park",
+  "tradutor": "Elizabeth Kim",
+  "editora": "Callis",
+  "ano": 2009,
+  "origem": "traducao",
+  "paginas": 40,
+  "situacoes": [
+    "ciume-do-irmao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "5 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/irmaos-gemeos---comparacao-de-volumes-e-quantidades---colecao-tan-tan-594611/p",
+      "trecho": "Esta é a história de dois garotos que vivem teimando, sentindo ciúmes um do outro e disputando quem consegue pegar mais farinha do chão, quem tem mais massa de macarrão, ou quem tem mais leite no copo. Mas nem sempre brigam. Como bons irmãos, também se preocupam um com o outro.",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/irmaos-gemeos---comparacao-de-volumes-e-quantidades---colecao-tan-tan-594611/p",
+      "trecho": "Autor: YOUNG SO YOO Ilustrador: YOUNG MI PARK Tradutor: KIM, ELIZABETH Editora: CALLIS",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/irmaos-gemeos---comparacao-de-volumes-e-quantidades---colecao-tan-tan-594611/p",
+      "trecho": "EDITORA CALLIS ISBN 9788574163628 PÁGINAS 40",
+      "acessado_em": "2026-12-28"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8574163627",
+      "trecho": "Editora ‏ : ‎ Callis Data da publicação ‏ : ‎ 1 janeiro 2009 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 40 páginas ISBN-10 ‏ : ‎ 8574163627 ISBN-13 ‏ : ‎ 978-8574163628 [...] Idade de leitura ‏ : ‎ 5 - 8 anos",
+      "acessado_em": "2026-12-28"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz a idade dos gêmeos, quem narra nem como a disputa termina. Não diz o título nem o ano do original coreano. Não achamos resenha.",
+  "nao_aborda": "É um livro da coleção Tan Tan, de matemática: a Martins Fontes o chama de \"comparação de volumes e quantidades\" e a disputa entre os irmãos é o caminho para isso. Não fala de bebê nem de diferença de idade.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/irmaos-gemeos---comparacao-de-volumes-e-quantidades---colecao-tan-tan-594611/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/21642-irmaos-gemeos/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8574163627"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "iO30zwEACAAJ",
+        "isbn13": "9788574163628",
+        "titulo_bateu": true,
+        "em": "2026-12-28"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-28"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-28",
+  "capa": {
+    "arquivo": "9788574163628.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71Oh7xCXo7L._SL1200_.jpg",
+    "obtida_em": "2026-12-28",
+    "sha1": "10cebc67406ffd4db9e524d73690ad065ef7d854",
+    "largura": 574,
+    "altura": 600
+  },
+  "nota": "A idade (5 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. O ano (2009) é o da ficha da Amazon, e o Google Books registra o mesmo. O nome da autora aparece como Young So Yoo na Martins Fontes e Yeong So Yu no Google Books. Tradução de Elizabeth Kim, pela ficha da Martins Fontes."
+}
