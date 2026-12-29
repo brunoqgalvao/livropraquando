@@ -1,0 +1,105 @@
+{
+  "isbn13": "9788535707748",
+  "titulo": "Princesas são diferentes",
+  "autor": "Tânia Alexandre Martinelli",
+  "ilustrador": "Fabiana Salomão",
+  "editora": "Atual",
+  "origem": "nacional",
+  "paginas": 48,
+  "situacoes": [
+    "bullying"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "9 a 12",
+      "base": 2
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/princesas-sao-diferentes-537979/p",
+      "trecho": "Na nova escola, ela tem dificuldades para fazer amizades, pois é discriminada pelos colegas de classe por ser considerada diferente deles - tem a pele muito clara, cabelos loiros e olhos azuis, o que lhe valeu o apelido de lagartixa transparente. Porém, certo dia, um beija-flor muda o rumo das coisas na vida dessa menina. Aos poucos, Celeste descobre que é possível fazer novos amigos e ser feliz novamente.",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/princesas-sao-diferentes-537979/p",
+      "trecho": "Autor: MARTINELLI, TANIA ALEXANDRE Editora: ATUAL",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8535707743",
+      "trecho": "Editora ‏ : ‎ Atual Data da publicação ‏ : ‎ 3 dezembro 2019 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 48 páginas ISBN-10 ‏ : ‎ 8535707743 ISBN-13 ‏ : ‎ 978-8535707748 Peso do produto ‏ : ‎ 200 g Idade de leitura ‏ : ‎ 9 - 12 anos",
+      "acessado_em": "2026-12-29"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz a idade de Celeste, quem narra nem o que o beija-flor faz. Diz que ela faz novos amigos, mas não diz se os colegas que a apelidaram mudam. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é também uma história de mudança de cidade e de escola; o livro não fala de agressão física nem de internet.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/princesas-sao-diferentes-537979/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8535707743"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/8535707743",
+        "isbn13": "9788535707748",
+        "titulo_bateu": true,
+        "trecho": "Princesas são diferentes : Martinelli, Tânia Alexandre: Amazon.com.br: Livros",
+        "em": "2026-12-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "capa": {
+    "arquivo": "9788535707748.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81Tn09gWWEL._SL1200_.jpg",
+    "obtida_em": "2026-12-29",
+    "sha1": "6d6cc9ca091909255dace7a0eb653b47cf89ce48",
+    "largura": 410,
+    "altura": 600
+  },
+  "nota": "O ano ficou em branco: a Amazon diz 3 de dezembro de 2019, e o cadastro da Martins Fontes diz 1ª edição de 2007. A idade (9 a 12 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; combina com um livro de 48 páginas de texto da Atual. A prova do ISBN veio da ficha da Amazon. Começa com a mudança de Celeste do sítio em Santa Catarina para o interior de São Paulo; está aqui, e não em \"escola nova\", porque a sinopse gira em torno do apelido e da discriminação. A ilustradora, Fabiana Salomão, vem da capa; as fichas das lojas não a creditam."
+}

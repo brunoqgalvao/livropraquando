@@ -1,0 +1,115 @@
+{
+  "isbn13": "9786555540857",
+  "titulo": "E daí?",
+  "autor": "Sonia Coudert e Grégoire Mabire",
+  "editora": "Martins Fontes - selo Martins",
+  "ano": 2025,
+  "paginas": 32,
+  "situacoes": [
+    "bullying"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3 a 5",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/e-dai--1135279/p",
+      "trecho": "No pátio da escola, Basílio faz reinar o terror. Todo dia ele pega no pé de uma criança. Ninguém tem coragem de enfrentá-lo, até que um dia uma nova aluna aparece na escola. Para o comportamento desagradável de Basílio, ela só tem uma resposta: E daí?",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/e-dai--1135279/p",
+      "trecho": "Autor: MABIRE, GRÉGOIRE Editora: MARTINS FONTES - SELO MARTINS",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/e-dai--1135279/p",
+      "trecho": "EDITORA MARTINS FONTES - SELO MARTINS ISBN 9786555540857 PÁGINAS 32",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555540850",
+      "trecho": "Editora ‏ : ‎ Martins Fontes - selo Martins Data da publicação ‏ : ‎ 26 março 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6555540850 ISBN-13 ‏ : ‎ 978-6555540857 Peso do produto ‏ : ‎ 200 g Idade de leitura ‏ : ‎ 3 - 5 anos",
+      "acessado_em": "2026-12-29"
+    }
+  ],
+  "nao_coberto": "A sinopse para na resposta da aluna nova (\"E daí?\"): não diz o que Basílio faz depois nem como termina. Não diz quem narra, o nome da aluna nova nem a idade das crianças, e não fala de páginas para o adulto. Nenhuma fonte dá o título original nem o tradutor. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história se passa no pátio entre crianças; não mostra professor nem família entrando no caso.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/e-dai--1135279/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/926502-e-dai/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6555540850"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/e-dai--1135279/p",
+        "isbn13": "9786555540857",
+        "titulo_bateu": true,
+        "trecho": "E DAÍ? - MABIRE, GRÉGOIRE | Livraria Martins Fontes",
+        "em": "2026-12-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "capa": {
+    "arquivo": "9786555540857.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81X59Iz8xtL._SL1200_.jpg",
+    "obtida_em": "2026-12-29",
+    "sha1": "e18dfb9e42e3569e66adcfc91af11da3dd112cb0",
+    "largura": 469,
+    "altura": 600
+  },
+  "nota": "A idade (3 a 5 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. A Martins Fontes e a Amazon creditam só Grégoire Mabire; a capa traz dois nomes, Sonia Coudert e Grégoire Mabire, sem dizer quem escreve e quem ilustra. Ficou o da capa. As fichas não creditam tradutor nem dão título original, então não marcamos se é tradução."
+}

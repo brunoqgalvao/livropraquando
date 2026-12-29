@@ -1,0 +1,117 @@
+{
+  "isbn13": "9786585954075",
+  "titulo": "Perla: a cachorrinha poderosa",
+  "autor": "Isabel Allende",
+  "ilustrador": "Sandy Rodriguez",
+  "tradutor": "Adriana Falcão",
+  "editora": "Reco-Reco",
+  "ano": 2024,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "bullying"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/perla--a-cachorrinha-poderosa---vol--1-1098857/p",
+      "trecho": "Perla é uma cachorrinha poderosa que tem dois superpoderes: consegue fazer qualquer pessoa cair de amores por ela e sabe rugir como um leão. Quando Perla descobre que seu irmão humano, Nico Rico, está sofrendo bullying na escola, ela sabe que precisa intervir. Mas como Perla vai conseguir ajudar?",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/perla--a-cachorrinha-poderosa---vol--1-1098857/p",
+      "trecho": "Autor: ALLENDE, ISABEL Tradutor: FALCÃO, ADRIANA Editora: RECO-RECO",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/perla--a-cachorrinha-poderosa---vol--1-1098857/p",
+      "trecho": "EDITORA RECO-RECO ISBN 9786585954075 PÁGINAS 32",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6585954076",
+      "trecho": "Editora ‏ : ‎ Reco-reco Data da publicação ‏ : ‎ 1 julho 2024 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas",
+      "acessado_em": "2026-12-29"
+    }
+  ],
+  "nao_coberto": "A sinopse para numa pergunta (\"Mas como Perla vai conseguir ajudar?\"): não diz o que Perla faz nem como termina. Não diz quem narra, a idade de Nico Rico nem o que o valentão faz com ele. Nem a editora nem a ficha da Amazon indicam idade. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, quem resolve é a cachorrinha, com superpoderes; não é uma história realista de escola, e não mostra professor entrando no caso.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/perla--a-cachorrinha-poderosa---vol--1-1098857/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/890975-perla-a-cachorrinha-poderosa/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6585954076"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/perla--a-cachorrinha-poderosa---vol--1-1098857/p",
+        "isbn13": "9786585954075",
+        "titulo_bateu": true,
+        "trecho": "PERLA: A CACHORRINHA PODEROSA - VOL. 1 - ALLENDE, ISABEL | Livraria Martins Fontes",
+        "em": "2026-12-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "capa": {
+    "arquivo": "9786585954075.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91H5b-ZmTyL._SL1200_.jpg",
+    "obtida_em": "2026-12-29",
+    "sha1": "8d417aef0918da5e09bc51029c8bbec80af6100d",
+    "largura": 485,
+    "altura": 600
+  },
+  "nota": "É o primeiro livro infantil de Isabel Allende, diz a sinopse, e o primeiro volume da série Perla; a tradução é de Adriana Falcão. Nenhuma fonte dá o título nem o ano do original. A ilustradora, Sandy Rodriguez, vem da capa (\"Ilustrações de Sandy Rodriguez\"); a ficha da Martins Fontes não a credita."
+}

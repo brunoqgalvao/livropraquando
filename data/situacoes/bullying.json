@@ -1,0 +1,35 @@
+{
+  "slug": "bullying",
+  "titulo": "Livro pra quando a criança sofre bullying",
+  "pergunta": "Qual livro ler com a criança que sofre bullying, apelido ou provocação dos colegas?",
+  "descricao": "{N_livros} livros com edição brasileira em que a sinopse fala de uma criança que é alvo de apelido, deboche ou implicância repetida. As provocações que as sinopses contam variam: rir de quem cora (\"Vermelho\"), debochar do cabelo (\"Cabelo com jeito diferente\"), um apelido na escola nova (\"Princesas são diferentes\"), o valentão do pátio (\"E daí?\") e meninos maiores que roubam as sacolas na rua (\"Pedro e o menino valentão\"). As saídas também variam, e a tabela não as julga: em \"Pedro e o menino valentão\" é um golpe de judô; em \"Perla\", uma cachorrinha com superpoderes; em \"Tiranonô\", a história é contada com dinossauros. A tabela traz o que a fonte sustenta: idade indicada, tamanho, preço e se está à venda. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "faixas": [
+    {
+      "isbn13": "9786555540857",
+      "base": 0,
+      "faixa": "de 3 a 5 anos (pela ficha da Amazon)"
+    },
+    {
+      "isbn13": "9788582750254",
+      "base": 0,
+      "faixa": "de 6 a 8 anos (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "bullying",
+    "valentão",
+    "apelido",
+    "bullying na escola",
+    "livro infantil bullying"
+  ]
+}

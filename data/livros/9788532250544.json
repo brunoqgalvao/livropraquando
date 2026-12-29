@@ -35,15 +35,15 @@
       "tipo": "sinopse_editora",
       "veiculo": "sinopse na Livraria Martins Fontes",
       "url": "https://www.martinsfontespaulista.com.br/para-que-serve-uma-barriga-tao-grande--530024/p",
-      "trecho": "Vai chegar um bebê novo na família. Mas ainda não chegou. Por enquanto, só o que existe mesmo é a enorme expectativa de seu irmão. Como será a vida depois da chegada do bebê? O amor da mãe vai ser dividido em dois? E o colo?",
-      "acessado_em": "2026-12-15"
+      "trecho": "Uma fábula moderna sobre a chegada de um bebê na família. Os personagens são animais com características humanas.",
+      "acessado_em": "2026-12-29"
     },
     {
       "tipo": "sinopse_editora",
       "veiculo": "sinopse na Livraria Martins Fontes",
       "url": "https://www.martinsfontespaulista.com.br/para-que-serve-uma-barriga-tao-grande--530024/p",
-      "trecho": "Os sentimentos do bezerrinho são semelhantes aos de qualquer criança: ele sente ciúme e medo de ser rejeitado, devido ao nascimento de um irmãozinho.",
-      "acessado_em": "2026-12-15"
+      "trecho": "Como qualquer criança, o bezerrinho sente ciúme, tristeza e medo de ser rejeitado com o nascimento do irmãozinho.",
+      "acessado_em": "2026-12-29"
     },
     {
       "tipo": "ficha_tecnica",
@@ -60,7 +60,7 @@
       "acessado_em": "2026-12-15"
     }
   ],
-  "nao_coberto": "A sinopse começa com o bebê ainda na barriga e lista as perguntas do irmão mais velho, mas não diz se o livro chega ao parto nem como as perguntas são respondidas. Não diz quem narra, se o texto é rimado nem se há páginas para o adulto. As fontes não batem no ano: o Google Books e as livrarias registram 2003 e a Amazon, 19 de setembro de 2018, por isso a página não mostra ano.",
+  "nao_coberto": "A sinopse diz que é uma fábula com animais sobre a chegada de um bebê e que o bezerrinho sente ciúme, tristeza e medo de ser rejeitado, mas não diz se o livro chega ao parto nem como termina. Não diz quem narra, se o texto é rimado nem se há páginas para o adulto. As fontes não batem no ano: o Google Books e as livrarias registram 2003 e a Amazon, 19 de setembro de 2018, por isso a página não mostra ano.",
   "nao_aborda": "Pela sinopse, o assunto é a espera e o que o filho mais velho imagina que vai mudar; ela não descreve a rotina com o bebê já em casa.",
   "disponibilidade": {
     "estado": "a_venda",
@@ -100,5 +100,5 @@
     "largura": 547,
     "altura": 600
   },
-  "nota": "Os personagens são animais: a sinopse diz que a autora e o ilustrador associam a mãe a uma vaca, e o filho é um bezerrinho que vive num ambiente doméstico. A idade (6 a 8) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; a Martins Fontes não indica idade. O Google Books registra 31 páginas; a Martins Fontes e a Amazon dizem 32. Em 15/12 a Amazon e a Martins Fontes tinham à venda."
+  "nota": "Os personagens são animais com características humanas, diz a sinopse, e o irmão mais velho é um bezerrinho. A Martins Fontes trocou a sinopse depois de 15/12; a citação é a de hoje. A idade (6 a 8) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes; a Martins Fontes não indica idade. O Google Books registra 31 páginas; a Martins Fontes e a Amazon dizem 32."
 }

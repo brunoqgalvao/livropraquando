@@ -1,0 +1,113 @@
+{
+  "isbn13": "9786556125367",
+  "titulo": "Pedro e o menino valentão",
+  "autor": "Ruth Rocha",
+  "ilustrador": "Mariana Massarani",
+  "editora": "Global",
+  "ano": 2023,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "bullying"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "5 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/pedro-e-o-menino-valentao-1078536/p",
+      "trecho": "Mas o compromisso, que deveria ser algo simples, vira um problema quando alguns meninos valentões, muito maiores que ele, começam a perturbá-lo roubando suas sacolas. O menino fica chateado com a situação. Seu pai tem a brilhante ideia de inscrever o filho para fazer judô e, com isso, aprender a se defender.",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/pedro-e-o-menino-valentao-1078536/p",
+      "trecho": "Um dia Pedro é atacado pelos valentões novamente. Ele tenta escapar, mas percebe que não poderia ficar fugindo a vida toda. Então, sua única opção é dar um baita golpe em um deles, colocando-os para correr.",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/pedro-e-o-menino-valentao-1078536/p",
+      "trecho": "Autor: ROCHA, RUTH Ilustrador: MASSARANI, MARIANA Editora: GLOBAL EDITORA",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6556125369",
+      "trecho": "Editora ‏ : ‎ Global Editora Data da publicação ‏ : ‎ 1 novembro 2023 Edição ‏ : ‎ 2ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6556125369 ISBN-13 ‏ : ‎ 978-6556125367 Peso do produto ‏ : ‎ 400 g Idade de leitura ‏ : ‎ 5 - 8 anos",
+      "acessado_em": "2026-12-29"
+    }
+  ],
+  "nao_coberto": "A sinopse conta a história até o fim, mas não diz quem narra nem a idade de Pedro, e não fala de páginas para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, os valentões não são da escola: perturbam Pedro na rua, quando ele vai comprar refrigerante. A saída que a história mostra é Pedro reagir com um golpe de judô; o livro não mostra adulto da escola nem conversa com os valentões.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/pedro-e-o-menino-valentao-1078536/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6556125369"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/pedro-e-o-menino-valentao-1078536/p",
+        "isbn13": "9786556125367",
+        "titulo_bateu": true,
+        "trecho": "PEDRO E O MENINO VALENTÃO - ROCHA, RUTH | Livraria Martins Fontes",
+        "em": "2026-12-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "capa": {
+    "arquivo": "9786556125367.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81460BIzjbL._SL1200_.jpg",
+    "obtida_em": "2026-12-29",
+    "sha1": "9bde9f6c1c28bc7cdfaa5d24ba47511e4804e173",
+    "largura": 448,
+    "altura": 600
+  },
+  "nota": "É o sétimo livro da Coleção Comecinho, diz a sinopse, com Pedro e Miguel, netos da autora. A edição é a 2ª, de 2023, pela ficha da Amazon. A idade (5 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes."
+}

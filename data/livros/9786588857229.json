@@ -1,0 +1,113 @@
+{
+  "isbn13": "9786588857229",
+  "titulo": "Tiranonô: uma pré-história de bullying",
+  "autor": "Gilles Chouinard",
+  "ilustrador": "Rogé",
+  "tradutor": "Regis L. A. Rosa",
+  "editora": "Viajante do Tempo",
+  "ano": 2023,
+  "origem": "traducao",
+  "paginas": 36,
+  "situacoes": [
+    "bullying"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "metafora",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tiranono---uma-pre-historia-de-bullying-1055880/p",
+      "trecho": "Nas escolas do mundo, é comum encontrarmos um aluno para quem outros alunos tornam a sua vida dura… muito dura. Rogé e Gilles Chouinard, dois grandes amigos, decidiram dar um basta nessa situação. Imaginaram uma pré-história de bullying, na qual um pequeno Tiranossauro, maltratado por um grande Tiranossauro, prova que ele merece ser bem tratado… Como todo mundo!",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tiranono---uma-pre-historia-de-bullying-1055880/p",
+      "trecho": "Autor: CHOUINARD, GILLES Ilustrador: ROGÉ Tradutor: ROSA, REGIS L. A. Editora: VIAJANTE DO TEMPO",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/tiranono---uma-pre-historia-de-bullying-1055880/p",
+      "trecho": "EDITORA VIAJANTE DO TEMPO ISBN 9786588857229 PÁGINAS 36",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6588857225",
+      "trecho": "Editora ‏ : ‎ VIAJANTE DO TEMPO Data da publicação ‏ : ‎ 22 junho 2023",
+      "acessado_em": "2026-12-29"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que o pequeno tiranossauro \"prova que ele merece ser bem tratado\", mas não diz como. Não diz quem narra nem fala de páginas para o adulto. Nem a editora nem a ficha da Amazon indicam idade. Nenhuma fonte dá o título nem o ano do original. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história é contada com dinossauros, não com crianças numa escola; a ligação com a escola está só na apresentação da editora.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/tiranono---uma-pre-historia-de-bullying-1055880/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6588857225"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/tiranono---uma-pre-historia-de-bullying-1055880/p",
+        "isbn13": "9786588857229",
+        "titulo_bateu": true,
+        "trecho": "TIRANONÔ - UMA PRÉ-HISTÓRIA DE BULLYING - CHOUINARD, GILLES | Livraria Martins Fontes",
+        "em": "2026-12-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "capa": {
+    "arquivo": "9786588857229.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/51acqAit9-L._SL1200_.jpg",
+    "obtida_em": "2026-12-29",
+    "sha1": "f5fb12669ebd92f2d4253f47e36d67c50c2b5073",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "É tradução (Regis L. A. Rosa) de dois autores que a sinopse chama de \"dois grandes amigos\", Rogé (ilustração) e Gilles Chouinard. A sinopse fala de bullying entre alunos, mas a história é de dinossauros: por isso marcamos que o livro trata o tema por metáfora."
+}

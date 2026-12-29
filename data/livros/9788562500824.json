@@ -35,22 +35,17 @@
   "evidencias": [
     {
       "tipo": "sinopse_editora",
-      "veiculo": "sinopse no site da Editora Rocco",
-      "url": "https://rocco.com.br/produto/o-primeiro-dia-de-chu-na-escola/",
-      "trecho": "É o primeiro dia de Chu na escola. Chu está nervoso. Ele gostaria que os outros meninos e meninas fossem legais. Será que eles vão gostar dele? O que será que vai acontecer na escola hoje? Será que Chu vai fazer o que ele faz de melhor? Uma delicada e bem-humorada história para quem começa a vida escolar.",
-      "acessado_em": "2026-09-18"
+      "veiculo": "sinopse da edição impressa de 2022 na Amazon",
+      "url": "https://www.amazon.com.br/dp/6589642214",
+      "trecho": "É o primeiro dia de Chu na escola. Chu está nervoso. Ele gostaria que os outros meninos e meninas fossem legais. Será que eles vão gostar dele? O que será que vai acontecer na escola hoje? Será que Chu vai fazer o que ele faz de melhor?",
+      "acessado_em": "2026-12-29"
     }
   ],
-  "nao_coberto": "A sinopse não diz o que é que Chu \"faz de melhor\" nem como o dia termina. A Rocco classifica o livro como \"Leitores / Iniciante\", que é nível de leitura e não idade, então a idade fica sem indicação. A página da editora não informa o título nem o ano da edição original.",
+  "nao_coberto": "A sinopse não diz o que é que Chu \"faz de melhor\" nem como o dia termina. A ficha da Amazon só traz a enquete de clientes, que não usamos, então a idade fica sem indicação. Nenhuma fonte lida informa o título nem o ano da edição original.",
   "nao_aborda": "A sinopse trata do nervosismo com os colegas; não menciona separação dos pais nem creche.",
   "disponibilidade": {
     "estado": "a_venda",
     "compra": [
-      {
-        "loja": "Editora Rocco",
-        "url": "https://rocco.com.br/produto/o-primeiro-dia-de-chu-na-escola/",
-        "edicao": "impresso de 2022, ISBN 9786589642213"
-      },
       {
         "loja": "Amazon",
         "url": "https://www.amazon.com.br/dp/6589642214",
@@ -83,7 +78,7 @@
     "largura": 300,
     "altura": 335
   },
-  "nota": "Este ISBN é o da edição digital de 2017 (51 páginas no Google Livros). A Rocco vende hoje uma edição impressa de 2022, com 36 páginas, sob outro ISBN.",
+  "nota": "Este ISBN é o da edição digital de 2017 (51 páginas no Google Livros). A edição impressa à venda hoje é de 2022, com 36 páginas, sob outro ISBN (9786589642213), pelo selo Rocquinho na ficha da Amazon. A página do livro no site da Rocco, citada antes, passou a abrir só a tela de login da loja digital (29/12); a sinopse agora vem da Amazon, com o mesmo texto.",
   "outras_edicoes": [
     {
       "isbn13": "9786589642213",

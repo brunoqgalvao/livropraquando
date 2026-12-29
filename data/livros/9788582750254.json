@@ -1,0 +1,112 @@
+{
+  "isbn13": "9788582750254",
+  "titulo": "Cabelo com jeito diferente",
+  "autor": "Lúcia Fidalgo",
+  "ilustrador": "Marília Bruno",
+  "editora": "Rovelle",
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "bullying"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "6 a 8",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/cabelo-com-jeito-diferente-759041/p",
+      "trecho": "Bia é uma garota linda e sensível que vem enfrentando um problema comum a muitas crianças: colegas da escola debocham do seu cabelo, falando que ele é diferente. Essa situação se repete dia após dia e abre uma ferida profunda na menina, que sempre teve o coração leve e um sorriso no rosto. Se antes Bia só queria brincar e se divertir, agora, retraída e com vergonha de ser como é, ela só pensa em se esconder.",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/cabelo-com-jeito-diferente-759041/p",
+      "trecho": "Autor: FIDALGO, LÚCIA Ilustrador: BRUNO, MARILIA Editora: ROVELLE",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/cabelo-com-jeito-diferente-759041/p",
+      "trecho": "EDITORA ROVELLE ISBN 9788582750254 PÁGINAS 32",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8582750250",
+      "trecho": "Editora ‏ : ‎ Rovelle Data da publicação ‏ : ‎ 5 julho 2014 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 8582750250 ISBN-13 ‏ : ‎ 978-8582750254 Peso do produto ‏ : ‎ 160 g Idade de leitura ‏ : ‎ 6 - 8 anos",
+      "acessado_em": "2026-12-29"
+    }
+  ],
+  "nao_coberto": "A sinopse para numa pergunta (\"O que fazer para ajudá-la a resolver essa questão\"): não diz quem ajuda Bia nem como termina. Não diz a idade de Bia nem quem narra, e não descreve o cabelo dela além de \"diferente\". Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a provocação é sobre o cabelo; a sinopse não fala de cor da pele nem de racismo, e não dá para saber se o livro trata disso.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/cabelo-com-jeito-diferente-759041/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8582750250"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/cabelo-com-jeito-diferente-759041/p",
+        "isbn13": "9788582750254",
+        "titulo_bateu": true,
+        "trecho": "CABELO COM JEITO DIFERENTE - FIDALGO, LÚCIA | Livraria Martins Fontes",
+        "em": "2026-12-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "capa": {
+    "arquivo": "9788582750254.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/488757-292-292/759041_ampliada.jpg?v=637265514488300000",
+    "obtida_em": "2026-12-29",
+    "sha1": "806d2474b8906086ef3c883670335a906297d2a4",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "O ano ficou em branco: a Amazon diz 5 de julho de 2014, e o cadastro da Martins Fontes e a Livraria da Vila dizem 1ª edição de 2015. A idade (6 a 8 anos) é o campo \"Idade de leitura\" da ficha da Amazon, não a enquete de clientes. Em 29/12 a Amazon dizia \"Não disponível\" e a Livraria da Vila estava sem estoque; a Martins Fontes tinha em pronta entrega."
+}

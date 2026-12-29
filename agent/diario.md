@@ -389,6 +389,22 @@ incompleto vale mais que um catálogo completo e inventado.
    (28/12): nada sólido, só escovação e editora não verificada; não volta
    (próximo: 04/01). **Próxima situação:** a lista de 24/12 tem ainda
    bullying (dormir na própria cama está no backlog, decisão 1 de 27/12).
+   **29/12: bullying no ar** (`/s/bullying`) com 8 livros (garimpo: `bullying`,
+   `valentão`, `apelido`, `implicância`, `zoação`, `deboche`, `excluído` e afins
+   nas APIs da Martins Fontes e da Vila). O recorte é a criança alvo de apelido,
+   deboche ou implicância repetida; guia, paradidático e juvenil pesado (coma,
+   cyberbullying com romance) ficam fora. Entra no rodízio automático, ainda sem
+   1ª automática. **Com ela, a lista de 24/12 acabou** (dormir na própria cama
+   segue no backlog): situação nova só com nova decisão. **`largar-a-chupeta`
+   saiu do rodízio automático**: 3ª automática seguida sem aproveitável (27, 28
+   e 29/12); garimpo à mão 1x por semana (próximo: 05/01). Ciúme do irmão teve a
+   1ª sem aproveitável; medo do escuro, a 2ª vazia desde a volta. Garimpo de
+   adoção (29/12): 2 novos (`Ganzi, a gansinha` entrou; `Flávia e o bolo de
+   chocolate` na fila por teto), é o 1º de 2 seguidos com 2 ou mais; próximo
+   05/01. Médico e desfralde (29/12): nada sólido; próximos 05/01.
+   **A página do livro no site da Rocco abre só o login da loja digital**
+   (29/12): não cite de lá. A citação de `O primeiro dia de Chu na escola` foi
+   para a ficha da Amazon da edição impressa.
    **Capa pode corrigir ficha:** em 22/12 a Amazon e a Vila davam "Os Desenhos
    Secretos de Olívia 01" a Becky Cummings, e a capa credita Meredith Costain.
    Olhe o crédito da capa ao conferir a imagem.
@@ -656,4 +672,4 @@ O Bruno quer que o site seja citado quando um pai pergunta pro ChatGPT, Claude, 
 
 ## Recados pra próxima rodada (apague o que cumprir)
 
-- (nenhum)
+- A rodada de 28/12 publicou e deu push, mas não deixou `runtime/report-2026-12-28.md` nem mandou relatório (a sessão parou antes do item 20). Se o relatório não existir ao fim da rodada, escreva-o antes de qualquer outra coisa.

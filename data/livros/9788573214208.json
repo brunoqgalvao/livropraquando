@@ -1,0 +1,112 @@
+{
+  "isbn13": "9788573214208",
+  "titulo": "Vermelho ou por que o bullying não é legal",
+  "autor": "Jan De Kinder",
+  "tradutor": "Alexandra de Vries",
+  "editora": "Iluminuras",
+  "ano": 2013,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "bullying"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vermelho-ou-por-que-o-bullying-nao-e-legal-717370/p",
+      "trecho": "Começou com algo muito pequeno. Arthur cora com muita facilidade. Muito engraçado. Mas quando todo mundo passou a rir dele, perdeu a graça. E como se faz para acabar com o Bullying?",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vermelho-ou-por-que-o-bullying-nao-e-legal-717370/p",
+      "trecho": "Autor: KINDER, JAN DE Tradutor: VRIES, ALEXANDRA DE Editora: ILUMINURAS",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/vermelho-ou-por-que-o-bullying-nao-e-legal-717370/p",
+      "trecho": "EDITORA ILUMINURAS ISBN 9788573214208 PÁGINAS 32",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8573214201",
+      "trecho": "Editora ‏ : ‎ Iluminuras Data da publicação ‏ : ‎ 1 janeiro 2013 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas",
+      "acessado_em": "2026-12-29"
+    }
+  ],
+  "nao_coberto": "A sinopse é curta: diz que todos passam a rir de Arthur porque ele cora, e termina numa pergunta. Não diz quem narra, a idade de Arthur, quem faz alguma coisa nem como termina. Nem a editora nem a ficha da Amazon indicam idade. Nenhuma fonte dá o título nem o ano do original. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a provocação é rir de alguém que cora; não fala de agressão física nem de internet.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/vermelho-ou-por-que-o-bullying-nao-e-legal-717370/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8573214201"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/vermelho-ou-por-que-o-bullying-nao-e-legal-717370/p",
+        "isbn13": "9788573214208",
+        "titulo_bateu": true,
+        "trecho": "VERMELHO OU POR QUE O BULLYING NÃO É LEGAL - KINDER, JAN DE | Livraria Martins Fontes",
+        "em": "2026-12-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "capa": {
+    "arquivo": "9788573214208.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91rGcYYCP+L._SL1200_.jpg",
+    "obtida_em": "2026-12-29",
+    "sha1": "398425b31e48db2145c686694c0dd6d5a9eafb4a",
+    "largura": 462,
+    "altura": 600
+  },
+  "nota": "O autor é belga, pela biografia na Martins Fontes, e também ilustra seus livros; as fichas só o creditam como autor. A tradução é de Alexandra de Vries."
+}

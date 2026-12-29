@@ -1,0 +1,116 @@
+{
+  "isbn13": "9788524918308",
+  "titulo": "Bullying não é amor!",
+  "autor": "Silmara Rascalha Casadei",
+  "ilustrador": "Lisie de Lucca",
+  "editora": "Cortez",
+  "ano": 2018,
+  "origem": "nacional",
+  "paginas": 40,
+  "situacoes": [
+    "bullying"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/bullying-nao-e-amor--668320/p",
+      "trecho": "Partindo de uma situação cotidiana da escola, em que um aluno recebe um apelido, a protagonista passa a vivenciar seus sentimentos de forma a tornar-se cada vez mais tímida, insegura e reservada. Aos poucos, a situação transforma-se em desmotivação e ganha gravidade, porque a menina guarda para si tudo aquilo que os outros a julgam e não consegue mais perceber-se como alguém de valor.",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/bullying-nao-e-amor--668320/p",
+      "trecho": "Autor: CASADEI, SILMARA RASCALHA Ilustrador: LUCCA, LISIE DE Editora: CORTEZ *",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/bullying-nao-e-amor--668320/p",
+      "trecho": "EDITORA CORTEZ * ISBN 9788524918308 PÁGINAS 40",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/8524918306",
+      "trecho": "Editora ‏ : ‎ Cortez Data da publicação ‏ : ‎ 5 janeiro 2018 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 40 páginas",
+      "acessado_em": "2026-12-29"
+    }
+  ],
+  "nao_coberto": "A sinopse conta como a menina vai se fechando, mas não diz o nome dela, a idade, quem narra nem como a história termina. Não diz quem recebe o apelido no começo nem se algum adulto percebe. A editora não indica idade; a ficha da Amazon só traz a enquete de clientes, que não usamos. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o foco é o que a menina sente e guarda para si; o livro não conta a história pelo lado de quem provoca.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/bullying-nao-e-amor--668320/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/260125-bullying-nao-e-amor/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8524918306"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/bullying-nao-e-amor--668320/p",
+        "isbn13": "9788524918308",
+        "titulo_bateu": true,
+        "trecho": "BULLYING NÃO É AMOR! - CASADEI, SILMARA RASCALHA | Livraria Martins Fontes",
+        "em": "2026-12-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "capa": {
+    "arquivo": "9788524918308.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/156359-292-292/668320_ampliada.jpg?v=637262236415900000",
+    "obtida_em": "2026-12-29",
+    "sha1": "0d742007361519f7cf8a50aec98219e095532327",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "A frase da editora de que o livro \"pode auxiliar a construção da cultura da cooperação\" é dela, não nossa. A Amazon e a Livraria da Vila dão 2018."
+}

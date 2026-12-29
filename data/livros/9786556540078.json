@@ -13,8 +13,7 @@
   ],
   "rubrica": {
     "idade_editora": {
-      "valor": "6 a 8",
-      "base": 2
+      "valor": "nao_coberto"
     },
     "nomeia_evento": {
       "valor": "direto",
@@ -52,11 +51,11 @@
       "tipo": "ficha_tecnica",
       "veiculo": "ficha em Amazon",
       "url": "https://www.amazon.com.br/dp/6556540072",
-      "trecho": "Idade de leitura : 6 - 8 anos",
-      "acessado_em": "2026-10-13"
+      "trecho": "Editora ‏ : ‎ Brinque-Book Data da publicação ‏ : ‎ 31 maio 2021 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6556540072 ISBN-13 ‏ : ‎ 978-6556540078",
+      "acessado_em": "2026-12-29"
     }
   ],
-  "nao_coberto": "A sinopse não diz quem narra nem se o texto é rimado, e para numa pergunta (\"Será que Zeca vai conseguir expressar também o imenso amor que já sente pela irmã?\"), sem contar como termina. Zeca é um dragão e a irmã chega num ovo: a sinopse não fala de gravidez nem de barriga. A faixa de 6 a 8 anos vem da ficha da Amazon; a página da editora não mostra idade. Nenhuma fonte lida dá o ano da edição original.",
+  "nao_coberto": "A sinopse não diz quem narra nem se o texto é rimado, e para numa pergunta (\"Será que Zeca vai conseguir expressar também o imenso amor que já sente pela irmã?\"), sem contar como termina. Zeca é um dragão e a irmã chega num ovo: a sinopse não fala de gravidez nem de barriga. Nenhuma fonte indica idade hoje: a ficha da Amazon dava 6 a 8 anos até outubro, e em 29/12 só mostra a enquete de clientes, que não usamos; a página da editora não mostra idade. Nenhuma fonte lida dá o ano da edição original.",
   "nao_aborda": "A sinopse começa com a irmã já em casa; não cobre o tempo de espera antes do nascimento.",
   "disponibilidade": {
     "estado": "a_venda",

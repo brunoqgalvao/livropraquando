@@ -1,0 +1,125 @@
+{
+  "isbn13": "9786556541587",
+  "titulo": "Ganzi, a gansinha",
+  "autor": "Julia Donaldson",
+  "ilustrador": "Sara Ogilvie",
+  "tradutor": "Gilda de Aquino",
+  "editora": "Brinque-Book",
+  "ano": 2026,
+  "origem": "traducao",
+  "paginas": 48,
+  "situacoes": [
+    "adocao"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "0+",
+      "base": 4
+    },
+    "nomeia_evento": {
+      "valor": "metafora",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/ganzi--a-gansinha-1198540/p",
+      "trecho": "Neste novo livro de Julia Donaldson, a autora de O Grúfalo e muitos outros sucessos, um urso e um bebê ganso formam uma família nada convencional, mas nem por isso menos afetuosa. Uma história sensível e divertida sobre adoção e laços que se constroem para além das diferenças.",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/ganzi--a-gansinha-1198540/p",
+      "trecho": "Convencida de que o urso é o seu papai, ela tenta imitá-lo em tudo, querendo escalar árvores, cavar e comer mel direto da colmeia. O urso, que gosta de viver sozinho, insiste para que Ganzi vá embora e encontre outros iguais a ela, só que chega o verão e a gansinha continua ao seu lado.",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/ganzi--a-gansinha-1198540/p",
+      "trecho": "Autor: DONALDSON, JULIA | OGILVIE, SARA Tradutor: AQUINO, GILDA DE Editora: BRINQUE BOOK",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6556541583",
+      "trecho": "Editora ‏ : ‎ Brinque-Book Data da publicação ‏ : ‎ 12 maio 2026 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 48 páginas ISBN-10 ‏ : ‎ 6556541583 ISBN-13 ‏ : ‎ 978-6556541587",
+      "acessado_em": "2026-12-29"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha em Martins Fontes Paulista",
+      "url": "https://www.martinsfontespaulista.com.br/ganzi--a-gansinha-1198540/p",
+      "trecho": "Indicado para leitores a partir de 0 ano",
+      "acessado_em": "2026-12-29"
+    }
+  ],
+  "nao_coberto": "A sinopse conta o começo (o ovo na caverna, o urso que quer ficar sozinho) e diz que o urso \"vai acabar por descobrir\" o que é ser uma família, mas não diz como. Não diz quem narra; diz que o texto é \"baseado em diálogos\". Nenhuma fonte dá o título nem o ano do original. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a família é de bichos (um urso e uma gansinha que sai de um ovo perdido); não há pais biológicos, abrigo nem processo de adoção na história.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/ganzi--a-gansinha-1198540/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/958620-ganzi-a-gansinha/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6556541583"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-29"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/6556541583",
+        "isbn13": "9786556541587",
+        "titulo_bateu": true,
+        "trecho": "Ganzi, a gansinha | Amazon.com.br",
+        "em": "2026-12-29"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-29",
+  "capa": {
+    "arquivo": "9786556541587.jpg",
+    "fonte": "martinsfontespaulista.com.br",
+    "url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1781012-292-292/1198540.jpg?v=639107625850970000",
+    "obtida_em": "2026-12-29",
+    "sha1": "077880c7f1573a944ed10ccfffa2203b043657e2",
+    "largura": 292,
+    "altura": 292
+  },
+  "nota": "A Martins Fontes credita Julia Donaldson e Sara Ogilvie juntas como autoras; a sinopse diz que as ilustrações são de Sara Ogilvie. A tradução é de Gilda de Aquino. A prova do ISBN veio da ficha da Amazon: em 29/12 a ficha da Martins Fontes não mostrou o ISBN no texto da página na hora da prova. A idade (a partir de 0) é a frase \"Indicado para leitores a partir de 0 ano\" na página da Martins Fontes; a sinopse diz que é para ser lido \"individualmente ou de forma compartilhada\"."
+}

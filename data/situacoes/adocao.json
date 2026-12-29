@@ -2,7 +2,7 @@
   "slug": "adocao",
   "titulo": "Livro pra quando a criança foi adotada ou vai chegar um irmão por adoção",
   "pergunta": "Qual livro ler com a criança sobre adoção?",
-  "descricao": "{N_livros} livros com edição brasileira em que a adoção aparece na sinopse. Em \"Onde está a mamãe?\" e \"Ele é meu irmão!\" a família é de animais; \"O livro da família\" fala de vários tipos de família, e a adoção é um dos assuntos. Não entrou livro cuja sinopse trate a adoção como segredo. Idade indicada: {n_idade} de {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "descricao": "{N_livros} livros com edição brasileira em que a adoção aparece na sinopse. Em \"Onde está a mamãe?\", \"Ele é meu irmão!\" e \"Ganzi, a gansinha\" a família é de animais; \"O livro da família\" fala de vários tipos de família, e a adoção é um dos assuntos. Não entrou livro cuja sinopse trate a adoção como segredo. Idade indicada: {n_idade} de {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
   "faixas": [
     {
       "isbn13": "9788550707570",
@@ -22,7 +22,7 @@
   ],
   "bloqueada": false,
   "curadoria": "agente",
-  "verificado_em": "2026-12-18",
+  "verificado_em": "2026-12-29",
   "colunas": [
     "idade_editora",
     "paginas",
