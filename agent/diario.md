@@ -672,4 +672,5 @@ O Bruno quer que o site seja citado quando um pai pergunta pro ChatGPT, Claude, 
 
 ## Recados pra próxima rodada (apague o que cumprir)
 
+- **Não edite `data/livros/*.json` com o `renderizar.mjs` rodando** (29/12): ele lê o catálogo no começo e grava no fim, e desfez uma correção de citação que fiz no meio da passada. Edite antes ou depois.
 - A rodada de 28/12 publicou e deu push, mas não deixou `runtime/report-2026-12-28.md` nem mandou relatório (a sessão parou antes do item 20). Se o relatório não existir ao fim da rodada, escreva-o antes de qualquer outra coisa.
