@@ -63,7 +63,7 @@ for (const s of situacoes) {
   // número na mão envelhece calado: a frase "nenhuma das nove editoras indica
   // faixa etária" virou falsa em 18/09 sem ninguém editar nada. Placeholder que
   // o build não conhece iria cru pra página, então trava aqui.
-  for (const campo of ['descricao', 'lacuna']) {
+  for (const campo of ['descricao', 'lacuna', 'texto', 'h1']) {
     for (const m of String(s[campo] ?? '').matchAll(/\{([^}]*)\}/g)) {
       if (!CONTADORES.has(m[1].toLowerCase())) err(f, `${campo} pede "{${m[1]}}", que o build não sabe preencher`);
     }
@@ -71,6 +71,8 @@ for (const s of situacoes) {
   lintPrescritivo(s.arquivo, 'descricao', s.descricao);
   lintPrescritivo(s.arquivo, 'pergunta', s.pergunta);
   lintPrescritivo(s.arquivo, 'lacuna', s.lacuna);
+  lintPrescritivo(s.arquivo, 'texto', s.texto);
+  for (const v of (s.veja || [])) if (!situacoes.some(x => x.slug === v)) err(f, `veja aponta pra situação "${v}", que não existe`);
   if (!['humano', 'agente'].includes(s.curadoria)) err(f, `curadoria inválida: "${s.curadoria}"`);
 }
 

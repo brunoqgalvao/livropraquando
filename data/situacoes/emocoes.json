@@ -1,0 +1,38 @@
+{
+  "slug": "emocoes",
+  "titulo": "Livro pra quando a criança está aprendendo a dar nome ao que sente",
+  "pergunta": "Qual livro ler com a criança pequena pra conversar sobre alegria, tristeza, raiva, medo e outros sentimentos?",
+  "descricao": "{N_livros} livros com edição brasileira cuja sinopse nomeia emoções: alegria, tristeza, raiva, medo, calma, orgulho e outras. Dois ligam cada emoção a uma cor (\"O monstro das cores\" e \"De que cor são as emoções?\"); \"Quando a tristeza vem visitar\" trata de uma só, a tristeza, que chega como visita; \"O livro dos sentimentos dos gizes de cera\" é para bebês. Para a raiva e a birra há página própria, ligada abaixo. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "veja": [
+    "birra"
+  ],
+  "faixas": [
+    {
+      "isbn13": "9786580623419",
+      "base": 1,
+      "faixa": "bebês a partir de 1 ano (pela sinopse da editora)"
+    },
+    {
+      "isbn13": "9786556665078",
+      "base": 0,
+      "faixa": "de 3 a 5 anos (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-30",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "emoções",
+    "sentimentos",
+    "livro infantil sobre emoções",
+    "monstro das cores",
+    "nomear sentimentos"
+  ]
+}

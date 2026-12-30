@@ -1,0 +1,109 @@
+{
+  "isbn13": "9788546906697",
+  "titulo": "A vida secreta das emoções",
+  "autor": "Tina Oziewicz",
+  "ilustrador": "Aleksandra Zajac",
+  "tradutor": "Luiz Henrique Budant",
+  "editora": "WMF Martins Fontes",
+  "origem": "traducao",
+  "paginas": 72,
+  "situacoes": [
+    "emocoes"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-vida-secreta-das-emocoes-1115021/p",
+      "trecho": "Alegria, orgulho, entusiasmo, raiva, insegurança, ansiedade… Todos nós conhecemos esses sentimentos. E muitos outros. Será que sabemos o que eles fazem quando têm tempo livre? O que acontece no mundo dos sentimentos? (E em nós?) Esse é o convite que este livro nos faz, de uma forma divertida e acolhedora.",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-vida-secreta-das-emocoes-1115021/p",
+      "trecho": "Autor: OZIEWICZ, TINA Ilustrador: ZAJAC, ALEKSANDRA Tradutor: BUDANT, LUIZ HENRIQUE Editora: WMF MARTINS FONTES",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-vida-secreta-das-emocoes-1115021/p",
+      "trecho": "EDITORA WMF MARTINS FONTES ISBN 9788546906697 PÁGINAS 72",
+      "acessado_em": "2026-12-30"
+    }
+  ],
+  "nao_coberto": "A sinopse faz perguntas (\"o que eles fazem quando têm tempo livre?\") e não descreve o miolo: não diz se é uma história ou um sentimento por página, quem narra, nem se há texto para o adulto. A ficha da loja não dá o ano nem o título original. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é um livro sobre sentimentos em geral, sem uma criança no centro de uma situação.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/a-vida-secreta-das-emocoes-1115021/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/909325-a-vida-secreta-das-emocoes/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8546906696"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-30"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-30"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/a-vida-secreta-das-emocoes-1115021/p",
+        "isbn13": "9788546906697",
+        "titulo_bateu": true,
+        "trecho": "A VIDA SECRETA DAS EMOÇÕES - OZIEWICZ, TINA | Livraria Martins Fontes",
+        "em": "2026-12-30"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-30",
+  "capa": {
+    "arquivo": "9788546906697.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71VCZZdUR+L._SL1200_.jpg",
+    "obtida_em": "2026-12-30",
+    "sha1": "d16e14043fd0f62e94a6091163f9bbf802ef2177",
+    "largura": 483,
+    "altura": 600
+  },
+  "nota": "A Martins Fontes vende duas fichas deste título, com ISBN e número de páginas diferentes (9788546905225, 65 p., e esta, 72 p.), e a mesma sinopse. Esta página é a de 72 páginas; as fontes não dizem o que muda de uma para a outra."
+}

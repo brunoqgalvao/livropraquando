@@ -1,0 +1,112 @@
+{
+  "isbn13": "9786556665078",
+  "titulo": "Quando a tristeza vem visitar",
+  "autor": "Eva Eland",
+  "tradutor": "Caroline Chang",
+  "editora": "L&PM",
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "emocoes"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3 a 5",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/quando-a-tristeza-vem-visitar-1216468/p",
+      "trecho": "A Tristeza faz uma visita surpresa. Ao deixar ela entrar, você vai descobrir que essa estranha convidada não é o que parece..",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/quando-a-tristeza-vem-visitar-1216468/p",
+      "trecho": "Autor: ELAND, EVA Tradutor: CHANG, CAROLINE Editora: L&PM*",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/quando-a-tristeza-vem-visitar-1216468/p",
+      "trecho": "EDITORA L&PM* ISBN 9786556665078 PÁGINAS 32",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha em Amazon",
+      "url": "https://www.amazon.com.br/dp/655666507X",
+      "trecho": "Idade de leitura : 3 - 5 anos",
+      "acessado_em": "2026-12-30"
+    }
+  ],
+  "nao_coberto": "A sinopse para na chegada da Tristeza (\"não é o que parece\"): não diz o que acontece durante a visita nem como termina. Não diz quem narra nem se há texto para o adulto. A ficha da loja não dá o ano nem o título original. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, trata de uma emoção só, a tristeza, que aparece como personagem; não diz o que causa a tristeza.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/quando-a-tristeza-vem-visitar-1216468/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/655666507X"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-30"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-30"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/quando-a-tristeza-vem-visitar-1216468/p",
+        "isbn13": "9786556665078",
+        "titulo_bateu": true,
+        "trecho": "QUANDO A TRISTEZA VEM VISITAR - ELAND, EVA | Livraria Martins Fontes",
+        "em": "2026-12-30"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-30",
+  "capa": {
+    "arquivo": "9786556665078.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71e6ZGB+euL._SL1200_.jpg",
+    "obtida_em": "2026-12-30",
+    "sha1": "7c906a116b175e467fa87bff20ad5d8b57712a57",
+    "largura": 447,
+    "altura": 600
+  },
+  "nota": "A loja credita a tradução a Caroline Chang."
+}

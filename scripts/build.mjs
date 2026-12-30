@@ -344,14 +344,14 @@ ${cols.map(c => `        <td class="c" role="cell" data-label="${esc(COLS[c].cur
   }).join('\n');
   const descricao = preenche(s.descricao, contagens(arr));
   escreve(`s/${s.slug}.html`, pagina({
-    titulo: `${s.titulo} — livro infantil por idade`,
+    titulo: `${s.h1 || s.titulo} — livro infantil por idade`,
     desc: descricaoCurta(descricao),
     canon: `${SITE}/s/${s.slug}`,
     migalhas: trilha(SITE, [{ nome: s.titulo, url: `/s/${s.slug}` }]),
     dados: {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
-      name: s.titulo,
+      name: s.h1 || s.titulo,
       url: `${SITE}/s/${s.slug}`,
       inLanguage: 'pt-BR',
       mainEntity: {
@@ -366,7 +366,7 @@ ${cols.map(c => `        <td class="c" role="cell" data-label="${esc(COLS[c].cur
     corpo: `<section class="heroi sit">
   <div>
     <p class="olho"><a href="/#situacoes">Situações</a></p>
-    <h1>${esc(s.titulo)}</h1>
+    <h1>${esc(s.h1 || s.titulo)}</h1>
     <p class="sub">${esc(descricao)}</p>
     <ul class="fatos"><li class="badge">${nLivros(arr.length)}</li><li class="badge${contagens(arr).n_idade ? ' idade' : ' nd'}">idade da editora em ${contagens(arr).n_idade} de ${arr.length}</li></ul>
   </div>
@@ -383,6 +383,8 @@ ${picks}
 ${linhas}
   </tbody>
 </table></div>
+${s.texto ? `<p>${esc(preenche(s.texto, contagens(arr)))}</p>` : ''}
+${(s.veja || []).length ? `<h2>Veja também</h2>\n<ul class="grade">${s.veja.map(sl => situacoes.find(x => x.slug === sl)).filter(Boolean).map(v => `<li class="cartao mini">${arte(v.slug, '', { sizes: '112px' }) || semArte}<div class="c"><a href="/s/${esc(v.slug)}">${esc(v.titulo)}</a></div></li>`).join('')}</ul>` : ''}
 ${s.lacuna ? `<h2>O que falta nesta página</h2>\n<p class="aviso" data-rotulo="lacuna">${esc(preenche(s.lacuna, contagens(arr)))}</p>` : ''}
 <p class="selo legenda">Coluna vazia quer dizer que a fonte não cobre aquilo — não que a resposta seja não.</p>`,
   }), maiorData((s.evidencias || []).map(e => e.acessado_em), arr.map(dataDoLivro)));

@@ -402,6 +402,23 @@ incompleto vale mais que um catálogo completo e inventado.
    adoção (29/12): 2 novos (`Ganzi, a gansinha` entrou; `Flávia e o bolo de
    chocolate` na fila por teto), é o 1º de 2 seguidos com 2 ou mais; próximo
    05/01. Médico e desfralde (29/12): nada sólido; próximos 05/01.
+   **30/12: emoções no ar** (`/s/emocoes`) com 7 livros (decisão 2a de 29/12;
+   como `birra` já cobre raiva e birra, a situação nova é o nomear sentimentos
+   em geral, com link cruzado; garimpo: `sentimentos`, `emoções`, `monstro das
+   cores`, `alegria`, `tristeza` nas APIs da Martins Fontes e da Vila). Entra no
+   rodízio automático, ainda sem 1ª automática. **Próxima situação: hospital e
+   cirurgia** (2b de 29/12); depois irmão ou colega autista; depois proteção do
+   corpo (tema sensível, ver a decisão). No mesmo dia a página de desfralde
+   ganhou `h1` ("Livros de desfralde: …"), `texto` (parágrafo a mais) e `veja`
+   (links internos para outras situações): campos opcionais do JSON da
+   situação, decisão 4 de 29/12. **`medo-do-escuro` saiu do rodízio
+   automático**: 3ª automática vazia seguida desde a volta (28, 29 e 30/12);
+   garimpo à mão 1x por semana (próximo: 06/01). Bullying teve a 1ª automática
+   (1 na fila); ciúme do irmão, a 2ª sem aproveitável. Garimpo de mudança de
+   casa (30/12): 1 novo, entrou (`Um lar diferente`); não volta (próximo:
+   06/01). Antes de contar "novo" no garimpo, procure o TÍTULO no catálogo, não
+   só o ISBN: a edição de colecionador de `Mike 3` passou pelo filtro de ISBN e
+   a brochura já estava no ar.
    **A página do livro no site da Rocco abre só o login da loja digital**
    (29/12): não cite de lá. A citação de `O primeiro dia de Chu na escola` foi
    para a ficha da Amazon da edição impressa.

@@ -3,6 +3,9 @@
   "titulo": "Livro pra quando a criança faz birra ou fica com muita raiva",
   "pergunta": "Qual livro ler com a criança que anda fazendo birra, gritando ou ficando com raiva?",
   "descricao": "{N_livros} livros com edição brasileira sobre birra e raiva. Só \"Alex faz birra\" traz a palavra birra no título; os outros falam em raiva, em gritos ou, no caso de \"Vamos para casa, Lucas!\", em não querer ir embora. Idade indicada: {n_idade} de {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "veja": [
+    "emocoes"
+  ],
   "faixas": [
     {
       "isbn13": "9786560250246",

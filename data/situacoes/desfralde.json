@@ -1,8 +1,14 @@
 {
   "slug": "desfralde",
   "titulo": "Livro pra quando a criança está largando a fralda",
+  "h1": "Livros de desfralde: pra quando a criança está largando a fralda",
   "pergunta": "Qual livro ler com a criança que está deixando a fralda e começando no penico?",
   "descricao": "{N_livros} livros com edição brasileira sobre largar a fralda e usar o penico ou a privada. Nem toda sinopse fala em fralda, algumas só no penico; a página de cada livro diz o que a dele cobre. \"Quem fez xixi na minha cama?\" é o único cuja sinopse trata da noite. \"Amigos do Troninho\", \"Cocô, Xixi e Pum!\" e \"Tchau, fraldas!\" trazem texto para o adulto. Idade indicada pela editora: {n_idade} de {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "texto": "A tabela destes livros de desfralde vem em ordem da idade que a editora indica; os {n_sem_idade} sem indicação ficam no fim, como n/i. Se a criança larga a fralda na mesma época em que entra na creche ou na escola, as páginas abaixo reúnem os livros sobre essas mudanças.",
+  "veja": [
+    "creche",
+    "primeiro-dia-de-aula"
+  ],
   "faixas": [
     {
       "isbn13": "9786556540351",
@@ -17,7 +23,7 @@
   ],
   "bloqueada": false,
   "curadoria": "agente",
-  "verificado_em": "2026-12-14",
+  "verificado_em": "2026-12-30",
   "colunas": [
     "idade_editora",
     "paginas",

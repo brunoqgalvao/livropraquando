@@ -1,0 +1,106 @@
+{
+  "isbn13": "9786556973012",
+  "titulo": "Monstros também têm sentimentos",
+  "autor": "Özlem Fedai Korçak",
+  "editora": "Panda Books",
+  "paginas": 32,
+  "situacoes": [
+    "emocoes"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/monstros-tambem-tem-sentimentos-1057714/p",
+      "trecho": "Um grupo de monstros resolve fazer um protesto contra a forma como são tratados. Assim como os humanos, eles têm sentimentos e só querem ser amados. Uma divertida história que trata dos sentimentos mais comuns da infância e da importância da empatia.",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/monstros-tambem-tem-sentimentos-1057714/p",
+      "trecho": "Autor: FEDAI KORÇAK, ÖZLEM Editora: PANDA BOOKS",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/monstros-tambem-tem-sentimentos-1057714/p",
+      "trecho": "EDITORA PANDA BOOKS ISBN 9786556973012 PÁGINAS 32",
+      "acessado_em": "2026-12-30"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz quais sentimentos os monstros nomeiam, como termina o protesto, quem narra nem se há texto para o adulto. A ficha da loja não credita tradutor nem dá o ano. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, os sentimentos são dos monstros, num protesto contra a forma como são tratados; a criança aparece como leitora, não como personagem.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/monstros-tambem-tem-sentimentos-1057714/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/865141-monstros-tambem-tem-sentimentos/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6556973017"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-30"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-30"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/monstros-tambem-tem-sentimentos-1057714/p",
+        "isbn13": "9786556973012",
+        "titulo_bateu": true,
+        "trecho": "MONSTROS TAMBÉM TÊM SENTIMENTOS - FEDAI KORÇAK, ÖZLEM | Livraria Martins Fontes",
+        "em": "2026-12-30"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-30",
+  "capa": {
+    "arquivo": "9786556973012.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81hRS1IdMVL._SL1200_.jpg",
+    "obtida_em": "2026-12-30",
+    "sha1": "642309f0466d3c79308ad1d64148e0069db3fb5d",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "A ficha da loja não credita tradutor nem dá título original, então não marcamos se é tradução."
+}

@@ -49,7 +49,7 @@
   "nao_coberto": "A sinopse não diz se a família acha a casa nova, como termina a mudança, quantos anos Mike tem nem quem narra. A editora não indica idade. Não achamos resenha.",
   "nao_aborda": "É um livro de capítulos, de humor, com 208 páginas, e a mudança divide a sinopse com uma história da escola; não é um álbum ilustrado para ler junto com criança pequena.",
   "disponibilidade": {
-    "estado": "a_venda",
+    "estado": "esgotado",
     "compra": [
       {
         "loja": "Livraria da Vila",
@@ -80,6 +80,12 @@
         "trecho": "AS AVENTURAS DE MIKE 3 - VOL. 3 - DEARO, GABRIEL | DIGILIO, MANU | Livraria Martins Fontes",
         "em": "2026-12-20"
       }
+    ],
+    "mudou_em": "2026-12-30",
+    "evidencia": [
+      "livrariadavila.com.br: não deu leitura (nenhum sinal de estoque na página); martinsfontespaulista.com.br: PRODUTO INDISPONÍVEL (30/12/2026)",
+      "livrariadavila.com.br: não deu leitura (nenhum sinal de estoque na página); martinsfontespaulista.com.br: PRODUTO INDISPONÍVEL (29/12/2026)",
+      "livrariadavila.com.br: não deu leitura (nenhum sinal de estoque na página); martinsfontespaulista.com.br: PRODUTO INDISPONÍVEL (28/12/2026)"
     ]
   },
   "curadoria": "agente",

@@ -1,0 +1,115 @@
+{
+  "isbn13": "9786555961140",
+  "titulo": "Um lar diferente",
+  "subtitulo": "Entre o medo e a descoberta, um novo começo",
+  "autor": "Santiago Briceño",
+  "ilustrador": "Santiago Briceño",
+  "tradutor": "Bruno H. B. Rebouças",
+  "editora": "Callis",
+  "ano": 2023,
+  "origem": "traducao",
+  "paginas": 40,
+  "situacoes": [
+    "mudanca-de-casa"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "5+",
+      "base": 3
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555961147",
+      "trecho": "A menina grilo tem que deixar sua casa no campo. Ela, então, se muda para uma cidade gigantesca. Lá tudo parece enorme e hostil. No entanto, ela descobrirá que não está sozinha.",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555961147",
+      "trecho": "Editora ‏ : ‎ Callis Data da publicação ‏ : ‎ 1 junho 2023 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 40 páginas ISBN-10 ‏ : ‎ 6555961147 ISBN-13 ‏ : ‎ 978-6555961140",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555961147",
+      "trecho": "por Santiago Briceño (Autor, Ilustrador)",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha em Amazon",
+      "url": "https://www.amazon.com.br/dp/6555961147",
+      "trecho": "Idade de leitura : 5 anos e acima",
+      "acessado_em": "2026-12-30"
+    }
+  ],
+  "nao_coberto": "A sinopse para em \"ela descobrirá que não está sozinha\": não diz quem ela encontra na cidade nem como termina. A personagem é uma grilo, não uma criança; a sinopse não diz se a família vai junto, quem narra nem se há texto para o adulto. Nenhuma fonte dá o título nem o ano originais. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a mudança é do campo para a cidade grande; não fala de trocar de escola nem de deixar amigos.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6555961147"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/858856-um-lar-diferente---entre-o-medo-e-a-de/p"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-30"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-30"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "amazon.com.br",
+        "url": "https://www.amazon.com.br/dp/6555961147",
+        "isbn13": "9786555961140",
+        "titulo_bateu": true,
+        "trecho": "Um lar diferente - Entre o medo e a descoberta, um novo começo : Briceño, Santiago, Briceño, Santiago: Amazon.com.br: Li",
+        "em": "2026-12-30"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-30",
+  "capa": {
+    "arquivo": "9786555961140.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71nrdIbDJhL._SL1200_.jpg",
+    "obtida_em": "2026-12-30",
+    "sha1": "c5be5f2e277cb266e91d9c3fd84ed60fc9c7ae17",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "Provado pela ficha da Amazon, que imprime o ISBN-13. A tradução de Bruno H. B. Rebouças está na capa; a ficha da Amazon não credita tradutor."
+}

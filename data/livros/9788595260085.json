@@ -1,0 +1,109 @@
+{
+  "isbn13": "9788595260085",
+  "titulo": "O monstro das cores",
+  "autor": "Anna Llenas",
+  "tradutor": "Rosana de Mont'Alverne",
+  "editora": "Aletria",
+  "ano_original": 2012,
+  "origem": "traducao",
+  "paginas": 48,
+  "situacoes": [
+    "emocoes"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-monstro-das-cores-846504/p",
+      "trecho": "O monstro das cores não sabe o que se passa com ele. Fez uma bagunça com suas emoções e agora precisa desembolar tudo. Será capaz de pôr em ordem a alegria, a tristeza, a raiva, o medo e a calma?",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-monstro-das-cores-846504/p",
+      "trecho": "Publicado originalmente em 2012, o livro vendeu mais de 200.000 exemplares na Espanha e foi traduzido para 16 idiomas!",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-monstro-das-cores-846504/p",
+      "trecho": "Autor: LLENAS, ANNA Tradutor: MONT'ALVERNE, ROSANA DE Editora: ALETRIA",
+      "acessado_em": "2026-12-30"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-monstro-das-cores-846504/p",
+      "trecho": "EDITORA ALETRIA ISBN 9788595260085 PÁGINAS 48",
+      "acessado_em": "2026-12-30"
+    }
+  ],
+  "nao_coberto": "A sinopse para na pergunta (\"Será capaz de pôr em ordem…?\"): não diz como o monstro arruma as emoções nem como termina. Não diz quem narra nem se há páginas para o adulto. A ficha da loja não dá o ano da edição brasileira. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, as emoções nomeadas são cinco (alegria, tristeza, raiva, medo e calma); a sinopse não cita ciúme, vergonha ou outras.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-monstro-das-cores-846504/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/489292-o-monstro-das-cores/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8595260087"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "id": "JpTO0AEACAAJ",
+        "isbn13": "9788595260085",
+        "titulo_bateu": true,
+        "em": "2026-12-30"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-30"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-30",
+  "capa": {
+    "arquivo": "9788595260085.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71WqiM2Dy3L._SL1200_.jpg",
+    "obtida_em": "2026-12-30",
+    "sha1": "f5bb786e8a7b07e97103f0368db1ec42390aaafd",
+    "largura": 599,
+    "altura": 600
+  },
+  "nota": "O ano original (2012) vem da sinopse da loja: \"Publicado originalmente em 2012\". A loja credita a tradução a Rosana de Mont'Alverne. Há outra edição brasileira com o mesmo título, da Ciranda Cultural (9786555000375), com outra sinopse; esta página é a da Aletria."
+}
