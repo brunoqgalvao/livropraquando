@@ -1,0 +1,108 @@
+{
+  "isbn13": "9788521230694",
+  "titulo": "O hospital",
+  "autor": "Catherine Dolto e Colline Faure-Poirée",
+  "ilustrador": "Robin",
+  "editora": "Blucher",
+  "ano": 2026,
+  "paginas": 28,
+  "situacoes": [
+    "hospital-e-cirurgia"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-hospital-1199413/p",
+      "trecho": "A hospitalização é uma experiência difícil para uma criança pequena. Para tranquilizar os pequenos leitores, todas as etapas das intervenções são explicadas pelos autores. [...] Ela aparece ao final do livro como Dra. Cat e se dirige às crianças como se estivesse frente a frente com elas em seu consultório médico.",
+      "acessado_em": "2026-12-31"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/o-hospital-1199413/p",
+      "trecho": "EDITORA BLUCHER ISBN 9788521230694 PÁGINAS 28",
+      "acessado_em": "2026-12-31"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Amazon",
+      "url": "https://www.amazon.com.br/dp/8521230699",
+      "trecho": "Editora ‏ : ‎ Blucher Data da publicação ‏ : ‎ 18 março 2026 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 28 páginas",
+      "acessado_em": "2026-12-31"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que as etapas das intervenções são explicadas, mas não diz quais (exames, anestesia, quanto tempo a criança fica), quem narra nem se há texto separado para o adulto além da fala final da Dra. Cat. A editora não indica idade. As lojas não creditam tradutor nem dão o título original. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, é um livro que explica a internação passo a passo; não descreve uma história com personagem e enredo.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/o-hospital-1199413/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/959101-o-hospital/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8521230699"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-31"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-31"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/o-hospital-1199413/p",
+        "isbn13": "9788521230694",
+        "titulo_bateu": true,
+        "trecho": "O HOSPITAL - DOLTO, CATHERINE | FAURE-POIRÉE, COLLINE | Livraria Martins Fontes",
+        "em": "2026-12-31"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-31",
+  "capa": {
+    "arquivo": "9788521230694.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81jxtCiiNkL._SL1200_.jpg",
+    "obtida_em": "2026-12-31",
+    "sha1": "503e75aaee01fb04a90c30143089c851fe564092",
+    "largura": 455,
+    "altura": 600
+  },
+  "nota": "Faz parte da coleção Em palavras, de Catherine Dolto, que a Blucher publicou em 2026. As lojas não creditam tradutor nem dão o título original, então não marcamos se é tradução."
+}

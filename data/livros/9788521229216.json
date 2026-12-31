@@ -1,0 +1,108 @@
+{
+  "isbn13": "9788521229216",
+  "titulo": "A cirurgia",
+  "autor": "Catherine Dolto e Colline Faure-Poirée",
+  "ilustrador": "Robin",
+  "editora": "Blucher",
+  "ano": 2026,
+  "paginas": 28,
+  "situacoes": [
+    "hospital-e-cirurgia"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-cirurgia-1199417/p",
+      "trecho": "Antes de uma operação, é importante saber o que vai acontecer conosco. Isso ajuda a nos tranquilizar e nos torna mais fortes para atravessar esse momento. Depois de curados, nos sentimos orgulhosos. [...] Ela aparece ao final do livro como Dra. Cat e se dirige às crianças como se estivesse frente a frente com elas em seu consultório médico.",
+      "acessado_em": "2026-12-31"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/a-cirurgia-1199417/p",
+      "trecho": "EDITORA BLUCHER ISBN 9788521229216 PÁGINAS 28",
+      "acessado_em": "2026-12-31"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Amazon",
+      "url": "https://www.amazon.com.br/dp/8521229216",
+      "trecho": "Editora ‏ : ‎ Blucher Data da publicação ‏ : ‎ 18 março 2026 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 28 páginas",
+      "acessado_em": "2026-12-31"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz que tipo de cirurgia aparece no livro, se fala de anestesia, quem narra nem se há texto separado para o adulto além da fala final da Dra. Cat. A editora não indica idade. As lojas não creditam tradutor nem dão o título original. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o livro explica o que acontece antes e depois de uma operação; não descreve uma história com personagem e enredo.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/a-cirurgia-1199417/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/959103-a-cirurgia/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8521229216"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-31"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-31"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/a-cirurgia-1199417/p",
+        "isbn13": "9788521229216",
+        "titulo_bateu": true,
+        "trecho": "A CIRURGIA - DOLTO, CATHERINE | FAURE-POIRÉE, COLLINE | Livraria Martins Fontes",
+        "em": "2026-12-31"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-31",
+  "capa": {
+    "arquivo": "9788521229216.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/81CndiuJbML._SL1200_.jpg",
+    "obtida_em": "2026-12-31",
+    "sha1": "8a150ffafba415734f6bd12a6ec6567e58f19d66",
+    "largura": 455,
+    "altura": 600
+  },
+  "nota": "Faz parte da coleção Em palavras, de Catherine Dolto, que a Blucher publicou em 2026. As lojas não creditam tradutor nem dão o título original, então não marcamos se é tradução."
+}

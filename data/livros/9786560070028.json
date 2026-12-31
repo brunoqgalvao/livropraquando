@@ -41,7 +41,7 @@
   ],
   "nao_coberto": "A sinopse da editora é escrita como texto de venda e não descreve o enredo além da premissa. Não dá para saber quem narra nem como termina.",
   "disponibilidade": {
-    "estado": "a_venda",
+    "estado": "esgotado",
     "compra": [
       {
         "loja": "Amazon",
@@ -61,6 +61,12 @@
         "titulo_bateu": false,
         "em": "2026-09-18"
       }
+    ],
+    "mudou_em": "2026-12-31",
+    "evidencia": [
+      "amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível… (31/12/2026)",
+      "amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível… (30/12/2026)",
+      "amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível… (29/12/2026)"
     ]
   },
   "curadoria": "humano",

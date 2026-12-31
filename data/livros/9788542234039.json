@@ -1,0 +1,105 @@
+{
+  "isbn13": "9788542234039",
+  "titulo": "As aventuras de Mike 3: mudando de casa (edição de colecionador)",
+  "autor": "Gabriel Dearo e Manu Digilio",
+  "ilustrador": "Mack",
+  "editora": "Outro Planeta",
+  "ano": 2025,
+  "origem": "nacional",
+  "paginas": 208,
+  "situacoes": [
+    "mudanca-de-casa"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3--mudando-de-casa---vol--3-1144348/p",
+      "trecho": "Agora, Mike e sua família estão em busca de uma nova casa. Sim, elesvão se mudar! E com isso surgem muitos desafios, como: - Empacotar tudo em caixas de papelão. - Encontrar um caminhão para levar as coisas. - Descobrir um jeito de levar uma capivara na mudança.",
+      "acessado_em": "2026-12-31"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3--mudando-de-casa---vol--3-1144348/p",
+      "trecho": "EDITORA OUTRO PLANETA ISBN 9788542234039 PÁGINAS 208 IDIOMA PORTUGUÊS PESO 200G ACABAMENTO CAPA DURA",
+      "acessado_em": "2026-12-31"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Amazon",
+      "url": "https://www.amazon.com.br/dp/8542234030",
+      "trecho": "Editora ‏ : ‎ Outro Planeta Data da publicação ‏ : ‎ 30 junho 2025 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 208 páginas",
+      "acessado_em": "2026-12-31"
+    }
+  ],
+  "nao_coberto": "A sinopse não diz se a família acha a casa nova, como termina a mudança, quantos anos Mike tem nem quem narra. A editora não indica idade. Não achamos resenha.",
+  "nao_aborda": "É um livro de capítulos, de humor, com 208 páginas, e a mudança divide a sinopse com uma história da escola; não é um álbum ilustrado para ler junto com criança pequena.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3--mudando-de-casa---vol--3-1144348/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/8542234030"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2026-12-31"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2026-12-31"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3--mudando-de-casa---vol--3-1144348/p",
+        "isbn13": "9788542234039",
+        "titulo_bateu": true,
+        "trecho": "AS AVENTURAS DE MIKE 3: MUDANDO DE CASA - VOL. 3 - DEARO, GABRIEL | DIGILIO, MANU | Livraria Martins Fontes",
+        "em": "2026-12-31"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2026-12-31",
+  "capa": {
+    "arquivo": "9788542234039.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/711ev7yuS3L._SL1200_.jpg",
+    "obtida_em": "2026-12-31",
+    "sha1": "3661ec19152d81b01511af64489c9d8b16e49c99",
+    "largura": 388,
+    "altura": 600
+  },
+  "nota": "Edição de colecionador, em capa dura e com ilustrações coloridas, com o mesmo texto da brochura (9786555358223), que esgotou em 30/12/2026."
+}

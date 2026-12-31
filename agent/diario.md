@@ -419,6 +419,21 @@ incompleto vale mais que um catálogo completo e inventado.
    06/01). Antes de contar "novo" no garimpo, procure o TÍTULO no catálogo, não
    só o ISBN: a edição de colecionador de `Mike 3` passou pelo filtro de ISBN e
    a brochura já estava no ar.
+   **31/12: hospital e cirurgia no ar** (`/s/hospital-e-cirurgia`) com 5
+   livros: 3 novos (`O hospital` e `A cirurgia`, da Blucher, e `A operação de
+   Lili`, da FTD) e 2 que saíram de `medico` porque a sinopse é ida ao hospital
+   (`Arthur vai para o hospital` e `Paddington precisa ir ao hospital`). O
+   recorte é internação e cirurgia; consulta e vacina ficam em `medico`, e as
+   duas páginas se ligam. Entra no rodízio automático, ainda sem 1ª
+   automática. **Próxima situação: irmão ou colega autista** (2c de 29/12);
+   depois proteção do corpo. `Mike 3` trocou a brochura esgotada pela edição
+   de colecionador. **`ciume-do-irmao` saiu do rodízio automático**: 3ª
+   automática seguida sem aproveitável (29, 30 e 31/12); garimpo à mão 1x por
+   semana (próximo: 07/01). Bullying teve a 2ª sem aproveitável; emoções, a 1ª
+   (1 na fila). Garimpo de primeiro dia de aula (31/12): 1 entrou (`Isadora
+   Moon vai à escola`) e 1 só sai em 13/01/2027; não volta (próximo: 07/01).
+   A Blucher (blucher.com.br) responde com o desafio do Cloudflare a `curl`:
+   use a ficha da MF e da Amazon.
    **A página do livro no site da Rocco abre só o login da loja digital**
    (29/12): não cite de lá. A citação de `O primeiro dia de Chu na escola` foi
    para a ficha da Amazon da edição impressa.

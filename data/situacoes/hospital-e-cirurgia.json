@@ -1,0 +1,34 @@
+{
+  "slug": "hospital-e-cirurgia",
+  "titulo": "Livro pra quando a criança vai ficar no hospital ou fazer uma cirurgia",
+  "pergunta": "Qual livro ler com a criança antes de uma internação ou de uma cirurgia?",
+  "descricao": "{N_livros} livros com edição brasileira sobre ficar no hospital ou passar por uma operação. \"O hospital\" e \"A cirurgia\", da coleção Em palavras, explicam as etapas, sem enredo; \"Arthur vai para o hospital\" e \"Paddington precisa ir ao hospital\" contam uma ida ao hospital, e Arthur passa a noite lá; \"A operação de Lili\" é uma fábula de Rubem Alves em que a operada é uma elefantinha. Consulta de rotina e vacina ficam na página de médico, ligada abaixo. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "veja": [
+    "medico",
+    "dentista"
+  ],
+  "faixas": [
+    {
+      "isbn13": "9786559800186",
+      "base": 1,
+      "faixa": "de 3 a 7 anos, ida ao hospital (pela sinopse da editora)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2026-12-31",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "hospital",
+    "cirurgia",
+    "operação",
+    "internação",
+    "livro infantil sobre cirurgia"
+  ]
+}

@@ -17,6 +17,12 @@
       "figura": "ffc3c3c1dbe7c7ff",
       "motivo": "o mesmo \"PRODUTO SEM IMAGEM\" da Amazon, em 500x500 e sob outro id de imagem (31latUS2UbL) — bytes diferentes, mesma figura",
       "em": "2026-09-24"
+    },
+    {
+      "sha1": "732c913a013d777c3d9704416c0255990205b529",
+      "figura": "ffffc3c3c3c7ffff",
+      "motivo": "Go Girl 13 (9788576761907): a Amazon serve a capa certa em miniatura no meio de um quadro branco de 600x600; ilegível na página",
+      "em": "2026-12-31"
     }
   ]
 }
