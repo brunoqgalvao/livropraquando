@@ -1,0 +1,45 @@
+{
+  "slug": "irmao-ou-colega-autista",
+  "titulo": "Livro pra quando a criança tem um irmão ou um colega autista",
+  "pergunta": "Qual livro ler com a criança que convive com um irmão, uma irmã ou um colega de escola autista?",
+  "descricao": "{N_livros} livros com edição brasileira cuja sinopse fala de autismo a partir de quem convive: a irmã, o irmão ou a colega de escola. \"Minha irmã e eu\" é um álbum de 32 páginas sobre a irmã que \"não usa palavras\"; \"Em que mundo você vive, Samantha?\" é narrado pela irmã mais velha, da impaciência e da vergonha ao orgulho, num livro de 80 páginas para leitor mais velho; \"Meu amigo faz iiiii\" conta a amizade de Bia com Nil, colega de escola; em \"Léo e o cata-vento\" a sinopse só diz que o tema é o TEA e que a história se passa na volta às aulas. Idade indicada em {n_idade} dos {n_livros}; onde falta, aparece \"n/i\" em vez de um chute nosso.",
+  "veja": [
+    "ciume-do-irmao",
+    "bullying",
+    "escola-nova"
+  ],
+  "faixas": [
+    {
+      "isbn13": "9786556662435",
+      "base": 1,
+      "faixa": "de 3 a 5 anos, irmã autista (pela ficha da Amazon)"
+    },
+    {
+      "isbn13": "9786584504356",
+      "base": 0,
+      "faixa": "de 4 a 12 anos, colega de escola autista (pela ficha da Amazon)"
+    },
+    {
+      "isbn13": "9786555397284",
+      "base": 0,
+      "faixa": "12 anos e acima, irmã autista (pela ficha da Amazon)"
+    }
+  ],
+  "bloqueada": false,
+  "curadoria": "agente",
+  "verificado_em": "2027-01-01",
+  "colunas": [
+    "idade_editora",
+    "paginas",
+    "previa",
+    "preco",
+    "disponibilidade"
+  ],
+  "consultas": [
+    "autismo",
+    "autista",
+    "irmão autista",
+    "colega autista",
+    "livro infantil sobre autismo"
+  ]
+}

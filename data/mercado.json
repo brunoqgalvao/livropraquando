@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31",
+  "atualizado_em": "2027-01-01",
   "livros": {
     "9786555300628": {
       "preco": 19.9,
@@ -25,14 +25,14 @@
       "link": "https://play.google.com/store/books/details?id=wSk9EAAAQBAJ&rdid=book-wSk9EAAAQBAJ&rdot=1&source=gbs_api",
       "em": "2026-09-18",
       "loja": {
-        "preco": 39.97,
+        "preco": 37.9,
         "moeda": "BRL",
         "formato": "impresso",
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6556121045",
         "base": "preço do buy box",
         "edicao": "9786556121048",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -40,7 +40,7 @@
           "grupoeditorialglobal.com.br: não deu leitura (nenhum sinal de estoque na página)",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556540726": {
@@ -53,14 +53,14 @@
         "onde": "Companhia das Letras",
         "url": "https://www.companhiadasletras.com.br/livro/9786556540726/bibo-na-escola",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786559312016": {
@@ -77,7 +77,7 @@
         "url": "https://www.editorapeiropolis.com.br/produto/eu-so-so-eu/",
         "base": "dado estruturado (schema.org)",
         "edicao": "9788575963364",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -85,7 +85,7 @@
           "editorapeiropolis.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 6 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786559803019": {
@@ -103,7 +103,7 @@
         "onde": [
           "amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível…"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786560250420": {
@@ -116,15 +116,15 @@
         "onde": "Alta Books",
         "url": "https://altabooks.com.br/produto/o-bebe-chegou/",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "altabooks.com.br: Em estoque",
-          "amazon.com.br: Somente 3 em estoque."
+          "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786583924575": {
@@ -134,35 +134,35 @@
       "link": "https://play.google.com/store/books/details?id=VZevEQAAQBAJ&rdid=book-VZevEQAAQBAJ&rdot=1&source=gbs_api",
       "em": "2026-09-18",
       "loja": {
-        "preco": 19.19,
+        "preco": 20.2,
         "moeda": "BRL",
         "formato": "impresso",
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6583924560",
         "base": "preço do buy box",
         "edicao": "9786583924568",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Em estoque",
-          "editoratexugo.com.br: Em estoque"
+          "editoratexugo.com.br: não deu leitura (nenhum sinal de estoque na página)"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786586881363": {
       "venda": "NOT_FOR_SALE",
       "em": "2026-09-18",
       "loja": {
-        "preco": 67.16,
+        "preco": 63.64,
         "moeda": "BRL",
         "formato": "impresso",
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6586881366",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -170,7 +170,7 @@
           "aletria.com.br: encontra-se indisponível",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788526259416": {
@@ -183,7 +183,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8526259415",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -191,7 +191,7 @@
           "amazon.com.br: Em estoque",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788538068617": {
@@ -203,7 +203,7 @@
           "cirandacultural.com.br: Produto Indisponível",
           "amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível…"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788562500824": {
@@ -220,14 +220,14 @@
         "url": "https://www.amazon.com.br/dp/6589642214",
         "base": "preço do buy box",
         "edicao": "9786589642213",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574068039": {
@@ -240,7 +240,7 @@
         "onde": "Companhia das Letras",
         "url": "https://www.companhiadasletras.com.br/livro/9788574068039/nos-agora-somos-quatro",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -248,7 +248,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556171081": {
@@ -259,32 +259,32 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6556171085",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555351958": {
       "loja": {
-        "preco": 41.8,
+        "preco": 44,
         "moeda": "BRL",
         "formato": "impresso",
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6555351950",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
-          "amazon.com.br: Comprar novo R$ 41,80 R$41 , 80 De: R$ 62,90 De: R$62,90 R$62,90 5% off à vista…"
+          "amazon.com.br: sem oferta da Amazon; Novo a partir de R$ 28,80 de outros vendedores"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788506041840": {
@@ -295,14 +295,14 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8506041848",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786553843769": {
@@ -314,7 +314,7 @@
         "url": "https://www.cirandacultural.com.br/produto/livro-tempo-de-escola-74911",
         "base": "dado estruturado (schema.org)",
         "edicao": "9786553843578",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -322,7 +322,7 @@
           "cirandacultural.com.br: botão de compra na tela: \"Comprar | Ok\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788516048259": {
@@ -333,14 +333,14 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/851604825X",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574126234": {
@@ -351,7 +351,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9788574126234-a-irma-do-gildo-3087/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -359,7 +359,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788530500269": {
@@ -379,7 +379,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9786556540092-o-coelho--o-escuro-e-a-lata-de-biscoitos-11061/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -387,7 +387,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788525057631": {
@@ -398,14 +398,14 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8525057630",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574069197": {
@@ -416,7 +416,7 @@
         "onde": "Companhia das Letras",
         "url": "https://www.companhiadasletras.com.br/9788574069197-e-foi-assim-que-eu-e-a-escuridao-ficamos-amigas/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -424,7 +424,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788578886271": {
@@ -435,7 +435,7 @@
         "onde": "Panda Books",
         "url": "https://www.pandabooks.com.br/infantil/bebes/o-penico-do-bebe",
         "base": "microdado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -443,7 +443,7 @@
           "pandabooks.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556540351": {
@@ -454,7 +454,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9786556540351-de-onde-vem-os-penicos-/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -462,7 +462,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574065229": {
@@ -473,7 +473,7 @@
         "onde": "Companhia das Letras",
         "url": "https://www.companhiadasletras.com.br/9788574065229-cade-o-meu-penico-/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -481,7 +481,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574065328": {
@@ -492,7 +492,7 @@
         "onde": "Companhia das Letras",
         "url": "https://www.companhiadasletras.com.br/9788574065328-soltei-o-pum-na-escola-/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -500,7 +500,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574124018": {
@@ -511,7 +511,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9788574124018-escola-de-chuva/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -519,7 +519,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788508172016": {
@@ -530,14 +530,14 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/850817201X",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Somente 4 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788538059172": {
@@ -548,7 +548,7 @@
         "onde": "Ciranda Cultural",
         "url": "https://www.cirandacultural.com.br/produto/livro-piratas-nao-tem-medo-do-escuro-73216",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -556,7 +556,7 @@
           "cirandacultural.com.br: botão de compra na tela: \"Comprar | Ok\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555395426": {
@@ -567,14 +567,14 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6555395427",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
-          "amazon.com.br: Somente 2 em estoque."
+          "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574122854": {
@@ -585,7 +585,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9788574122854-o-que-tem-dentro-da-sua-fralda-/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -593,7 +593,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788589987387": {
@@ -604,7 +604,7 @@
         "onde": "Edipro",
         "url": "https://edipro.com.br/livro/coco-xixi-e-pum/",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -612,7 +612,7 @@
           "edipro.com.br: ADICIONAR AO CARRINHO",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555009538": {
@@ -623,7 +623,7 @@
         "onde": "Ciranda Cultural",
         "url": "https://www.cirandacultural.com.br/produto/livro-mortinha-da-silvia-70427",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -631,7 +631,7 @@
           "cirandacultural.com.br: botão de compra na tela: \"Comprar | Ok\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786559801817": {
@@ -642,7 +642,7 @@
         "onde": "HarperCollins Brasil",
         "url": "https://harpercollins.com.br/products/uma-oferenda-para-perro-celebre-o-amor-neste-livro-infantil-ilustrado-sobre-o-dia-de-los-muertos-judith-valdes-b",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -650,7 +650,7 @@
           "harpercollins.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 7 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788534922845": {
@@ -661,7 +661,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8534922845",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -669,7 +669,7 @@
           "loja.paulus.com.br: não deu leitura (nenhum sinal de estoque na página)",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788595010925": {
@@ -680,7 +680,7 @@
         "onde": "Sinopsys",
         "url": "https://sinopsyseditora.com.br/livros/meu-animalzinho-morreu-ajudando-criancas-a-lidar-com-a-perda-do-seu-bicho-de-estimacao-1217",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -688,7 +688,7 @@
           "sinopsyseditora.com.br: Em Estoque",
           "amazon.com.br: Somente 3 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788599306901": {
@@ -699,14 +699,14 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8599306901",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Somente 5 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556540078": {
@@ -717,7 +717,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9786556540078-zeca-conhece-nina/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -725,7 +725,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556540214": {
@@ -736,7 +736,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6556540218",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -744,7 +744,7 @@
           "companhiadasletras.com.br: Livro Indisponível",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574125725": {
@@ -755,7 +755,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8574125725",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -763,7 +763,7 @@
           "amazon.com.br: Somente 1 em estoque (mais a caminho).",
           "companhiadasletras.com.br: Livro Indisponível"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788575596364": {
@@ -774,14 +774,14 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8575596365",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788578886776": {
@@ -792,7 +792,7 @@
         "onde": "Panda Books",
         "url": "https://www.pandabooks.com.br/infantil/sentimentos/o-livro-do-adeus",
         "base": "microdado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -800,7 +800,7 @@
           "pandabooks.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556541518": {
@@ -811,7 +811,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9786556541518-vamos-para-a-escola-/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -819,7 +819,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788534925983": {
@@ -830,7 +830,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8534925984",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -838,7 +838,7 @@
           "loja.paulus.com.br: não deu leitura (nenhum sinal de estoque na página)",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574125534": {
@@ -849,7 +849,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9788574125534-apertado/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -857,7 +857,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788581841441": {
@@ -868,14 +868,14 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8581841449",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786526107522": {
@@ -886,7 +886,7 @@
         "onde": "Ciranda Cultural",
         "url": "https://www.cirandacultural.com.br/produto/livro-grampeado-turma-da-monica-quando-maria-cebolinha-chegou-74606",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -894,7 +894,7 @@
           "cirandacultural.com.br: botão de compra na tela: \"Comprar | Ok\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786581776886": {
@@ -905,7 +905,7 @@
         "onde": "Companhia das Letras (Companhia das Letrinhas)",
         "url": "https://www.companhiadasletras.com.br/9786581776886-nem-sonhando-/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -913,7 +913,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574062693": {
@@ -924,7 +924,7 @@
         "onde": "Companhia das Letras",
         "url": "https://www.companhiadasletras.com.br/9788574062693-coco-no-trono/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -932,7 +932,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556541020": {
@@ -943,7 +943,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9786556541020-guia-animal-para-se-dar-bem-na-escola/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -951,7 +951,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574125183": {
@@ -962,7 +962,7 @@
         "onde": "Companhia das Letras (Brinque-Book)",
         "url": "https://www.companhiadasletras.com.br/9788574125183-um-presente-incrivel-/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -970,7 +970,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555071672": {
@@ -981,7 +981,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6555071672",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -989,7 +989,7 @@
           "amazon.com.br: Somente 1 em estoque.",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555071696": {
@@ -1000,7 +1000,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6555071699",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1008,7 +1008,7 @@
           "amazon.com.br: Somente 6 em estoque.",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555071689": {
@@ -1019,14 +1019,14 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6555071680",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788526284920": {
@@ -1037,7 +1037,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8526284924",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1045,7 +1045,7 @@
           "amazon.com.br: sem oferta da Amazon; Novo a partir de R$ 110,97 de outros vendedores",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788542242836": {
@@ -1056,7 +1056,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8542242831",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1064,7 +1064,7 @@
           "planetadelivros.com.br: não deu leitura (nenhum sinal de estoque na página)",
           "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786583646088": {
@@ -1075,7 +1075,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/medo-da-escola-nova-1156994/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1083,7 +1083,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786559885268": {
@@ -1094,7 +1094,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/a-corujinha-que-tinha-medo-do-escuro-—-da-coautora-da-serie-corajosas-1188765/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1102,7 +1102,7 @@
           "mundocristao.com.br: não deu leitura (nenhum sinal de estoque na página)",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555711677": {
@@ -1113,14 +1113,14 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/antonio-e-o-medo-do-escuro-1117962/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786588150894": {
@@ -1131,15 +1131,15 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/quem-fez-xixi-na-minha-cama--1040853/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
-          "amazon.com.br: Somente 1 em estoque (mais a caminho)."
+          "amazon.com.br: sem oferta da Amazon; Novo a partir de R$ 53,80 de outros vendedores"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786526122631": {
@@ -1149,7 +1149,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 35.69,
@@ -1158,7 +1158,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/nao-quero-ir-para-a-escola-1153107/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786598011581": {
@@ -1169,7 +1169,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/chico-chiclete-1068191/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1177,7 +1177,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555005332": {
@@ -1187,7 +1187,7 @@
           "cirandacultural.com.br: botão de compra na tela: \"Comprar | Ok\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 39.9,
@@ -1196,7 +1196,7 @@
         "onde": "Ciranda Cultural",
         "url": "https://www.cirandacultural.com.br/produto/livro-os-pesadelos-de-manu-70826",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788538047568": {
@@ -1215,7 +1215,7 @@
           "cirandacultural.com.br: Produto Indisponível",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556020983": {
@@ -1226,7 +1226,7 @@
         "onde": "Pallas Editora",
         "url": "https://pallaseditora.com.br/produto/lulu-vai-para-a-escola/",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1235,7 +1235,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786553845398": {
@@ -1246,7 +1246,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 44.9,
@@ -1255,7 +1255,7 @@
         "onde": "Ciranda Cultural",
         "url": "https://www.cirandacultural.com.br/produto/livro-tarugo-vai-a-escola-75211",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555308334": {
@@ -1266,7 +1266,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/amigos-do-troninho---livro-infantil-para-aprender-a-usar-o-penico---dicas-para-pais-e-responsaveis-1139201/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1274,7 +1274,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 3 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555072600": {
@@ -1284,7 +1284,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 2 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 59.9,
@@ -1293,7 +1293,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/penico-do-pinguim--o-1049531/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786587299617": {
@@ -1304,7 +1304,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/a-mochila-do-bebe-1142895/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1312,7 +1312,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788535627084": {
@@ -1323,7 +1323,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8535627081",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1331,7 +1331,7 @@
           "amazon.com.br: Somente 1 em estoque (mais a caminho).",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788566470222": {
@@ -1342,7 +1342,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/dona-tempa-e-a-menina-que-nao-queria-ir-a-escola-798488/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1350,7 +1350,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786557230886": {
@@ -1361,7 +1361,7 @@
         "onde": "Editora Fiel",
         "url": "https://www.editorafiel.com.br/henrique-diz-adeus-edward-t-welch",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1370,7 +1370,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786586140552": {
@@ -1381,7 +1381,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/lala-nao-usa-fraldas-966166/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1389,7 +1389,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555008302": {
@@ -1400,7 +1400,7 @@
         "onde": "Ciranda Cultural",
         "url": "https://www.cirandacultural.com.br/produto/livro-cartonado-tchau-fraldas-70598",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1409,7 +1409,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555510690": {
@@ -1420,7 +1420,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/meu-irmao-e-um-abacate-1040857/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1428,7 +1428,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 3 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788588948495": {
@@ -1439,7 +1439,7 @@
         "onde": "Panda Books",
         "url": "https://www.pandabooks.com.br/infantil/comportamento/vou-ganhar-um-irmaozinho",
         "base": "microdado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1448,7 +1448,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788532298843": {
@@ -1459,7 +1459,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/nao-quero----ter-um-irmao-795964/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1467,7 +1467,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788535630756": {
@@ -1478,7 +1478,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8535630759",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1486,7 +1486,7 @@
           "amazon.com.br: sem oferta da Amazon; Novo a partir de R$ 18,50 de outros vendedores",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788555363085": {
@@ -1497,14 +1497,14 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/um-irmaozinho--935754/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786560871335": {
@@ -1515,7 +1515,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/cresco-e-apareco--nao-quero-um-irmaozinho----vol--1-1168429/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1523,7 +1523,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786586881578": {
@@ -1534,14 +1534,14 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/irmao--irmaozinho--irmaozao-989191/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788538061922": {
@@ -1552,7 +1552,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/ate-as-princesas-fazem-coco--772453/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
@@ -1560,7 +1560,7 @@
           "cirandacultural.com.br: Produto Indisponível",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788538061939": {
@@ -1581,14 +1581,14 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/primeiros-momentos--hora-do-coco---com-muitas-abas--1199055/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "estoque": {
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786551440205": {
@@ -1598,7 +1598,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "livrariadavila.com.br: Adicionar ao carrinho"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 74.9,
@@ -1607,7 +1607,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/panda-panda-1205623/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786559271818": {
@@ -1616,7 +1616,7 @@
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 54,
@@ -1625,7 +1625,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/lucas-vai-para-a-creche---lucas-va-a-la-creche-987057/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786589956198": {
@@ -1636,7 +1636,7 @@
           "amazon.com.br: Em estoque",
           "livrariadavila.com.br: Adicionar ao carrinho"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 44.9,
@@ -1645,7 +1645,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/meu-reino-por-um-troninho-986684/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788538071037": {
@@ -1655,7 +1655,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível…"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 39.9,
@@ -1664,7 +1664,7 @@
         "onde": "Livraria da Vila",
         "url": "https://www.livrariadavila.com.br/468187-nao-consigo-dormir/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574067223": {
@@ -1675,7 +1675,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 2 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 62.9,
@@ -1684,7 +1684,7 @@
         "onde": "Companhia das Letras",
         "url": "https://www.companhiadasletras.com.br/9788574067223-marco-queria-dormir/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788595540064": {
@@ -1694,7 +1694,7 @@
           "martinsfontespaulista.com.br: PRODUTO INDISPONÍVEL",
           "amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível…"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786558083078": {
@@ -1704,7 +1704,7 @@
           "amazon.com.br: Somente 1 em estoque.",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 35.5,
@@ -1713,7 +1713,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6558083078",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786560871342": {
@@ -1724,7 +1724,7 @@
           "amazon.com.br: Em estoque",
           "livrariadavila.com.br: Adicionar ao carrinho"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 49.9,
@@ -1733,7 +1733,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/cresco-e-apareco--escola----e-agora----vol--1-1168428/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788508196111": {
@@ -1743,7 +1743,7 @@
           "amazon.com.br: Em estoque",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 67.21,
@@ -1752,7 +1752,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8508196113",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788526018860": {
@@ -1762,7 +1762,7 @@
           "amazon.com.br: Somente 1 em estoque.",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 48.07,
@@ -1771,7 +1771,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8526018868",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788532250544": {
@@ -1781,7 +1781,7 @@
           "amazon.com.br: Em estoque",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 56.22,
@@ -1790,7 +1790,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8532250548",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786526120330": {
@@ -1800,7 +1800,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 25.94,
@@ -1809,7 +1809,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/adeus--raiva--ola--calma--1149252/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786526121443": {
@@ -1819,7 +1819,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 19.44,
@@ -1828,7 +1828,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/caco-zangado-1150701/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786560250246": {
@@ -1838,7 +1838,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 43.9,
@@ -1847,7 +1847,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/alex-faz-birra-1095652/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786560250499": {
@@ -1857,7 +1857,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 2 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 43.9,
@@ -1866,7 +1866,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/vamos-para-casa--lucas--1095654/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788506087169": {
@@ -1876,7 +1876,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 52,
@@ -1885,7 +1885,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/rita--nao-grita--909546/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788534917582": {
@@ -1895,7 +1895,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 41,
@@ -1904,7 +1904,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/ficar-com-raiva-nao-e-ruim-564012/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788566428537": {
@@ -1914,7 +1914,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 59.9,
@@ -1923,7 +1923,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/a-raiva-de-antonio-886852/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788566642308": {
@@ -1934,7 +1934,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 74.9,
@@ -1943,7 +1943,7 @@
         "onde": "Companhia das Letras",
         "url": "https://www.companhiadasletras.com.br/9788566642308-a-raiva/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786554610797": {
@@ -1953,7 +1953,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 69.9,
@@ -1962,7 +1962,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/lobo-mau-com-dor-de-dente-1113055/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786589586449": {
@@ -1972,7 +1972,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 69,
@@ -1981,7 +1981,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/havia-um-menino-com-um-buraco-no-dente-1036927/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788516096878": {
@@ -1991,7 +1991,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 117,
@@ -2000,7 +2000,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-jacare-com-dor-de-dente-757331/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788526283824": {
@@ -2010,7 +2010,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 111,
@@ -2019,7 +2019,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/quem-tem-medo-de-dentista--666842/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788532298850": {
@@ -2029,7 +2029,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 35,
@@ -2038,7 +2038,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/nao-quero----escovar-os-dentes-787807/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788534534314": {
@@ -2047,7 +2047,7 @@
         "onde": [
           "cpb.com.br: ADICIONAR AO CARRINHO"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574062365": {
@@ -2058,7 +2058,7 @@
           "companhiadasletras.com.br: botão de compra na tela: \"Comprar\"",
           "amazon.com.br: Somente 6 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 72.9,
@@ -2067,7 +2067,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-livro-do-dentista-68213/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788577230556": {
@@ -2077,7 +2077,7 @@
           "martinsfontespaulista.com.br: PRODUTO INDISPONÍVEL",
           "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 48.2,
@@ -2086,7 +2086,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8577230554",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786554851626": {
@@ -2096,7 +2096,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 64.9,
@@ -2105,7 +2105,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/onde-esta-a-mamae--1183736/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786589642244": {
@@ -2115,7 +2115,7 @@
           "amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível…",
           "livrariadavila.com.br: Adicionar ao carrinho"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 69.9,
@@ -2124,7 +2124,7 @@
         "onde": "Livraria da Vila",
         "url": "https://www.livrariadavila.com.br/819221-flavia-e-o-bolo-de-chocolate/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788506082829": {
@@ -2134,7 +2134,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 7 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 35,
@@ -2143,7 +2143,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/ele-e-meu-irmao--836278/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788550707570": {
@@ -2151,9 +2151,9 @@
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
-          "amazon.com.br: Somente 1 em estoque."
+          "amazon.com.br: Somente 7 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 64.9,
@@ -2162,7 +2162,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/quando-voce-chegou…-1196917/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788551307335": {
@@ -2172,7 +2172,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 5 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 54.9,
@@ -2181,7 +2181,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/meu-irmao-nao-anda--mas-pode-voar-936428/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788587537393": {
@@ -2191,7 +2191,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 59.9,
@@ -2200,7 +2200,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-livro-da-familia-219801/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786586983630": {
@@ -2210,7 +2210,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 45,
@@ -2219,7 +2219,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/zeca-vai-ao-medico-1211973/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788536321288": {
@@ -2229,7 +2229,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 58,
@@ -2238,7 +2238,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/arthur-vai-para-o-hospital-594148/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786559800186": {
@@ -2248,7 +2248,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 54.9,
@@ -2257,7 +2257,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/paddington-precisa-ir-ao-hospital-988868/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788541807845": {
@@ -2267,7 +2267,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 79,
@@ -2276,7 +2276,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/bom-dia--doutor-797511/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788534534017": {
@@ -2285,7 +2285,7 @@
         "onde": [
           "cpb.com.br: ADICIONAR AO CARRINHO"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788506087794": {
@@ -2295,7 +2295,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 34.9,
@@ -2304,7 +2304,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/com-vacina--tudo-em-cima--972956/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555358223": {
@@ -2322,9 +2322,9 @@
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
-          "amazon.com.br: Somente 6 em estoque."
+          "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 49.9,
@@ -2333,7 +2333,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/amigo-novo-no-pedaco--1156152/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788516130473": {
@@ -2343,7 +2343,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 87,
@@ -2352,7 +2352,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/mudancas-1005091/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788534925273": {
@@ -2363,7 +2363,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 3 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 12,
@@ -2372,7 +2372,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/dizendo-adeus----dizendo-ola----563472/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574165400": {
@@ -2382,7 +2382,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 52.9,
@@ -2391,7 +2391,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/junta--separa-e-guarda-640249/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788581841472": {
@@ -2399,9 +2399,9 @@
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
-          "amazon.com.br: Somente 2 em estoque."
+          "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 72,
@@ -2410,7 +2410,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/a-mudanca-de-hugo-848276/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786586036831": {
@@ -2419,7 +2419,7 @@
         "onde": [
           "amazon.com.br: Somente 2 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 63.41,
@@ -2428,7 +2428,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6586036836",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786587659640": {
@@ -2438,7 +2438,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 85,
@@ -2447,7 +2447,7 @@
         "onde": "Livraria da Vila",
         "url": "https://www.livrariadavila.com.br/947724-o-menino-invisivel/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788529406381": {
@@ -2457,7 +2457,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 3 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 55.9,
@@ -2466,7 +2466,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/-amigos-br---novos-amigos--novas-descobertas--1147160/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788529406695": {
@@ -2474,9 +2474,9 @@
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
-          "amazon.com.br: Somente 1 em estoque."
+          "amazon.com.br: Somente 1 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 73.9,
@@ -2485,7 +2485,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-valor-da-amizade-1156971/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788535702439": {
@@ -2495,7 +2495,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 111,
@@ -2504,7 +2504,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/comecar-tudo-de-novo--537774/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788538055273": {
@@ -2515,7 +2515,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 19.44,
@@ -2524,7 +2524,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/diario-de-aventuras-da-ellie---a-aluna-nova---livro-2-731531/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574922911": {
@@ -2532,18 +2532,18 @@
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
-          "amazon.com.br: Somente 7 em estoque."
+          "amazon.com.br: Somente 7 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
-        "preco": 45,
+        "preco": 55,
         "moeda": "BRL",
         "formato": "impresso",
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/julia-e-seus-amigos-512572/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786526120385": {
@@ -2554,7 +2554,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 34.9,
@@ -2563,7 +2563,7 @@
         "onde": "Livraria da Vila",
         "url": "https://www.livrariadavila.com.br/935983-adeus-tristeza-ola-alegria/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555343649": {
@@ -2573,7 +2573,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: sem oferta da Amazon; Novo a partir de R$ 66,40 de outros vendedores"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 66.4,
@@ -2582,7 +2582,7 @@
         "onde": "Livraria da Vila",
         "url": "https://www.livrariadavila.com.br/906018-os-desenhos-secretos-de-olivia-01-minh/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788516085742": {
@@ -2592,7 +2592,7 @@
           "amazon.com.br: Em estoque",
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\""
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 46.86,
@@ -2601,7 +2601,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/8516085740",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788555341694": {
@@ -2612,7 +2612,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 64.9,
@@ -2621,7 +2621,7 @@
         "onde": "Companhia das Letras",
         "url": "https://www.companhiadasletras.com.br/9788555341694-oli-procura-uma--nova--melhor-amiga-2121/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786526102473": {
@@ -2632,7 +2632,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 45.44,
@@ -2641,7 +2641,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/tudo-muda-1030113/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555300130": {
@@ -2651,7 +2651,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 3 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 24.9,
@@ -2660,7 +2660,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/conta-comigo---as-duas-casas-de-clara---vol--5-907950/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786580623488": {
@@ -2671,7 +2671,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 98,
@@ -2680,7 +2680,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/no-meio-do-caminho-1125358/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788526020719": {
@@ -2691,7 +2691,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 3 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 82,
@@ -2700,7 +2700,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/guerra-na-casa-do-joao-754511/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788566642315": {
@@ -2711,7 +2711,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 74.9,
@@ -2720,7 +2720,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/la-e-aqui-750278/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788576761907": {
@@ -2730,7 +2730,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 50.8,
@@ -2739,7 +2739,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/go-girl-13---a-grande-separacao-506472/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788594680181": {
@@ -2747,9 +2747,9 @@
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
-          "amazon.com.br: Somente 6 em estoque."
+          "amazon.com.br: Somente 2 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 68,
@@ -2758,7 +2758,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/duas-casas-836772/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786583396419": {
@@ -2769,7 +2769,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 69.9,
@@ -2778,7 +2778,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/marte-1224829/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786586742282": {
@@ -2788,7 +2788,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 57.9,
@@ -2797,7 +2797,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/minha-caixa-de-aventuras---livro-infantil-separacao-dos-pais-1079191/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788508143481": {
@@ -2807,7 +2807,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: sem oferta da Amazon; Novo a partir de R$ 29,99 de outros vendedores"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 99,
@@ -2816,7 +2816,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/amor-inteiro-para-meio-irmao-687662/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788526020702": {
@@ -2827,7 +2827,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 82,
@@ -2836,7 +2836,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-casamento-da-mae-do-joao-764038/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788526022751": {
@@ -2844,9 +2844,9 @@
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
-          "amazon.com.br: Somente 1 em estoque."
+          "amazon.com.br: Somente 4 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 82,
@@ -2855,7 +2855,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/tudo-ao-mesmo-tempo---vol--3-805767/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788581301655": {
@@ -2865,7 +2865,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 69,
@@ -2874,7 +2874,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/minha-familia-718132/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788581841373": {
@@ -2885,7 +2885,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 82,
@@ -2894,7 +2894,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-namorado-da-mamae-833351/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555540291": {
@@ -2902,9 +2902,9 @@
         "a_venda": true,
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
-          "amazon.com.br: Somente 1 em estoque."
+          "amazon.com.br: Somente 1 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 71.88,
@@ -2913,7 +2913,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/seu-vo-e-a-baleia---vol--1-1051809/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786583396198": {
@@ -2924,7 +2924,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 89.9,
@@ -2933,7 +2933,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/fantasman-1149786/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786585310987": {
@@ -2943,7 +2943,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 34.9,
@@ -2952,7 +2952,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/a-ultima-historia-do-vovo-1154475/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786586135640": {
@@ -2962,7 +2962,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 9 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 75,
@@ -2971,7 +2971,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/vovo-virou-semente-1043085/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788532280671": {
@@ -2981,7 +2981,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 49,
@@ -2990,7 +2990,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/esperando-vovo-795876/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788536815749": {
@@ -3000,7 +3000,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 6 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 52,
@@ -3009,7 +3009,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-guarda-chuva-do-vovo-711157/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574068947": {
@@ -3020,7 +3020,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 69.9,
@@ -3029,7 +3029,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/pode-chorar--coracao--mas-fique-inteiro-899966/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555008357": {
@@ -3039,7 +3039,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 12.93,
@@ -3048,7 +3048,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/tchau--chupeta--975275/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555395433": {
@@ -3059,7 +3059,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 59,
@@ -3068,7 +3068,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/tchauzinho--chupeta--1090597/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786586742015": {
@@ -3078,7 +3078,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 59.9,
@@ -3087,7 +3087,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/careta-pra-chupeta----o-livro-infantil-para-largar-a-chupeta-920793/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788537631751": {
@@ -3097,7 +3097,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 3 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 19.9,
@@ -3106,7 +3106,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/eu-estou-crescendo--tchau--tchau-chupeta-848755/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788557590090": {
@@ -3116,7 +3116,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 84,
@@ -3125,7 +3125,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/minha-chupeta-virou-estrela-932956/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574125480": {
@@ -3136,7 +3136,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 45.43,
@@ -3145,7 +3145,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-balde-das-chupetas-803087/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788581841465": {
@@ -3156,7 +3156,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 3 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 69,
@@ -3165,7 +3165,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/tchau--tchau--chupeta-862242/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786586106695": {
@@ -3176,16 +3176,16 @@
           "amazon.com.br: Somente 10 em estoque.",
           "livrariadavila.com.br: Produto indisponível"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
-        "preco": 67,
+        "preco": 72,
         "moeda": "BRL",
         "formato": "impresso",
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/birra-colorida-999900/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788564816695": {
@@ -3196,7 +3196,7 @@
           "amazon.com.br: Somente 3 em estoque (mais a caminho).",
           "livrariadavila.com.br: Produto indisponível"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 65,
@@ -3205,7 +3205,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/dentro-do-escuro-mora-um-segredo-765145/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788578887155": {
@@ -3216,7 +3216,7 @@
           "amazon.com.br: Em estoque",
           "livrariadavila.com.br: Produto indisponível"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 65.9,
@@ -3225,7 +3225,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-escuro-que-mora-dentro-do-escuro-859078/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788586740060": {
@@ -3235,7 +3235,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 2 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 62.5,
@@ -3244,7 +3244,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/vovo-foi-viajar-542451/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786526120361": {
@@ -3255,7 +3255,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 25.94,
@@ -3264,7 +3264,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/adeus--ciume--ola--confianca--1149260/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555300109": {
@@ -3273,9 +3273,9 @@
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "livrariadavila.com.br: Produto indisponível",
-          "amazon.com.br: Somente 4 em estoque (mais a caminho)."
+          "amazon.com.br: Somente 5 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 24.9,
@@ -3284,7 +3284,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/conta-comigo---tambem-quero-ser-grande---vol--7-907956/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786557500521": {
@@ -3295,7 +3295,7 @@
           "livrariadavila.com.br: Produto indisponível",
           "amazon.com.br: Somente 3 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 64.9,
@@ -3304,7 +3304,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/meu-irmao-dinossauro-1113620/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786557981726": {
@@ -3315,7 +3315,7 @@
           "livrariadavila.com.br: Produto indisponível",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 99,
@@ -3324,7 +3324,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/rosa--minha-irma-rosa-1025905/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788532260512": {
@@ -3334,7 +3334,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 53,
@@ -3343,7 +3343,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/em-briga-de-irmaos-quem-da-opiniao--532907/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574069517": {
@@ -3352,9 +3352,9 @@
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "livrariadavila.com.br: Adicionar ao carrinho",
-          "amazon.com.br: Somente 6 em estoque (mais a caminho)."
+          "amazon.com.br: Somente 5 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 69.9,
@@ -3363,7 +3363,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/eu-tambem--942751/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788574163628": {
@@ -3374,7 +3374,7 @@
           "livrariadavila.com.br: Produto indisponível",
           "amazon.com.br: Somente 5 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 52.9,
@@ -3383,7 +3383,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/irmaos-gemeos---comparacao-de-volumes-e-quantidades---colecao-tan-tan-594611/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555540857": {
@@ -3394,7 +3394,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 65.21,
@@ -3403,7 +3403,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/e-dai--1135279/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556125367": {
@@ -3413,7 +3413,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 82,
@@ -3422,7 +3422,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/pedro-e-o-menino-valentao-1078536/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556541587": {
@@ -3433,7 +3433,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 67.9,
@@ -3442,7 +3442,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/ganzi--a-gansinha-1198540/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786585954075": {
@@ -3451,9 +3451,9 @@
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "livrariadavila.com.br: Adicionar ao carrinho",
-          "amazon.com.br: Somente 10 em estoque."
+          "amazon.com.br: Somente 6 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 79.9,
@@ -3462,7 +3462,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/perla--a-cachorrinha-poderosa---vol--1-1098857/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786588857229": {
@@ -3472,7 +3472,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 66,
@@ -3481,7 +3481,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/tiranono---uma-pre-historia-de-bullying-1055880/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788524918308": {
@@ -3492,16 +3492,16 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
-        "preco": 64,
+        "preco": 68,
         "moeda": "BRL",
         "formato": "impresso",
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/bullying-nao-e-amor--668320/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788535707748": {
@@ -3511,7 +3511,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 110,
@@ -3520,7 +3520,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/princesas-sao-diferentes-537979/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788573214208": {
@@ -3530,7 +3530,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 65,
@@ -3539,7 +3539,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/vermelho-ou-por-que-o-bullying-nao-e-legal-717370/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788582750254": {
@@ -3549,7 +3549,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Não disponível. Não temos previsão de quando este produto estará disponível…"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 64.5,
@@ -3558,7 +3558,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/cabelo-com-jeito-diferente-759041/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786555961140": {
@@ -3568,7 +3568,7 @@
           "amazon.com.br: Somente 2 em estoque.",
           "livrariadavila.com.br: Adicionar ao carrinho"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 29.87,
@@ -3577,7 +3577,7 @@
         "onde": "Amazon",
         "url": "https://www.amazon.com.br/dp/6555961147",
         "base": "preço do buy box",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556665078": {
@@ -3587,7 +3587,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Somente 2 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 49.9,
@@ -3596,7 +3596,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/quando-a-tristeza-vem-visitar-1216468/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556973012": {
@@ -3607,7 +3607,7 @@
           "livrariadavila.com.br: Produto indisponível",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 59.9,
@@ -3616,7 +3616,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/monstros-tambem-tem-sentimentos-1057714/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786559492749": {
@@ -3627,7 +3627,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 89.9,
@@ -3636,7 +3636,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/de-que-cor-sao-as-emocoes--1199749/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786580623419": {
@@ -3647,7 +3647,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Somente 1 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 98,
@@ -3656,7 +3656,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-livro-dos-sentimentos-dos-gizes-de-cera-1102680/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788546906697": {
@@ -3665,9 +3665,9 @@
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "livrariadavila.com.br: Produto indisponível",
-          "amazon.com.br: Somente 2 em estoque."
+          "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 74.9,
@@ -3676,7 +3676,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/a-vida-secreta-das-emocoes-1115021/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788578881597": {
@@ -3686,7 +3686,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 59.9,
@@ -3695,7 +3695,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-livro-dos-sentimentos-666802/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788595260085": {
@@ -3706,7 +3706,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 88.9,
@@ -3715,7 +3715,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-monstro-das-cores-846504/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9786556662688": {
@@ -3726,7 +3726,7 @@
           "livrariadavila.com.br: Adicionar ao carrinho",
           "amazon.com.br: Em estoque"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 47.92,
@@ -3735,7 +3735,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/isadora-moon-vai-a-escola--1----vol--1-997567/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788521229216": {
@@ -3746,7 +3746,7 @@
           "livrariadavila.com.br: Produto indisponível",
           "amazon.com.br: Somente 2 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 44.9,
@@ -3755,7 +3755,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/a-cirurgia-1199417/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788521230694": {
@@ -3764,9 +3764,9 @@
         "onde": [
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "livrariadavila.com.br: Produto indisponível",
-          "amazon.com.br: Somente 4 em estoque."
+          "amazon.com.br: Somente 2 em estoque (mais a caminho)."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 44.9,
@@ -3775,7 +3775,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/o-hospital-1199413/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788542234039": {
@@ -3785,7 +3785,7 @@
           "martinsfontespaulista.com.br: botão de compra na tela: \"COMPRAR | OK\"",
           "amazon.com.br: sem oferta da Amazon; Novo a partir de R$ 28,00 de outros vendedores"
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 66.9,
@@ -3794,7 +3794,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/as-aventuras-de-mike-3--mudando-de-casa---vol--3-1144348/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     },
     "9788596004060": {
@@ -3805,7 +3805,7 @@
           "livrariadavila.com.br: Produto indisponível",
           "amazon.com.br: Somente 7 em estoque."
         ],
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       },
       "loja": {
         "preco": 66,
@@ -3814,7 +3814,7 @@
         "onde": "Martins Fontes Paulista",
         "url": "https://www.martinsfontespaulista.com.br/a-operacao-de-lili-796047/p",
         "base": "dado estruturado (schema.org)",
-        "em": "2026-12-31"
+        "em": "2027-01-01"
       }
     }
   }

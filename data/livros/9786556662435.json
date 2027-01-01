@@ -1,0 +1,124 @@
+{
+  "isbn13": "9786556662435",
+  "titulo": "Minha irmã e eu",
+  "autor": "Rose Robbins",
+  "tradutor": "Caroline Chang",
+  "editora": "L&PM",
+  "ano": 2022,
+  "origem": "traducao",
+  "paginas": 32,
+  "situacoes": [
+    "irmao-ou-colega-autista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "3 a 5",
+      "base": 4
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 1
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/minha-irma-e-eu-989755/p",
+      "trecho": "A vida com minha irmã é cheia de aventuras! Minha irmã é única. Ela não usa palavras, mas diz muito. Nós dois vamos a escolas diferentes, mas aprendemos diversas coisas juntos.",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/minha-irma-e-eu-989755/p",
+      "trecho": "Todas as crianças vão gostar deste livro alegre sobre os altos e baixos da vida com um familiar que tem autismo.",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/minha-irma-e-eu-989755/p",
+      "trecho": "Autor: ROBBINS, ROSE Tradutor: CHANG, CAROLINE Editora: L&PM*",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/minha-irma-e-eu-989755/p",
+      "trecho": "EDITORA L&PM* ISBN 9786556662435 PÁGINAS 32",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6556662437",
+      "trecho": "Editora ‏ : ‎ L&PM Data da publicação ‏ : ‎ 22 março 2022 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6556662437 ISBN-13 ‏ : ‎ 978-6556662435 Peso do produto ‏ : ‎ 180 g Idade de leitura ‏ : ‎ 3 - 5 anos",
+      "acessado_em": "2027-01-01"
+    }
+  ],
+  "nao_coberto": "A sinopse fala em primeira pessoa (\"minha irmã\", \"nós dois\"), mas não diz se o livro inteiro é narrado pelo irmão. Não conta episódios nem como termina, e não diz se há texto para o adulto. A ficha da loja não dá o título original. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a irmã \"não usa palavras\" e os dois vão a escolas diferentes; a sinopse não fala de diagnóstico nem de terapia. A palavra autismo aparece só na última frase da sinopse.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/minha-irma-e-eu-989755/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/809718-minha-irma-e-eu/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6556662437"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2027-01-01"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2027-01-01"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/minha-irma-e-eu-989755/p",
+        "isbn13": "9786556662435",
+        "titulo_bateu": true,
+        "trecho": "MINHA IRMÃ E EU - ROBBINS, ROSE | Livraria Martins Fontes",
+        "em": "2027-01-01"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2027-01-01",
+  "capa": {
+    "arquivo": "9786556662435.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/713sAEj3dEL._SL1200_.jpg",
+    "obtida_em": "2027-01-01",
+    "sha1": "e8fe2f0b760b10d2a6a37251de7852d84d1d4067",
+    "largura": 447,
+    "altura": 600
+  },
+  "nota": "A loja credita a tradução a Caroline Chang. A idade (3 a 5 anos) e o ano (2022) vêm da ficha da Amazon, no campo \"Idade de leitura\", não da enquete de clientes."
+}

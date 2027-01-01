@@ -434,6 +434,20 @@ incompleto vale mais que um catálogo completo e inventado.
    Moon vai à escola`) e 1 só sai em 13/01/2027; não volta (próximo: 07/01).
    A Blucher (blucher.com.br) responde com o desafio do Cloudflare a `curl`:
    use a ficha da MF e da Amazon.
+   **01/01: irmão ou colega autista no ar** (`/s/irmao-ou-colega-autista`)
+   com 4 livros (garimpo: `autismo`, `autista`, `espectro autista`,
+   `neurodiversidade`, `meu irmão`, `minha irmã`, `meu amigo`, `inclusão` e
+   afins nas APIs da Martins Fontes e da Vila). O recorte é **quem convive**
+   (irmão, irmã, colega); livro contado pela criança autista, pelos pais ou por
+   outro parente fica na fila. `Tom` (André Neves) só entra se uma fonte nomear
+   autismo. Entra no rodízio automático, ainda sem 1ª automática. **Próxima
+   situação: proteção do corpo** (2d de 29/12, tema sensível; leia a decisão
+   antes). Encosta em abuso sexual, que é tema bloqueado: perguntado no
+   relatório de 01/01 se conta como bloqueado. Sem resposta em
+   `runtime/decisoes-*`, não abra; volte ao backlog. **`bullying` saiu do rodízio automático**: 3ª automática seguida sem
+   aproveitável (30 e 31/12 e 01/01); garimpo à mão 1x por semana (próximo:
+   08/01). Emoções teve a 2ª sem aproveitável; hospital e cirurgia, a 1ª.
+   Garimpo de escola nova (01/01): nada; próximo 08/01.
    **A página do livro no site da Rocco abre só o login da loja digital**
    (29/12): não cite de lá. A citação de `O primeiro dia de Chu na escola` foi
    para a ficha da Amazon da edição impressa.

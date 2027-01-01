@@ -1,0 +1,125 @@
+{
+  "isbn13": "9786555397284",
+  "titulo": "Em que mundo você vive, Samantha?",
+  "autor": "Sandra Saruê",
+  "ilustrador": "Fernanda Mello",
+  "editora": "Melhoramentos",
+  "ano": 2026,
+  "origem": "nacional",
+  "paginas": 80,
+  "situacoes": [
+    "irmao-ou-colega-autista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "12+",
+      "base": 4
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "crianca",
+      "base": 1
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/em-que-mundo-voce-vive--samantha--1189943/p",
+      "trecho": "Sabrina sempre teve dificuldade para lidar com a irmã dois anos mais nova, Samantha, que está no espectro autista. Entre a impaciência, a vergonha por conviver com alguém considerada “diferente” e a culpa por não a ajudar o suficiente, Sabrina cresce dividida entre sentimentos contraditórios.",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes (outro trecho)",
+      "url": "https://www.martinsfontespaulista.com.br/em-que-mundo-voce-vive--samantha--1189943/p",
+      "trecho": "Narrado na perspectiva de Sabrina, este livro mostra como Samantha encontra força no apoio familiar e na escola, especialmente na biblioteca, onde Vilma, a bibliotecária, a acolhe e ajuda a desenvolver sua autoestima.",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/em-que-mundo-voce-vive--samantha--1189943/p",
+      "trecho": "Autor: SARUE, SANDRA Ilustrador: MELLO, FERNANDA Editora: MELHORAMENTOS",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/em-que-mundo-voce-vive--samantha--1189943/p",
+      "trecho": "EDITORA MELHORAMENTOS ISBN 9786555397284",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6555397284",
+      "trecho": "Editora ‏ : ‎ Melhoramentos Data da publicação ‏ : ‎ 20 fevereiro 2026 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 80 páginas ISBN-10 ‏ : ‎ 6555397284 ISBN-13 ‏ : ‎ 978-6555397284 Peso do produto ‏ : ‎ 20 g Idade de leitura ‏ : ‎ 12 anos e acima",
+      "acessado_em": "2027-01-01"
+    }
+  ],
+  "nao_coberto": "A sinopse conta o começo (a impaciência e a vergonha de Sabrina) e diz que ela passa a sentir orgulho da irmã, mas não descreve cenas nem diz como termina. Não diz se há texto para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o ponto de vista é o da irmã mais velha, que não é autista; a sinopse não descreve diagnóstico, terapia nem escola especial. É livro de 80 páginas, para leitor mais velho.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/em-que-mundo-voce-vive--samantha--1189943/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/952940-em-que-mundo-voce-vive-samantha/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6555397284"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2027-01-01"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2027-01-01"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/em-que-mundo-voce-vive--samantha--1189943/p",
+        "isbn13": "9786555397284",
+        "titulo_bateu": true,
+        "trecho": "EM QUE MUNDO VOCÊ VIVE, SAMANTHA? - SARUE, SANDRA | Livraria Martins Fontes",
+        "em": "2027-01-01"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2027-01-01",
+  "capa": {
+    "arquivo": "9786555397284.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/91BtAA7RYiL._SL1200_.jpg",
+    "obtida_em": "2027-01-01",
+    "sha1": "461eabddf56ce50a449044e4fdd169182a7423ce",
+    "largura": 400,
+    "altura": 600
+  },
+  "nota": "A idade (12 anos e acima) e o ano (2026) vêm da ficha da Amazon, no campo \"Idade de leitura\", não da enquete de clientes. A sinopse diz que o livro é narrado na perspectiva de Sabrina, a irmã mais velha. A autora também escreveu \"Quero ser meu irmãozinho!\", que está no catálogo."
+}

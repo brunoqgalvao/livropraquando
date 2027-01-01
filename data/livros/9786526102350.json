@@ -1,0 +1,111 @@
+{
+  "isbn13": "9786526102350",
+  "titulo": "Léo e o cata-vento",
+  "autor": "Danilo de Assis Pereira",
+  "ilustrador": "Júnior Caramez",
+  "editora": "Ciranda Cultural",
+  "ano": 2022,
+  "paginas": 42,
+  "situacoes": [
+    "irmao-ou-colega-autista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "nao_coberto"
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/leo-e-o-cata-vento-1009627/p",
+      "trecho": "No primeiro dia de aula, depois das férias, as crianças estavam muito animadas. Acompanhe esse dia especial, de reencontro e aprendizado. O principal tema deste livro é o Transtorno do Espectro Autista (TEA) e no final obra há informações importantes sobre o tema.",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/leo-e-o-cata-vento-1009627/p",
+      "trecho": "EDITORA CIRANDA CULTURAL ISBN 9786526102350 PÁGINAS 42",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/leo-e-o-cata-vento-1009627/p",
+      "trecho": "Autor: PEREIRA, DANILO DE ASSIS Ilustrador: CARAMEZ, JÚNIOR Editora: CIRANDA CULTURAL",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6526102352",
+      "trecho": "Editora ‏ : ‎ Ciranda Cultural Data da publicação ‏ : ‎ 30 setembro 2022 Edição ‏ : ‎ O tema deste livro é o TEA Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 42 páginas ISBN-10 ‏ : ‎ 6526102352 ISBN-13 ‏ : ‎ 978-6526102350",
+      "acessado_em": "2027-01-01"
+    }
+  ],
+  "nao_coberto": "A sinopse diz só que a história se passa num primeiro dia de aula depois das férias e que o tema é o TEA: não diz quem é autista, se é Léo, nem qual é o papel do cata-vento. Diz que há \"informações importantes sobre o tema\" no fim, mas não diz se são para o adulto. Não diz quem narra nem como termina. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, a história se passa na escola, num dia de volta às aulas; a sinopse não fala de irmãos nem de família.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/leo-e-o-cata-vento-1009627/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6526102352"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2027-01-01"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2027-01-01"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/leo-e-o-cata-vento-1009627/p",
+        "isbn13": "9786526102350",
+        "titulo_bateu": true,
+        "trecho": "LÉO E O CATA-VENTO - PEREIRA, DANILO DE ASSIS | Livraria Martins Fontes",
+        "em": "2027-01-01"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2027-01-01",
+  "capa": {
+    "arquivo": "9786526102350.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71M5Ojtk+rL._SL1200_.jpg",
+    "obtida_em": "2027-01-01",
+    "sha1": "e1dd7481fd023014bb56667801138800b12be4c5",
+    "largura": 600,
+    "altura": 600
+  },
+  "nota": "A ficha da Amazon traz só a \"Idade sugerida pelo cliente\", que é enquete de comprador e não entra; a idade fica n/i. O ano (2022) vem da ficha da Amazon. A capa traz o título como \"As aventuras de Lelé em Léo e o cata-vento\", com um leão na ilustração; as fontes que citamos não dizem se há outros volumes."
+}

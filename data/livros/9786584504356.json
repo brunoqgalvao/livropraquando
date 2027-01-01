@@ -1,0 +1,124 @@
+{
+  "isbn13": "9786584504356",
+  "titulo": "Meu amigo faz iiiii",
+  "autor": "Andréa Werner",
+  "ilustrador": "Kelly Vaneli",
+  "editora": "Pingue Pongue Educação",
+  "ano": 2023,
+  "origem": "nacional",
+  "paginas": 32,
+  "situacoes": [
+    "irmao-ou-colega-autista"
+  ],
+  "rubrica": {
+    "idade_editora": {
+      "valor": "4 a 12",
+      "base": 4
+    },
+    "nomeia_evento": {
+      "valor": "direto",
+      "base": 0
+    },
+    "enquadramento": {
+      "valor": "nao_coberto"
+    },
+    "narrador": {
+      "valor": "nao_coberto"
+    },
+    "material_adulto": {
+      "valor": "nao_coberto"
+    },
+    "forma": {
+      "valor": "nao_coberto"
+    }
+  },
+  "evidencias": [
+    {
+      "tipo": "sinopse_editora",
+      "veiculo": "sinopse na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/meu-amigo-faz-iiiii-1071776/p",
+      "trecho": "Conheça a história de Nil, um menino autista, e Bia, sua colega de escola, que nos mostra que o carinho e a compreensão revelam que a verdadeira amizade não conhece limites.",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "sobre o autor na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/meu-amigo-faz-iiiii-1071776/p",
+      "trecho": "Andréa Werner é mineira, jornalista e escritora. Em 2010, após uma suspeita levantada pela escola e a posterior investigação médica, descobriu que seu filho Theo, que estava prestes a completar 2 anos de idade, era autista.",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "créditos na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/meu-amigo-faz-iiiii-1071776/p",
+      "trecho": "Autor: WERNER, ANDRÉA Ilustrador: VANELI, KELLY Editora: PINGUE PONGUE EDUCAÇÃO",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "ficha técnica na Livraria Martins Fontes",
+      "url": "https://www.martinsfontespaulista.com.br/meu-amigo-faz-iiiii-1071776/p",
+      "trecho": "EDITORA PINGUE PONGUE EDUCAÇÃO ISBN 9786584504356 PÁGINAS 32",
+      "acessado_em": "2027-01-01"
+    },
+    {
+      "tipo": "ficha_tecnica",
+      "veiculo": "detalhes do produto na Amazon",
+      "url": "https://www.amazon.com.br/dp/6584504352",
+      "trecho": "Editora ‏ : ‎ Pingue Pongue Educação Data da publicação ‏ : ‎ 30 setembro 2023 Edição ‏ : ‎ 1ª Idioma ‏ : ‎ Português Número de páginas ‏ : ‎ 32 páginas ISBN-10 ‏ : ‎ 6584504352 ISBN-13 ‏ : ‎ 978-6584504356 Peso do produto ‏ : ‎ 40 g Idade de leitura ‏ : ‎ 4 - 12 anos",
+      "acessado_em": "2027-01-01"
+    }
+  ],
+  "nao_coberto": "A sinopse diz que a história é vista \"através do olhar de Bia\", mas não diz se Bia narra. Não conta episódios nem como termina, e não diz se há texto para o adulto. Não achamos resenha.",
+  "nao_aborda": "Pela sinopse, o centro é a amizade entre Nil e Bia na escola; a sinopse não fala de família, diagnóstico nem terapia.",
+  "disponibilidade": {
+    "estado": "a_venda",
+    "compra": [
+      {
+        "loja": "Martins Fontes Paulista",
+        "url": "https://www.martinsfontespaulista.com.br/meu-amigo-faz-iiiii-1071776/p"
+      },
+      {
+        "loja": "Livraria da Vila",
+        "url": "https://www.livrariadavila.com.br/873219-meu-amigo-faz-iiiii/p"
+      },
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/6584504352"
+      }
+    ],
+    "resolucoes": [
+      {
+        "fonte": "google_books",
+        "titulo_bateu": false,
+        "em": "2027-01-01"
+      },
+      {
+        "fonte": "open_library",
+        "titulo_bateu": false,
+        "em": "2027-01-01"
+      },
+      {
+        "fonte": "ficha_loja",
+        "host": "martinsfontespaulista.com.br",
+        "url": "https://www.martinsfontespaulista.com.br/meu-amigo-faz-iiiii-1071776/p",
+        "isbn13": "9786584504356",
+        "titulo_bateu": true,
+        "trecho": "MEU AMIGO FAZ IIIII - WERNER, ANDRÉA | Livraria Martins Fontes",
+        "em": "2027-01-01"
+      }
+    ]
+  },
+  "curadoria": "agente",
+  "verificado_em": "2027-01-01",
+  "capa": {
+    "arquivo": "9786584504356.jpg",
+    "fonte": "amazon.com.br",
+    "url": "https://m.media-amazon.com/images/I/71AZAqk2+FL._SL1200_.jpg",
+    "obtida_em": "2027-01-01",
+    "sha1": "21e20ef55758e099cbec4a5de9d6540a4f5e05bc",
+    "largura": 597,
+    "altura": 600
+  },
+  "nota": "A autora é mãe de um menino autista, diz a nota \"Sobre o Autor\" da loja. A idade (4 a 12 anos) e o ano (2023) vêm da ficha da Amazon, no campo \"Idade de leitura\", não da enquete de clientes. A sinopse chama o livro de \"ferramenta valiosa para promover conversas\"; isso é a editora falando, e não repetimos como efeito."
+}
